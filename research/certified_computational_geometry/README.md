@@ -87,3 +87,9 @@ The optimal scalar block fidelity can be attained by cyclic intervals in one fre
 [Recorded Fredkin routing with bounded toggle-log workspace](CCG12.md)
 
 `compiler12.js` computes an exact four-T recorded controlled swap and replaces its inverse by measured Clifford feedback. Partial recording and bit-lane grouping give a tunable per-party log cap. The default run checks small coherent channels and compares 60 registered resource configurations under matched supply/width/error contracts. Run `node compiler12.js` and compare `compiler12_receipt.json`; `--emit 2 3 2 2 2 stream` produces the archived example. The CCG-11 default remains reproducible. Counts and intervals are conditional logical circuit results, with no hardware or Lean certification.
+
+## CCG-13
+
+[Dependency-aware recorded routing and coherent control fanout](CCG13.md)
+
+`compiler13.js` implements a one-CZ measured Fredkin inverse, public DAG-based log placement, bounded coherent fanout, and dependency-preserving gate reordering. It compares 114 registered circuits and matched earlier controls under two magic-supply caps, with explicit width and conditional fidelity budgets. The monolithic run was split into eleven bounded receipt shards; see CCG13.md for commands and `aggregate13.js` for deterministic consolidation. No physical hardware or Lean verification is claimed.
