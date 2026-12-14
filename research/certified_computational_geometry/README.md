@@ -51,3 +51,9 @@ The invertible-field-family argument proves full support below the first lattice
 [Exact reliability and strong-converse exponents](CCG06.md)
 
 The repeated clean-isometry LP admits an exact type reduction and explicit polynomial-factor finite bounds. Its success and error exponent laws are single-letter optimizations of maximum mixture Renyi entropies. Reproduce with `node types06.js > regenerated06.json` and `cmp types06_receipt.json regenerated06.json`. Proofs await independent review and Lean verification.
+
+## CCG-07
+
+[Constructive scalar block protocols and charged local resources](CCG07.md)
+
+The optimal scalar block fidelity can be attained by cyclic intervals in one frequency shell, with coherent count-based preparation and reversible lexicographic coding. The manuscript charges quantum messages, consumed EPR pairs, classical bits and polynomial local gate/workspace bounds. A full-shell variant removes the offset message at a bounded quantum-budget overhead. Reproduce with `node implementation07.js > regenerated07.json` and `cmp implementation07_receipt.json regenerated07.json`. No compiled quantum circuit or hardware run is claimed.
