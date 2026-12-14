@@ -1,0 +1,153 @@
+{
+  "status": "CCG17_FIXED_ORDER_AND_PHASE_RETIME_PASS",
+  "tests": {
+    "status": "CCG17_FIXED_ORDER_OPTIMA_PASS",
+    "cases": 1920,
+    "magicCases": 1536,
+    "dependencyEdges": 5760,
+    "oracleNodes": 16946,
+    "phaseChecks": 1920
+  },
+  "counts": {
+    "schedules": 32,
+    "uniqueTraces": 20,
+    "disposalSolves": 30,
+    "selections": 12,
+    "positiveDelaySchedules": 24,
+    "qualifiedSchedules": 32
+  },
+  "matched": [
+    {
+      "policy": "fifo",
+      "baseline": {
+        "end": 74665,
+        "depth": 966,
+        "stageWidth": 1667,
+        "peak": 1683,
+        "cost": 1091883,
+        "floor": 0.9918257375519022
+      },
+      "phases": [
+        {
+          "wait": 0,
+          "cycles": 74665,
+          "depth": 966,
+          "peak": 1683,
+          "requiredPeak": 16,
+          "cost": 525821,
+          "floor": 0.9918257375519022
+        },
+        {
+          "wait": 1,
+          "cycles": 74665,
+          "depth": 965,
+          "peak": 1683,
+          "requiredPeak": 16,
+          "cost": 525837,
+          "floor": 0.9918258754519022
+        },
+        {
+          "wait": 2,
+          "cycles": 74665,
+          "depth": 964,
+          "peak": 1683,
+          "requiredPeak": 16,
+          "cost": 525853,
+          "floor": 0.9918260133519022
+        },
+        {
+          "wait": 3,
+          "cycles": 74665,
+          "depth": 963,
+          "peak": 1683,
+          "requiredPeak": 16,
+          "cost": 525885,
+          "floor": 0.9918261512519022
+        }
+      ],
+      "selected": {
+        "id": 2,
+        "discard": 16,
+        "cost": 524734,
+        "cycles": 74653,
+        "peak": 1682,
+        "floor": 0.9918281789519022,
+        "qualified": true,
+        "area": 15974,
+        "discarded": 10
+      }
+    },
+    {
+      "policy": "critical",
+      "baseline": {
+        "end": 74409,
+        "depth": 954,
+        "stageWidth": 1666,
+        "peak": 1682,
+        "cost": 499827,
+        "floor": 0.9918725333519022
+      },
+      "phases": [
+        {
+          "wait": 0,
+          "cycles": 74409,
+          "depth": 954,
+          "peak": 1682,
+          "requiredPeak": 16,
+          "cost": 499801,
+          "floor": 0.9918725333519022
+        },
+        {
+          "wait": 1,
+          "cycles": 74409,
+          "depth": 953,
+          "peak": 1682,
+          "requiredPeak": 16,
+          "cost": 499817,
+          "floor": 0.9918726711519023
+        },
+        {
+          "wait": 2,
+          "cycles": 74409,
+          "depth": 952,
+          "peak": 1682,
+          "requiredPeak": 16,
+          "cost": 499833,
+          "floor": 0.9918728089519022
+        },
+        {
+          "wait": 3,
+          "cycles": 74409,
+          "depth": 951,
+          "peak": 1682,
+          "requiredPeak": 16,
+          "cost": 499865,
+          "floor": 0.9918729467519022
+        }
+      ],
+      "selected": {
+        "id": 2,
+        "discard": 16,
+        "cost": 499801,
+        "cycles": 74409,
+        "peak": 1682,
+        "floor": 0.9918725333519022,
+        "qualified": true,
+        "area": 6943,
+        "discarded": 2
+      }
+    }
+  ],
+  "scope": {
+    "exact": "componentwise earliest starts for feasible fixed magic order under always-on supply; exact fixed-demand disposal DP",
+    "outer": "two inherited prefixes, two magic priorities, two scheduling methods, four start phases, one disposal price",
+    "newCoherentTests": 0,
+    "priorCCG14Coherent": "28/33; five outstanding",
+    "open": [
+      "unrestricted joint scheduling",
+      "physical factory and disposal calibration",
+      "Lean verification",
+      "independent review"
+    ]
+  }
+}

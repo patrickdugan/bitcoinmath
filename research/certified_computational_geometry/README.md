@@ -111,3 +111,9 @@ CCG-14 completes 224 registered schedule rows; 28 of 33 planned coherent fixture
 [Optimal voluntary inventory disposal and correction-barrier phase rigidity](CCG16.md)
 
 `disposal16.js` extends startup-aware fixed-demand scheduling with exact voluntary-disposal optimization using suffix minima. It retains linear work per state layer, matches an independent cyclewise DP, and prices disposal on two inherited correction schedules. `audit16.js` rechecks the saved ledgers, exact integer price thresholds and infeasibility certificates for three nonzero correction-stage shifts in each trace. See `disposal16_summary.json` for the matched results. No global gate-scheduling optimum or physical energy claim is made.
+
+## CCG-17
+
+[Fixed magic-order scheduling and correction-stage retiming](CCG17.md)
+
+`retime17.js` derives earliest gate schedules for prescribed magic orders, then checks matched correction-phase changes with the inherited finite-bank, clean-scratch and exact disposal solvers. All previously blocked positive phases are feasible with individual retiming and unchanged original-order completion times. The finite timing registry is distinct from unrestricted joint cost optimization. See `handoff17.json` and the two full retiming receipts. No hardware or new coherent verification is claimed.
