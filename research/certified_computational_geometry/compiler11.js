@@ -63,13 +63,18 @@ function CCG11(B,D){
     }
     return{L,edges};
   }
-  function materialize(A,flags,roots,measured){
+  function topology(roots){
     const order=[],seen=new Set();
     function visit(v){if(typeof v==="boolean"||v.op==="in"||seen.has(v))return;visit(v.a);if(v.b!==undefined)visit(v.b);seen.add(v);order.push(v)}
-    roots.forEach(visit);
-    const wires=A.a("logic",order.length),mapping=new Map(order.map((v,i)=>[v,wires[i]]));
+    roots.forEach(visit);return order;
+  }
+  function materialize(A,flags,roots,measured,arena=null,start=0){
+    const order=topology(roots);
+    const wires=arena?arena.slice(0,order.length):A.a("logic",order.length);
+    ck(wires.length===order.length,"insufficient reusable logic arena");
+    const mapping=new Map(order.map((v,i)=>[v,wires[i]]));
     const addr=v=>typeof v==="boolean"?v:v.op==="in"?flags[v.i]:mapping.get(v);
-    const f=[],u=[];let mid=0,andCount=0;
+    const f=[],u=[];let mid=start,andCount=0;
     for(const v of order){
       const a=addr(v.a),t=addr(v),b=v.b===undefined?null:addr(v.b);
       ck(Number.isInteger(a)&&Number.isInteger(t),"simplified DAG");
@@ -81,7 +86,7 @@ function CCG11(B,D){
       if(measured&&v.op==="and"){const k=mid++;u.push([["H",t],["ML",t,k],["CZL",a,b,k],["XL",t,k]])}
       else u.push(adj(g));
     }
-    return{addr,f,u:u.reverse().flat(),andCount,nodes:order.length,measurements:mid};
+    return{addr,f,u:u.reverse().flat(),andCount,nodes:order.length,measurements:mid-start,nextMid:mid};
   }
   function route(data,r,G,Q){
     const g=[];
@@ -98,6 +103,48 @@ function CCG11(B,D){
   }
   function copyAnd(g,c,q,z){if(c===true)g.push(["CX",q,z]);else if(c!==false)g.push(...and4(c,q,z))}
   function correction(g,c,q,m){if(c===true)g.push(["ZC",q,m]);else if(c!==false)g.push(["CZC",c,q,m])}
+  // Bounded-width direct phase correction. Keep a reversible binary
+  // prefix count, decode only the row's possible payload indices, clear
+  // the shared decoder arena, then advance the count. No q data routing.
+  function streamCorrection(c,r,N,w,measured){
+    const k=Math.max(1,log(w+1)),counter=c.A.a("prefixCounter",k),carry=c.A.a("prefixCarry",k-1);
+    const plans=[];
+    for(let i=0;i<N;i++){
+      const L=logic(k+1);let row=[L.inputs[0]];
+      for(let j=k-1;j>=0;j--){
+        const b=2**j>i?false:L.inputs[j+1],next=[];
+        for(const a of row){const hi=L.and(a,b);next.push(L.xor(a,hi),hi)}
+        row=next;
+      }
+      plans.push(row.slice(0,Math.min(i+1,w)));
+    }
+    const arena=c.A.a("logic",Math.max(...plans.map(p=>topology(p).length))),g=[];
+    let mid=0,ands=0;
+    function bump(f,subtract){
+      if(subtract)for(const b of counter)g.push(["X",b]);
+      for(let j=1;j<k;j++)g.push(...and4(j===1?f:carry[j-2],counter[j-1],carry[j-1]));
+      ands+=k-1;
+      // Carry j is erased while its two inputs still have their old
+      // values. High-to-low update order is essential.
+      for(let j=k-1;j>=1;j--){
+        const a=j===1?f:carry[j-2],b=counter[j-1],t=carry[j-1];
+        g.push(["CX",t,counter[j]]);
+        if(measured){const id=mid++;g.push(["H",t],["ML",t,id],["CZL",a,b,id],["XL",t,id])}
+        else g.push(...adj(and4(a,b,t)));
+      }
+      g.push(["CX",f,counter[0]]);
+      if(subtract)for(const b of counter)g.push(["X",b]);
+    }
+    for(let i=0;i<N;i++){
+      const Q=materialize(c.A,[c.F[i],...counter],plans[i],measured,arena,mid);
+      mid=Q.nextMid;ands+=Q.andCount;g.push(...Q.f);
+      for(let j=0;j<plans[i].length;j++)for(let b=0;b<r;b++)correction(g,Q.addr(plans[i][j]),c.data[i*r+b],N+j*r+b);
+      g.push(...Q.u);
+      if(i<N-1)bump(c.F[i],false);
+    }
+    for(let i=N-2;i>=0;i--)bump(c.F[i],true);
+    return{g,nodes:arena.length+counter.length+carry.length,andCount:ands,measurements:mid,arena:arena.length,counter:k};
+  }
   function compile(r,N,w,measured=true,correctionKind="prefix"){
     ck(N>=1&&r>=1&&w>=1&&w<=N,"positive packet caps only");
     const M=B.model(r,N,w),l=N+r*w,prep=D.emit(r,N,w,false,true).prep;
@@ -120,6 +167,9 @@ function CCG11(B,D){
       const PC=prefix(N,w);QC=materialize(c.A,c.flags,PC.edges.map(x=>x.c),measured);
       const diag=[];for(const e of PC.edges)for(let k=0;k<r;k++)correction(diag,QC.addr(e.c),c.data[e.i*r+k],N+e.j*r+k);
       corr=stage(c.A,"B_correct","B",[...mask,...QC.f,...diag,...QC.u,...c.F.map(x=>["H",x])]);
+    }else if(correctionKind==="stream"){
+      QC=streamCorrection(c,r,N,w,measured);
+      corr=stage(c.A,"B_correct","B",[...mask,...QC.g,...c.F.map(x=>["H",x])]);
     }else{
       ck(correctionKind==="route","correction kind");
       const GC=geometry(N,w,true);QC=materialize(c.A,c.flags,[...GC.ops.map(x=>x.c),...GC.active],measured);
@@ -317,24 +367,27 @@ function CCG11(B,D){
   }
   function runAll(){
     const gadgets=gadgetTests(),geometry=geometryTests(),channels=[];
-    for(const [r,N,w] of [[1,2,1],[1,3,1],[2,2,1],[2,3,2]])for(const kind of ["prefix","route"])for(const measured of [false,true])for(const pattern of measured?[0,1,2]:[0])channels.push(fullTest(r,N,w,measured,kind,pattern));
-    for(const [r,N,w] of [[1,2,1],[2,3,2]])channels.push(fullTest(r,N,w,true,"prefix",2,true));
+    for(const [r,N,w] of [[1,2,1],[1,3,1],[2,2,1],[2,3,2]])for(const kind of ["prefix","route","stream"])for(const measured of [false,true])for(const pattern of measured?[0,1,2]:[0])channels.push(fullTest(r,N,w,measured,kind,pattern));
+    for(const [r,N,w] of [[1,2,1],[2,3,2]])for(const kind of ["prefix","stream"])channels.push(fullTest(r,N,w,true,kind,2,true));
     const comparisons=[],network=[];
     for(const [r,N,w] of [[8,8,6],[8,16,13],[16,16,13],[16,32,24],[8,32,24],[8,64,42]]){
-      const P=compile(r,N,w,true,"prefix"),routeP=compile(r,N,w,true,"route"),unitaryP=compile(r,N,w,false,"prefix"),Q=direct(r,N),old=D.compile(r,N,w,false,true);
+      const P=compile(r,N,w,true,"prefix"),streamP=compile(r,N,w,true,"stream"),routeP=compile(r,N,w,true,"route"),unitaryP=compile(r,N,w,false,"prefix"),Q=direct(r,N),old=D.compile(r,N,w,false,true);
       const c={factory:1000000,tCycle:1,cCycle:1,mCycle:1,feedback:0};
-      comparisons.push({r,N,w,packet:P.codeLen,logic:P.logic,wordSwaps:P.wordSwaps,measured:costs(P,c),routeCorrection:costs(routeP,c),unitary:costs(unitaryP,c),old:D.costs(old,c),direct:costs(Q,c)});
+      comparisons.push({r,N,w,packet:P.codeLen,logic:P.logic,wordSwaps:P.wordSwaps,measured:costs(P,c),stream:costs(streamP,c),streamLogic:streamP.logic,routeCorrection:costs(routeP,c),unitary:costs(unitaryP,c),old:D.costs(old,c),direct:costs(Q,c)});
       for(const factory of [1,4,16,1000000]){
         const contract={factory,tCycle:1,cCycle:1,mCycle:5,feedback:3};
-        const p=costs(P,contract),d=costs(Q,contract),z=frontier(P,Q,p,d,2,contract);
-        network.push({r,N,w,factory,packet:P.codeLen,saved:r*N-P.codeLen,ideal:D.retry(P,2).fidelity,packetLive:p.liveDepth,directLive:d.liveDepth,packetT:p.liveT,directT:d.liveT,intervals:z});
+        const d=costs(Q,contract);
+        for(const candidate of [P,streamP]){
+          const p=costs(candidate,contract),z=frontier(candidate,Q,p,d,2,contract);
+          network.push({r,N,w,factory,kind:candidate.correctionKind,packet:candidate.codeLen,saved:r*N-candidate.codeLen,ideal:D.retry(candidate,2).fidelity,packetLive:p.liveDepth,directLive:d.liveDepth,packetT:p.liveT,directT:d.liveT,intervals:z});
+        }
       }
     }
     return{status:"CCG11_COMPACTION_PASS",gadgets,geometry,channels,comparisons,network};
   }
-  function emit(r,N,w){return compile(r,N,w,true,"prefix")}
+  function emit(r,N,w,kind="prefix"){return compile(r,N,w,true,kind)}
   return{runAll,emit,compile,direct,costs,geometryTests,gadgetTests,fullTest,frontier};
 }
 const B=require("./compiler08.js")(),C=require("./compiler09.js")(B),D=require("./compiler10.js")(B,C),api=CCG11(B,D);
-if(require.main===module){const a=process.argv.slice(2),v=a[0]==="--emit"?api.emit(...a.slice(1,4).map(Number)):api.runAll();console.log(JSON.stringify(v,(_,x)=>typeof x==="bigint"?String(x):x,2));}
+if(require.main===module){const a=process.argv.slice(2),v=a[0]==="--emit"?api.emit(...a.slice(1,4).map(Number),a[4]||"prefix"):api.runAll();console.log(JSON.stringify(v,(_,x)=>typeof x==="bigint"?String(x):x,2));}
 module.exports=CCG11;
