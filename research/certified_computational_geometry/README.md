@@ -45,3 +45,9 @@ The clean-isometry fidelity frontier is an exact finite linear program, with a m
 [Full frequency support and regularized clean communication](CCG05.md)
 
 The invertible-field-family argument proves full support below the first lattice codimension and in the active quotient near lattice extremizers. The clean-oracle regularization has a maximum-mixture-entropy threshold, an exact asymptotic expected-budget rate, and a closed scalar block formula. Reproduce with `node frontier05.js > regenerated05.json` and `cmp frontier05_receipt.json regenerated05.json`. Proofs await independent review and Lean verification.
+
+## CCG-06
+
+[Exact reliability and strong-converse exponents](CCG06.md)
+
+The repeated clean-isometry LP admits an exact type reduction and explicit polynomial-factor finite bounds. Its success and error exponent laws are single-letter optimizations of maximum mixture Renyi entropies. Reproduce with `node types06.js > regenerated06.json` and `cmp types06_receipt.json regenerated06.json`. Proofs await independent review and Lean verification.
