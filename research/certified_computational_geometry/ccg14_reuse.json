@@ -1,0 +1,11 @@
+{
+  "status": "CCG14_REUSE_WITNESS_PASS",
+  "cases": 6,
+  "maxError": 1.1102230246251565e-16,
+  "originalWidth": 7,
+  "greedyWidth": 7,
+  "serializedWidth": 6,
+  "serializedDepth": 46,
+  "greedyDepth": 40,
+  "serializedScratchPeak": 1
+}
