@@ -33,3 +33,9 @@ The structured and sampled finite checks complement the exhaustive n<=2 enumerat
 [Exact coherent oracle cost, fidelity and adjacent lattice frontiers](CCG03.md)
 
 The Fourier support bound is tight for the two-input oracle; the manuscript also classifies equality spaces for the codimension lower bound. Reproduce with `node frontier03.js > regenerated03.json` and `cmp frontier03_receipt.json regenerated03.json`. Mathematical proofs await independent review and Lean verification.
+
+## CCG-04
+
+[Exact clean-oracle fidelity and rounded radical dimension](CCG04.md)
+
+The clean-isometry fidelity frontier is an exact finite linear program, with a matching coherent protocol. The radical and linear quotient extrema are known at every codimension. Reproduce using `clean04.js`, `radical04.js`, and their JSON receipts. The manuscript includes the resource-contract boundaries and remaining open problems.
