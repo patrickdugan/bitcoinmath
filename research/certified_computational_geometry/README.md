@@ -99,3 +99,9 @@ The optimal scalar block fidelity can be attained by cyclic intervals in one fre
 [Finite magic inventory and clean scratch lifetimes](CCG14.md) · [Minimum production for fixed demand](CCG14A.md)
 
 CCG-14 completes 224 registered schedule rows; 28 of 33 planned coherent fixtures pass, with five outstanding due to execution limits. CCG-14A proves the fixed-demand reserve recurrence and full-batch count optimality, checks the independent finite-state oracle, and replays two actual magic-injection traces. See `handoff14.json` for the matched audits and explicit partial-test status. No physical hardware performance claim is made.
+
+## CCG-15
+
+[Startup-aware magic production and finite schedule selection](CCG15.md)
+
+`activation15.js` solves fixed-demand warm-up/startup/holding/overflow control exactly using a checkpointed Bellman DP. Ten inherited chronological traces, four price profiles and two registered delay options yield explicit activation/latency/width trade-offs. `aggregate15.js` audits the per-size ledgers and finite selections; `idle15.js` reproduces the long-idle inventory diagnostic. See `handoff15.json` for scope and counts. No new coherent or physical hardware certification is claimed.

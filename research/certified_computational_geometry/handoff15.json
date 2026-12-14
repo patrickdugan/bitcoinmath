@@ -1,0 +1,122 @@
+{
+  "status": "CCG15_ACTIVATION_AND_FINITE_REGISTRY_PASS",
+  "tests": {
+    "status": "CCG15_ACTIVATION_OPTIMA_PASS",
+    "cases": 9216,
+    "feasible": 3552,
+    "infeasible": 5664,
+    "warmInfeasible": 4842,
+    "checkpointWitness": {
+      "on": 6,
+      "starts": 3,
+      "productive": 3,
+      "produced": 6,
+      "spilled": 0,
+      "used": 6,
+      "stock": 0,
+      "peak": 3,
+      "area": 1022,
+      "cost": 1103,
+      "runs": [
+        [
+          1,
+          2
+        ],
+        [
+          511,
+          512
+        ],
+        [
+          1023,
+          1024
+        ]
+      ],
+      "states": 12,
+      "periods": 1025,
+      "reachable": 6633,
+      "transitions": 13257,
+      "checkpointSlots": 48,
+      "backtrackSlots": 6144
+    }
+  },
+  "counts": {
+    "priorMatches": 10,
+    "banks": 168,
+    "plans": 56,
+    "oldGreedyMatches": 6,
+    "selectionCases": 160,
+    "qualified": 120
+  },
+  "idle": [
+    {
+      "label": "fan-quarter13",
+      "policy": "fifo",
+      "cycles": 74665,
+      "cost": 1091883,
+      "occupied": 582461,
+      "banks": {
+        "A": {
+          "area": 4909,
+          "largestDemandGap": [
+            0,
+            70456
+          ],
+          "gapArea": 0,
+          "stockAtStart": 0,
+          "stockAtEnd": 0
+        },
+        "B": {
+          "area": 571744,
+          "largestDemandGap": [
+            3152,
+            73700
+          ],
+          "gapArea": 564384,
+          "stockAtStart": 8,
+          "stockAtEnd": 8
+        }
+      }
+    },
+    {
+      "label": "fan-quarter13",
+      "policy": "critical",
+      "cycles": 74409,
+      "cost": 499827,
+      "occupied": 6999,
+      "banks": {
+        "A": {
+          "area": 481,
+          "largestDemandGap": [
+            0,
+            70340
+          ],
+          "gapArea": 0,
+          "stockAtStart": 0,
+          "stockAtEnd": 0
+        },
+        "B": {
+          "area": 1052,
+          "largestDemandGap": [
+            3036,
+            73456
+          ],
+          "gapArea": 0,
+          "stockAtStart": 0,
+          "stockAtEnd": 0
+        }
+      }
+    }
+  ],
+  "scope": {
+    "newCoherentTests": 0,
+    "priorCCG14Coherent": "28/33, five outstanding",
+    "registry": "five fixed traces per size; four activation weights; two pre-roll options",
+    "exact": "fixed trace activation DP and finite candidate selection",
+    "open": [
+      "unrestricted joint gate scheduling",
+      "voluntary state disposal",
+      "physical activation and noise calibration",
+      "Lean verification"
+    ]
+  }
+}
