@@ -105,3 +105,9 @@ CCG-14 completes 224 registered schedule rows; 28 of 33 planned coherent fixture
 [Startup-aware magic production and finite schedule selection](CCG15.md)
 
 `activation15.js` solves fixed-demand warm-up/startup/holding/overflow control exactly using a checkpointed Bellman DP. Ten inherited chronological traces, four price profiles and two registered delay options yield explicit activation/latency/width trade-offs. `aggregate15.js` audits the per-size ledgers and finite selections; `idle15.js` reproduces the long-idle inventory diagnostic. See `handoff15.json` for scope and counts. No new coherent or physical hardware certification is claimed.
+
+## CCG-16
+
+[Optimal voluntary inventory disposal and correction-barrier phase rigidity](CCG16.md)
+
+`disposal16.js` extends startup-aware fixed-demand scheduling with exact voluntary-disposal optimization using suffix minima. It retains linear work per state layer, matches an independent cyclewise DP, and prices disposal on two inherited correction schedules. `audit16.js` rechecks the saved ledgers, exact integer price thresholds and infeasibility certificates for three nonzero correction-stage shifts in each trace. See `disposal16_summary.json` for the matched results. No global gate-scheduling optimum or physical energy claim is made.
