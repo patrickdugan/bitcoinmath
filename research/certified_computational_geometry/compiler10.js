@@ -97,13 +97,14 @@ function CCG10(B,C){
     return{r,N,w,fan,relative,codeLen:ell,g:M.cumulative(N,w).toString(),den:pow(N).toString(),prep,stages:[enc,alice,fused]};
   }
   function direct(r,N){
-    const M=B.model(r,N,N),s=B.direct(M);
-    return{r,N,w:N,codeLen:r*N,g:pow(N).toString(),den:pow(N).toString(),prep:{attempt:stageOf(s[0],expand(list(s[0]))),reset:null,deterministic:true},stages:s.slice(1).map(x=>stageOf(x,expand(list(x))))};
+    const M=B.model(r,N,N),s=B.direct(M),A=alloc(),F=A.a("F",N);
+    return{r,N,w:N,codeLen:r*N,g:pow(N).toString(),den:pow(N).toString(),prep:{attempt:node(A,"prepare","B",F.map(x=>["H",x])),reset:null,deterministic:true},stages:s.slice(1).map(x=>stageOf(x,expand(list(x))))};
   }
   function count(s,contract={}){
     if(!s)return{total:0,T:0,depth:0,Tlayers:0,maxT:0,width:0,slotCycles:0,gates:{}};
     const ready=new Float64Array(s.width),Tslots=new Map(),gs={};
     const factory=contract.factory??Infinity,tCycle=contract.tCycle??1,cCycle=contract.cCycle??1,mCycle=contract.mCycle??1,feedback=contract.feedback??0;
+    check((factory===Infinity||Number.isInteger(factory)&&factory>=1)&&[tCycle,cCycle,mCycle].every(x=>Number.isInteger(x)&&x>=1)&&Number.isInteger(feedback)&&feedback>=0,"invalid schedule contract");
     let finish=0,T=0,total=0;
     // Every instruction occupies each touched wire for its duration.
     // T starts consume one supplied magic state per factory per cycle.
@@ -127,8 +128,10 @@ function CCG10(B,C){
   }
   const reduce=(a,b)=>{const gcd=(x,y)=>y===0n?x:gcd(y,x%y);const g=gcd(a,b);return{num:String(a/g),den:String(b/g),decimal:Number(a/g)/Number(b/g)}};
   function retry(P,K){
-    const a=BigInt(P.g),d=BigInt(P.den),f=d-a,den=d**BigInt(K);
-    const fail=f**BigInt(K),ok=den-fail;
+    check(Number.isInteger(K)&&K>=1,"positive retry cap");
+    const a=BigInt(P.g),d=BigInt(P.den);
+    if(P.prep.deterministic)return{K,fidelity:reduce(a,d),fail:reduce(0n,1n),attempts:reduce(1n,1n),resets:reduce(0n,1n)};
+    const f=d-a,den=d**BigInt(K),fail=f**BigInt(K),ok=den-fail;
     // If no preparation was accepted, reset F to |0^N> and use the
     // same fixed packet, which is zero. The fallback fidelity is 1/d.
     // Since the herald is independent of the inputs, the mixture is exact.
@@ -143,15 +146,100 @@ function CCG10(B,C){
     const expectedPrepDepth=rt.attempts.decimal*z.a.depth+rt.resets.decimal*z.z.depth;
     const expectedT=z.liveT+rt.attempts.decimal*z.a.T+rt.resets.decimal*z.z.T;
     const expectedTotal=z.liveTotal+rt.attempts.decimal*z.a.total+rt.resets.decimal*z.z.total;
-    const worstDepth=z.liveDepth+K*(z.a.depth+z.z.depth);
-    // All times use the declared logical cycle units. Offline staging
-    // begins before supplied inputs arrive; transfer to Bob's blank
-    // output register is charged as a SWAP bank (3 CX layers).
-    // Exact direct offline |+> preparation uses the same swap interface.
+    const worstDepth=z.liveDepth+(P.prep.deterministic?z.a.depth:K*(z.a.depth+z.z.depth));
+    // All times use declared logical cycles. Offline preparation and
+    // the common 3-layer SWAP into the blank output cancel from the
+    // latency difference; networkCharge accounts for that SWAP explicitly.
     const onlineDelta=z.liveDepth-b.liveDepth;
     const expectedDelta=onlineDelta+expectedPrepDepth-b.a.depth;
     const worstDelta=worstDepth-b.liveDepth-b.a.depth;
     return{r,N,w,K,packet:P.codeLen,saved:save,contract,retry:rt,packetResources:z,directResources:b,expectedPrepDepth,expectedT,expectedTotal,worstDepth,breakEven:save>0?{offline:onlineDelta/save,onlineExpected:expectedDelta/save,onlineWorst:worstDelta/save}:null};
+  }
+  // A concrete, conservative serialized-link contract. No physical
+  // technology or error-rate estimate is implied by these parameters.
+  function networkCharge(P,z,K,contract,link){
+    const {r,N,codeLen:l}=P,rt=retry(P,K),base=(2*r+1)*N,c=contract.cCycle??1;
+    const qtime=l?link.qStartup+l*link.qPer:0,ctime=l?link.cStartup+l*link.cPer:0;
+    const a=rt.attempts.decimal,b=rt.resets.decimal,cap=P.prep.deterministic?1:K,rcap=P.prep.deterministic?0:K;
+    const prepExpected=a*z.a.depth+b*z.z.depth,prepWorst=cap*z.a.depth+rcap*z.z.depth;
+    // Reserve the entire packet while the serial quantum link transfers it.
+    const linkSlots=(base+l)*qtime+base*ctime;
+    // Offline preparation uses an independent bank of N Fourier qubits.
+    // One 3-CX-layer parallel SWAP bank transfers it to the supplied blank output.
+    const swapDepth=3*c,swapSlots=(base+N)*swapDepth;
+    const worstLocalInstructions=z.liveTotal+cap*z.a.total+rcap*z.z.total;
+    const worstT=z.liveT+cap*z.a.T+rcap*z.z.T;
+    const measurementCount=(z.s.reduce((n,s)=>n+(s.gates.M||0),0)+cap*(z.a.gates.M||0)+rcap*(z.z.gates.M||0));
+    const onlineSlots=z.liveSlotCycles+linkSlots+(2*r*N+z.a.width)*cap*z.a.depth+(2*r*N+z.z.width)*rcap*z.z.depth;
+    const offlineSlots=z.liveSlotCycles+linkSlots+z.a.slotCycles*cap+z.z.slotCycles*rcap+swapSlots+N*link.bufferWait;
+    const offlineInstructions=worstLocalInstructions+3*N;
+    // An additive trace-distance error budget, if the supplied per-location
+    // bounds and per-reserved-slot-cycle idle bounds really hold. Count
+    // every non-T, non-measurement local instruction as a Clifford location.
+    const bound=(ins,slots)=>Math.min(1,(ins-worstT-measurementCount)*link.pC+worstT*link.pT+measurementCount*link.pM+l*(link.pQ+link.pBit)+slots*link.pMem);
+    return{packet:l,idealFidelity:rt.fidelity,prepExpected,prepWorst,linkCycles:qtime+ctime,onlineExpected:z.liveDepth+qtime+ctime+prepExpected,onlineWorst:z.liveDepth+qtime+ctime+prepWorst,offlineLive:z.liveDepth+qtime+ctime+swapDepth,onlineWorstSlots:onlineSlots,offlineWorstSlots:offlineSlots,onlinePeakBob:Math.max(z.peakBob,r*N+z.a.width),offlinePeakBob:Math.max(z.peakBob,(r+2)*N),peakAlice:z.peakAlice,worstT,worstLocalInstructions,measurementCount,onlineErrorBound:bound(worstLocalInstructions,onlineSlots),offlineErrorBound:bound(offlineInstructions,offlineSlots),onlineFidelityFloor:Math.max(0,rt.fidelity.decimal-bound(worstLocalInstructions,onlineSlots)),offlineFidelityFloor:Math.max(0,rt.fidelity.decimal-bound(offlineInstructions,offlineSlots))};
+  }
+  function networkScenarios(){
+    const out=[],contract={name:"fourFactory",factory:4,tCycle:1,cCycle:1,mCycle:5,feedback:3};
+    for(const [r,N,w] of [[8,16,13],[16,32,24],[8,64,42]]){
+      const P=compile(r,N,w,false,true),D=direct(r,N),p=costs(P,contract),d=costs(D,contract);
+      for(const qPer of [20,300,1000]){
+        const link={qPer,cPer:1,qStartup:100,cStartup:100,bufferWait:1000,pC:1e-9,pT:1e-8,pM:1e-8,pQ:1e-7,pBit:1e-10,pMem:1e-10};
+        const packet=networkCharge(P,p,2,contract,link),direct=networkCharge(D,d,1,contract,link);
+        out.push({r,N,w,contract,link,packet,direct,onlineExpectedAdvantage:direct.onlineExpected-packet.onlineExpected,offlineLiveAdvantage:direct.offlineLive-packet.offlineLive});
+      }
+    }
+    return out;
+  }
+  // Fully parallel local blocks, but a single shared factory budget
+  // at each laboratory. Concatenate the corresponding disjoint gate
+  // lists into a single schedule per stage; do not give every block
+  // its own uncharged factory supply.
+  function joinStages(stages,name,party){
+    const reg={},gates=[];let n=0,moffset=0;
+    for(let j=0;j<stages.length;j++){
+      const s=stages[j],o=n;
+      for(const [k,a] of Object.entries(s.registers))reg[j+"_"+k]=a.map(x=>x+o);
+      // Measurement and classical correction indices are block-local.
+      // Only the resource scheduler uses the joined IR.
+      for(const g of s.gates){const k=arity[g[0]];gates.push([g[0],...g.slice(1,k+1).map(x=>x+o),...g.slice(k+1)])}
+      n+=s.width;moffset++;
+    }
+    return{name,party,width:n,registers:reg,gates};
+  }
+  function batchScenarios(){
+    const out=[];
+    // CCG-09's equal-block r=16,N=128 communication-optimal plan
+    // at target .99 (two w=23 and two w=24). Here increase retries
+    // or w as needed and charge a *shared* factory cap.
+    for(const factory of [1000000,4,1]){
+      const contract={factory,tCycle:1,cCycle:1,mCycle:5,feedback:3};
+      for(const ws of [[23,23,24,24],[24,24,24,24]]){
+        const r=16,N=32,K=2,P=ws.map(w=>compile(r,N,w,false,true)),D=direct(r,N*ws.length);
+        const stages=P[0].stages.map((s,i)=>joinStages(P.map(p=>p.stages[i]),s.name,s.party));
+        const a=count(joinStages(P.map(p=>p.prep.attempt),"batch_prepare","B"),contract),reset=count(joinStages(P.map(p=>p.prep.reset),"batch_reset","B"),contract),c=stages.map(s=>count(s,contract));
+        const dl=costs(D,contract);
+        let fn=1n,fd=1n;
+        for(const p of P){const f=retry(p,K).fidelity;fn*=BigInt(f.num);fd*=BigInt(f.den)}
+        const fidelity=reduce(fn,fd),l=P.reduce((n,p)=>n+p.codeLen,0),saved=r*N*ws.length-l;
+        // A synchronous K-round reservation, all accepted blocks idle in
+        // subsequent rounds. Worst-case prep includes reset after each round.
+        const prepWorst=K*(a.depth+reset.depth),live=c.reduce((n,x)=>n+x.depth,0),T=c.reduce((n,x)=>n+x.T,0);
+        const directLive=dl.liveDepth,directPrep=dl.a.depth;
+        out.push({r,N: N*ws.length,ws,K,contract,packet:l,saved,fidelity,targetPassed:fn*100n>=fd*99n,prepWorst,live,liveT:T,prepTWorst:K*(a.T+reset.T),directLive,directT:dl.liveT,peakAlice:c[1].width,peakBob:Math.max(a.width,...c.filter((_,i)=>i!==1).map(s=>s.width)),offlineBreakEven:(live-directLive)/saved,onlineWorstBreakEven:(live+prepWorst-directLive-directPrep)/saved});
+      }
+    }
+    return out;
+  }
+  function endpointTests(){
+    let cases=0;
+    for(const N of [1,2,4])for(const w of [0,N])for(const K of [1,3]){
+      const P=compile(2,N,w),q=retry(P,K);
+      check(q.fail.num==="0"&&q.attempts.num==="1"&&q.attempts.den==="1"&&q.resets.num==="0","deterministic endpoint retry");
+      check(Math.abs(q.fidelity.decimal-Number(P.g)/Number(P.den))<1e-15,"endpoint fidelity");
+      cases++;
+    }
+    return cases;
   }
   function basis(a,gs){
     for(const [op,x,y,z] of gs){
@@ -232,7 +320,7 @@ function CCG10(B,C){
     }
     return tests;
   }
-  function fullTest(r,N,w,relative){
+  function fullTest(r,N,w,relative,fallback=false){
     const P=compile(r,N,w,false,relative),{codeLen:l}=P;
     const A=alloc(),p=A.a("p",r*N),q=A.a("q",r*N),F=A.a("F",N),code=A.a("code",l),ref=A.a("ref",2);
     const put=(v,ids)=>ids.reduce((a,j,i)=>a+(one(v,i)?bit(j):0n),0n);
@@ -255,8 +343,8 @@ function CCG10(B,C){
       return s.gates.map(g=>[g[0],...g.slice(1,arity[g[0]]+1).map(x=>map[x]),...g.slice(arity[g[0]]+1)]);
     }
     const pa=mapStage(P.prep.attempt),meas=pa.findIndex(g=>g[0]==="M");
-    let s=unitary(initial,meas<0?pa:pa.slice(0,meas));
-    if(meas>=0){
+    let s=fallback?initial:unitary(initial,meas<0?pa:pa.slice(0,meas));
+    if(meas>=0&&!fallback){
       const a=pa[meas][1],selected=new Map();
       for(const [k,v] of s)if(has(k,a))selected.set(k^bit(a),v);
       const n=norm(selected);check(Math.abs(n-Number(P.g)/Number(P.den))<1e-10,"joint prep success");
@@ -273,13 +361,13 @@ function CCG10(B,C){
       for(const [k,v] of z){if(k&~keep)garbage+=v[0]**2+v[1]**2;const b=target.get(k);if(b){re+=v[0]*b[0]+v[1]*b[1];im+=v[1]*b[0]-v[0]*b[1]}}
       fidelity+=re*re+im*im;
     }
-    check(branches.size===2**l&&Math.abs(fidelity-Number(P.g)/Number(P.den))<1e-9&&Math.abs(mass-1)<1e-9&&garbage<1e-10&&branchError<1e-9,"discrete coherent channel");
-    return{r,N,w,relative,branches:branches.size,fidelity,mass,garbage,branchError};
+    check(branches.size===2**l&&Math.abs(fidelity-(fallback?1/Number(P.den):Number(P.g)/Number(P.den)))<1e-9&&Math.abs(mass-1)<1e-9&&garbage<1e-10&&branchError<1e-9,"discrete coherent channel");
+    return{r,N,w,relative,fallback,branches:branches.size,fidelity,mass,garbage,branchError};
   }
   function runAll(){
     const gates=gateTests(),predicate=predicateTests(),projections=projectionTests();
     const channels=[];
-    for(const [r,N,w] of [[1,2,1],[1,3,1],[2,2,1],[2,3,1]])for(const rel of [false,true])channels.push(fullTest(r,N,w,rel));
+    for(const [r,N,w] of [[1,2,1],[1,3,1],[2,2,1],[2,3,1]])for(const rel of [false,true])for(const fallback of [false,true])channels.push(fullTest(r,N,w,rel,fallback));
     const comparisons=[];
     for(const [r,N,w] of [[8,8,6],[8,16,13],[16,16,13],[16,32,24],[8,32,24],[8,64,42]]){
       const old=C.resource(r,N,w,false,true),P=compile(r,N,w,false,true),ex=compile(r,N,w,false,false);
@@ -288,7 +376,7 @@ function CCG10(B,C){
     const scenarios=[];
     const contracts=[{name:"unitUnlimited",factory:1000000,tCycle:1,cCycle:1,mCycle:1,feedback:0},{name:"fourFactory",factory:4,tCycle:1,cCycle:1,mCycle:5,feedback:3},{name:"oneFactory",factory:1,tCycle:1,cCycle:1,mCycle:5,feedback:3}];
     for(const contract of contracts)for(const [r,N,w] of [[8,16,13],[16,32,24],[8,64,42]])for(const K of [1,2,3])scenarios.push(resource(r,N,w,K,contract));
-    return{status:"CCG10_DISCRETE_PASS",gates,predicate,projections,channels,comparisons,scenarios};
+    return{status:"CCG10_DISCRETE_PASS",gates,predicate,projections,channels,endpointTests:endpointTests(),comparisons,scenarios,network:networkScenarios(),batches:batchScenarios()};
   }
   function emit(r,N,w,fan=false,relative=true){const P=compile(r,N,w,fan,relative);delete P.prep.boolean;return P}
   return{runAll,emit,compile,direct,costs,retry,resource,gateTests,predicateTests,projectionTests,fullTest};
