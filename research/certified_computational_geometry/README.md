@@ -14,3 +14,16 @@ from a restricted circuit or communication bound.
 
 BM-02 is maintained on its independent branch; this study does not
 modify those sources or any upstream Lean theorem.
+
+## CCG-02
+
+[Linear slice floor and two-input coherent communication](CCG02.md)
+
+Reproduce from this directory with Node.js 18+:
+
+```sh
+node frontier02.js > regenerated02.json
+cmp frontier02_receipt.json regenerated02.json
+```
+
+The structured and sampled finite checks complement the exhaustive n<=2 enumeration of CCG-01. The arbitrary-n proofs remain manuscripts pending independent review and Lean formalization.
