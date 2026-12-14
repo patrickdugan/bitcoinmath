@@ -69,3 +69,9 @@ The optimal scalar block fidelity can be attained by cyclic intervals in one fre
 [Coherent sparse packets, reversible sorting and block-size trade-offs](CCG09.md)
 
 `compiler09.js` trades a few additional link qubits for a much simpler reversible mask/packet sorter and input-independent Fourier preparation. It compiles four routing/preparation variants and uses an exact equal-block budget DP, with separate parallel and sequential resource charges. The CCG-08 baseline remains reproducible. Run `node compiler09.js` and compare `compiler09_receipt.json`; `--emit 2 2 1` emits the small sample. The results are logical IR counts and finite regressions, not hardware timing.
+
+## CCG-10
+
+[Rotation-free discrete circuits, shared magic supply and network feasibility](CCG10.md)
+
+`compiler10.js` emits Clifford+T circuits for heralded mask preparation with bounded retries, paired relative-phase routing and fused correction. The receipt charges logical magic supply, link and reserved memory contracts. `network10_frontier.js` certifies the integer latency/fidelity intersections under those assumed parameters. Run both scripts and compare their committed receipts. The positive and negative intervals are conditional model results, not hardware estimates.
