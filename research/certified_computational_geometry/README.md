@@ -81,3 +81,9 @@ The optimal scalar block fidelity can be attained by cyclic intervals in one fre
 [Stable count-driven compaction and measurement-assisted phase cleanup](CCG11.md)
 
 `compiler11.js` replaces bitonic data routing with stable mask-count compaction, erases clean Boolean ANDs by measured phase correction, and computes Bob's correction from selected prefix indices. A streaming variant reuses its decoder workspace. The matched discrete comparison includes a strengthened four-T exact control and exact conditional link/fidelity intervals for the old bitonic and new variants. Run `node compiler11.js` and compare `compiler11_receipt.json`; `--emit 2 2 1 prefix` and `--emit 2 3 2 stream` generate the archived small circuits. These are logical circuit and assumed-network results, not hardware timing or formal kernel verification.
+
+## CCG-12
+
+[Recorded Fredkin routing with bounded toggle-log workspace](CCG12.md)
+
+`compiler12.js` computes an exact four-T recorded controlled swap and replaces its inverse by measured Clifford feedback. Partial recording and bit-lane grouping give a tunable per-party log cap. The default run checks small coherent channels and compares 60 registered resource configurations under matched supply/width/error contracts. Run `node compiler12.js` and compare `compiler12_receipt.json`; `--emit 2 3 2 2 2 stream` produces the archived example. The CCG-11 default remains reproducible. Counts and intervals are conditional logical circuit results, with no hardware or Lean certification.
