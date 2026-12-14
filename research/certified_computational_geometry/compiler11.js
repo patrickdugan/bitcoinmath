@@ -388,7 +388,7 @@ function CCG11(B,D){
     return{status:"CCG11_COMPACTION_PASS",gadgets,geometry,channels,comparisons,network};
   }
   function emit(r,N,w,kind="prefix"){return compile(r,N,w,true,kind)}
-  return{runAll,emit,compile,direct,costs,geometryTests,gadgetTests,fullTest,frontier,helpers:{alloc,logic,geometry,topology,materialize,stage,adj,rtof,and4,copyAnd,correction}};
+  return{runAll,emit,compile,direct,costs,geometryTests,gadgetTests,fullTest,frontier,helpers:{alloc,logic,geometry,topology,materialize,stage,adj,rtof,and4,copyAnd,correction,run,distance}};
 }
 const B=require("./compiler08.js")(),C=require("./compiler09.js")(B),D=require("./compiler10.js")(B,C),api=CCG11(B,D);
 if(require.main===module){const a=process.argv.slice(2),v=a[0]==="--emit"?api.emit(...a.slice(1,4).map(Number),a[4]||"prefix"):api.runAll();console.log(JSON.stringify(v,(_,x)=>typeof x==="bigint"?String(x):x,2));}
