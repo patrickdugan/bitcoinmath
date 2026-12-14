@@ -27,3 +27,9 @@ cmp frontier02_receipt.json regenerated02.json
 ```
 
 The structured and sampled finite checks complement the exhaustive n<=2 enumeration of CCG-01. The arbitrary-n proofs remain manuscripts pending independent review and Lean formalization.
+
+## CCG-03
+
+[Exact coherent oracle cost, fidelity and adjacent lattice frontiers](CCG03.md)
+
+The Fourier support bound is tight for the two-input oracle; the manuscript also classifies equality spaces for the codimension lower bound. Reproduce with `node frontier03.js > regenerated03.json` and `cmp frontier03_receipt.json regenerated03.json`. Mathematical proofs await independent review and Lean verification.
