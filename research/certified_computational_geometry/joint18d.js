@@ -470,7 +470,7 @@ function integrated18d(){
       P:2,B:1,H:1,J:1,W:1,O:1,S:0,M:1,V:0,D:0,lambda:1},"designed",true);
   // Two tasks both forced into the interior cycle: port limit violates Hall
   // although cumulative bounds allow demand on either adjacent cycle.
-  fixture({T:5,cap:3,d:[1,2,2,1],release:[2,3,3,2],magic:[1,1,1,1],edges:[],intervals:[],
+  fixture({T:5,cap:3,d:[1,2,2],release:[2,3,3],magic:[1,1,1],edges:[],intervals:[],
       P:1,B:2,H:4,J:1,W:1,O:1,S:0,M:0,V:0,D:0,lambda:0},"designed",true);
   // Explicit limitation of prefix-count envelopes: demand at cycles 1 and 3
   // satisfies cumulative windows but cannot cover the task fixed at cycle 2.

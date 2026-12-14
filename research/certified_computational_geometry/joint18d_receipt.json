@@ -113,23 +113,23 @@
       "fixtures": 1090,
       "feasible": 783,
       "infeasible": 307,
-      "absoluteSchedules": 81276,
+      "absoluteSchedules": 81270,
       "legalSchedules": 61114,
       "bankOracleNodes": 155242,
       "oracleTraces": 8972,
       "initialBoundChecks": 1090,
       "initialEnvelopeTight": 657,
-      "initialEnvelopeStrict": 312,
-      "initialEnvelopeInfeasible": 121,
+      "initialEnvelopeStrict": 313,
+      "initialEnvelopeInfeasible": 120,
       "initialEnvelopeStronger": 0,
-      "edfStronger": 1,
-      "edfExtraInfeasible": 0,
+      "edfStronger": 2,
+      "edfExtraInfeasible": 1,
       "edfFiniteStronger": 1,
       "edfTight": 658,
-      "certificates": 8014,
+      "certificates": 8016,
       "finiteIncumbents": 1570,
       "witnessReplays": 1566,
-      "heuristicOrderChecks": 35982
+      "heuristicOrderChecks": 36001
     },
     "families": {
       "threeTask": 1024,
@@ -139,21 +139,21 @@
     },
     "metrics": {
       "envelope": {
-        "expanded": 5966,
-        "generated": 27682,
-        "accepted": 16120,
+        "expanded": 5972,
+        "generated": 27723,
+        "accepted": 16126,
         "exactDuplicate": 429,
         "lowerPruned": 0,
-        "impossibleBound": 7964,
+        "impossibleBound": 7999,
         "dominanceRemoved": 0,
         "dominanceRejected": 0,
         "dominanceChecks": 0,
         "reopened": 0,
         "peakOpen": 80,
-        "heuristicCalls": 25174,
-        "windowBuilds": 12248,
-        "relaxStates": 100941,
-        "relaxTransitions": 254816,
+        "heuristicCalls": 25215,
+        "windowBuilds": 12252,
+        "relaxStates": 101006,
+        "relaxTransitions": 255035,
         "queueTransitions": 0,
         "firstIncumbentExpansionSum": 5202,
         "incumbentCases": 783
@@ -730,17 +730,14 @@
           "d": [
             1,
             2,
-            2,
-            1
+            2
           ],
           "release": [
             2,
             3,
-            3,
-            2
+            3
           ],
           "magic": [
-            1,
             1,
             1,
             1
@@ -762,16 +759,26 @@
         "exact": "infeasible",
         "results": {
           "envelope": {
-            "initialBound": "infeasible",
-            "expanded": 0,
+            "initialBound": 2,
+            "expanded": 6,
             "snapshots": [
               {
                 "expanded": 0,
-                "lower": "infeasible",
+                "lower": 2,
                 "upper": "no_incumbent"
               },
               {
-                "expanded": 0,
+                "expanded": 1,
+                "lower": 2,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 4,
+                "lower": 2,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 6,
                 "lower": "infeasible",
                 "upper": "no_incumbent"
               }
