@@ -1,0 +1,4752 @@
+{
+  "status": "CCG18I_GENERIC_BLOCK_PASS",
+  "block": {
+    "comparisons": 820800,
+    "feasible": 436743,
+    "infeasible": 384057,
+    "interiorFailures": 249651,
+    "terminalOnlyFalsePositives": 6457,
+    "interiorWitness": {
+      "L": [
+        2,
+        2
+      ],
+      "U": [
+        2,
+        2
+      ],
+      "J": 1,
+      "q": 0,
+      "stock": 0,
+      "batch": 4,
+      "failedAt": 0,
+      "end": 2
+    },
+    "compile": {
+      "calls": 0,
+      "states": 0,
+      "transitions": 0,
+      "peak": 0,
+      "rawPeak": 0,
+      "pruned": 0,
+      "queries": 0,
+      "fenwick": 0,
+      "compileCycles": 140844,
+      "blocks": 30664
+    }
+  },
+  "bank": {
+    "count": {
+      "families": 1001,
+      "comparisons": 45046,
+      "feasible": 18013,
+      "infeasible": 27033,
+      "budgetDecisions": 153158,
+      "histories": 38531,
+      "oracleNodes": 79906,
+      "activeStrict": 5873,
+      "weightedStrict": 5964,
+      "resourceStrict": 5964,
+      "tightFinite": 6434,
+      "dominanceComparisons": 90092,
+      "witnessReplays": 144104,
+      "blockComparisons": 180184
+    },
+    "work": {
+      "activeFull": {
+        "calls": 45046,
+        "states": 224581,
+        "transitions": 374008,
+        "peak": 10,
+        "rawPeak": 10,
+        "pruned": 0,
+        "queries": 0,
+        "fenwick": 0,
+        "compileCycles": 0,
+        "blocks": 0
+      },
+      "activePareto": {
+        "calls": 45046,
+        "states": 224581,
+        "transitions": 374008,
+        "peak": 10,
+        "rawPeak": 10,
+        "pruned": 926,
+        "queries": 230803,
+        "fenwick": 486672,
+        "compileCycles": 0,
+        "blocks": 0
+      },
+      "weightedFull": {
+        "calls": 45046,
+        "states": 224581,
+        "transitions": 374008,
+        "peak": 10,
+        "rawPeak": 10,
+        "pruned": 0,
+        "queries": 0,
+        "fenwick": 0,
+        "compileCycles": 0,
+        "blocks": 0
+      },
+      "weightedPareto": {
+        "calls": 45046,
+        "states": 224581,
+        "transitions": 374008,
+        "peak": 9,
+        "rawPeak": 10,
+        "pruned": 2086,
+        "queries": 230803,
+        "fenwick": 485512,
+        "compileCycles": 0,
+        "blocks": 0
+      },
+      "activeBlock": {
+        "calls": 45046,
+        "states": 179457,
+        "transitions": 328884,
+        "peak": 10,
+        "rawPeak": 10,
+        "pruned": 0,
+        "queries": 0,
+        "fenwick": 0,
+        "compileCycles": 180184,
+        "blocks": 138142
+      },
+      "activeBlockPareto": {
+        "calls": 45046,
+        "states": 179457,
+        "transitions": 328884,
+        "peak": 10,
+        "rawPeak": 10,
+        "pruned": 926,
+        "queries": 185679,
+        "fenwick": 396424,
+        "compileCycles": 180184,
+        "blocks": 138142
+      },
+      "weightedBlock": {
+        "calls": 45046,
+        "states": 179457,
+        "transitions": 328884,
+        "peak": 10,
+        "rawPeak": 10,
+        "pruned": 0,
+        "queries": 0,
+        "fenwick": 0,
+        "compileCycles": 180184,
+        "blocks": 138142
+      },
+      "weightedBlockPareto": {
+        "calls": 45046,
+        "states": 179457,
+        "transitions": 328884,
+        "peak": 9,
+        "rawPeak": 10,
+        "pruned": 2086,
+        "queries": 185679,
+        "fenwick": 395264,
+        "compileCycles": 180184,
+        "blocks": 138142
+      },
+      "bound": {
+        "resourceCalls": 45046,
+        "resourceForward": 180184,
+        "resourceBackward": 72052,
+        "resourceInfeasible": 27033,
+        "resourcePositiveHolding": 4229,
+        "resourcePositiveExcess": 6464,
+        "resourcePriceStronger": 8730,
+        "production": {
+          "calls": 18013,
+          "states": 133911,
+          "transitions": 242748,
+          "peak": 9,
+          "rawPeak": 10,
+          "pruned": 2086,
+          "queries": 167166,
+          "fenwick": 356939,
+          "compileCycles": 0,
+          "blocks": 0
+        }
+      },
+      "blockBound": {
+        "resourceCalls": 45046,
+        "resourceForward": 180184,
+        "resourceBackward": 72052,
+        "resourceInfeasible": 27033,
+        "resourcePositiveHolding": 4229,
+        "resourcePositiveExcess": 6464,
+        "resourcePriceStronger": 8730,
+        "production": {
+          "calls": 18013,
+          "states": 119115,
+          "transitions": 227952,
+          "peak": 9,
+          "rawPeak": 10,
+          "pruned": 2086,
+          "queries": 152370,
+          "fenwick": 327347,
+          "compileCycles": 72052,
+          "blocks": 63250
+        }
+      }
+    },
+    "configs": 45,
+    "activeWitness": {
+      "w": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "m": {
+        "P": 1,
+        "B": 2,
+        "H": 2,
+        "J": 2,
+        "W": 2,
+        "O": 1,
+        "S": 4,
+        "M": 2,
+        "V": 1,
+        "D": 3,
+        "T": 5
+      },
+      "t": 1,
+      "x": 2,
+      "a": 2,
+      "countActive": 1,
+      "minimumActive": 2,
+      "countWeighted": 3,
+      "minimumWeighted": 6,
+      "resource": 2,
+      "budgetBound": 5,
+      "prefixOptimum": 7,
+      "witnesses": {
+        "activeFull": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 2,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "activePareto": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 2,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "weightedFull": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 6,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "weightedPareto": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 6,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "activeBlock": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 2,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "activeBlockPareto": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 2,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "weightedBlock": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 6,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "weightedBlockPareto": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 6,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "weightedWitness": {
+      "w": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "m": {
+        "P": 1,
+        "B": 2,
+        "H": 2,
+        "J": 2,
+        "W": 2,
+        "O": 1,
+        "S": 4,
+        "M": 2,
+        "V": 1,
+        "D": 3,
+        "T": 5
+      },
+      "t": 1,
+      "x": 2,
+      "a": 2,
+      "countActive": 1,
+      "minimumActive": 2,
+      "countWeighted": 3,
+      "minimumWeighted": 6,
+      "resource": 2,
+      "budgetBound": 5,
+      "prefixOptimum": 7,
+      "witnesses": {
+        "activeFull": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 2,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "activePareto": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 2,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "weightedFull": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 6,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "weightedPareto": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 6,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "activeBlock": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 2,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "activeBlockPareto": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 2,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "weightedBlock": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 6,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "weightedBlockPareto": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 6,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "resourceWitness": {
+      "w": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "m": {
+        "P": 1,
+        "B": 2,
+        "H": 2,
+        "J": 2,
+        "W": 2,
+        "O": 1,
+        "S": 4,
+        "M": 2,
+        "V": 1,
+        "D": 3,
+        "T": 5
+      },
+      "t": 1,
+      "x": 2,
+      "a": 2,
+      "countActive": 1,
+      "minimumActive": 2,
+      "countWeighted": 3,
+      "minimumWeighted": 6,
+      "resource": 2,
+      "budgetBound": 5,
+      "prefixOptimum": 7,
+      "witnesses": {
+        "activeFull": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 2,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "activePareto": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 2,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "weightedFull": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 6,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "weightedPareto": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 6,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "activeBlock": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 2,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "activeBlockPareto": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 2,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "weightedBlock": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 6,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        },
+        "weightedBlockPareto": {
+          "active": 2,
+          "startups": 0,
+          "batches": 2,
+          "cost": 6,
+          "steps": [
+            [
+              1,
+              2,
+              2
+            ],
+            [
+              1,
+              1,
+              2
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              0,
+              0,
+              0
+            ]
+          ]
+        }
+      }
+    },
+    "tradeoff": {
+      "w": [
+        [
+          1,
+          1
+        ],
+        [
+          3,
+          3
+        ],
+        [
+          4,
+          4
+        ]
+      ],
+      "m": {
+        "T": 5,
+        "P": 1,
+        "B": 1,
+        "H": 1,
+        "J": 1,
+        "W": 1,
+        "O": 1,
+        "S": 10,
+        "M": 0,
+        "V": 0,
+        "D": 0
+      },
+      "t": 1,
+      "x": 0,
+      "a": 0,
+      "countActive": 3,
+      "minimumActive": 3,
+      "countWeighted": 13,
+      "minimumWeighted": 14,
+      "resource": 13,
+      "budgetBound": 14,
+      "prefixOptimum": 14,
+      "witnesses": {
+        "activeFull": {
+          "active": 3,
+          "startups": 2,
+          "batches": 3,
+          "cost": 3,
+          "steps": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        "activePareto": {
+          "active": 3,
+          "startups": 2,
+          "batches": 3,
+          "cost": 3,
+          "steps": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        "weightedFull": {
+          "active": 4,
+          "startups": 1,
+          "batches": 4,
+          "cost": 14,
+          "steps": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        "weightedPareto": {
+          "active": 4,
+          "startups": 1,
+          "batches": 4,
+          "cost": 14,
+          "steps": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        "activeBlock": {
+          "active": 3,
+          "startups": 2,
+          "batches": 3,
+          "cost": 3,
+          "steps": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        "activeBlockPareto": {
+          "active": 3,
+          "startups": 2,
+          "batches": 3,
+          "cost": 3,
+          "steps": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        "weightedBlock": {
+          "active": 4,
+          "startups": 1,
+          "batches": 4,
+          "cost": 14,
+          "steps": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        },
+        "weightedBlockPareto": {
+          "active": 4,
+          "startups": 1,
+          "batches": 4,
+          "cost": 14,
+          "steps": [
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ]
+        }
+      }
+    }
+  },
+  "scaling": {
+    "fixtures": 32,
+    "comparisons": 128,
+    "rows": [
+      {
+        "P": 1,
+        "fixtures": 8,
+        "demand": 95,
+        "totalCycles": 120,
+        "modes": {
+          "cycle": {
+            "calls": 8,
+            "states": 988,
+            "transitions": 1973,
+            "peak": 28,
+            "rawPeak": 28,
+            "pruned": 0,
+            "queries": 0,
+            "fenwick": 0,
+            "compileCycles": 0,
+            "blocks": 0
+          },
+          "cyclePareto": {
+            "calls": 8,
+            "states": 692,
+            "transitions": 1381,
+            "peak": 16,
+            "rawPeak": 19,
+            "pruned": 95,
+            "queries": 829,
+            "fenwick": 2184,
+            "compileCycles": 0,
+            "blocks": 0
+          },
+          "block": {
+            "calls": 8,
+            "states": 988,
+            "transitions": 1973,
+            "peak": 28,
+            "rawPeak": 28,
+            "pruned": 0,
+            "queries": 0,
+            "fenwick": 0,
+            "compileCycles": 120,
+            "blocks": 120
+          },
+          "blockPareto": {
+            "calls": 8,
+            "states": 692,
+            "transitions": 1381,
+            "peak": 16,
+            "rawPeak": 19,
+            "pruned": 95,
+            "queries": 829,
+            "fenwick": 2184,
+            "compileCycles": 120,
+            "blocks": 120
+          }
+        }
+      },
+      {
+        "P": 4,
+        "fixtures": 8,
+        "demand": 336,
+        "totalCycles": 456,
+        "modes": {
+          "cycle": {
+            "calls": 8,
+            "states": 1822,
+            "transitions": 2217,
+            "peak": 28,
+            "rawPeak": 28,
+            "pruned": 0,
+            "queries": 0,
+            "fenwick": 0,
+            "compileCycles": 0,
+            "blocks": 0
+          },
+          "cyclePareto": {
+            "calls": 8,
+            "states": 1582,
+            "transitions": 1920,
+            "peak": 15,
+            "rawPeak": 18,
+            "pruned": 21,
+            "queries": 1619,
+            "fenwick": 4092,
+            "compileCycles": 0,
+            "blocks": 0
+          },
+          "block": {
+            "calls": 8,
+            "states": 403,
+            "transitions": 798,
+            "peak": 23,
+            "rawPeak": 23,
+            "pruned": 0,
+            "queries": 0,
+            "fenwick": 0,
+            "compileCycles": 456,
+            "blocks": 120
+          },
+          "blockPareto": {
+            "calls": 8,
+            "states": 346,
+            "transitions": 684,
+            "peak": 11,
+            "rawPeak": 14,
+            "pruned": 18,
+            "queries": 380,
+            "fenwick": 941,
+            "compileCycles": 456,
+            "blocks": 120
+          }
+        }
+      },
+      {
+        "P": 16,
+        "fixtures": 8,
+        "demand": 375,
+        "totalCycles": 1800,
+        "modes": {
+          "cycle": {
+            "calls": 8,
+            "states": 3608,
+            "transitions": 3790,
+            "peak": 7,
+            "rawPeak": 7,
+            "pruned": 0,
+            "queries": 0,
+            "fenwick": 0,
+            "compileCycles": 0,
+            "blocks": 0
+          },
+          "cyclePareto": {
+            "calls": 8,
+            "states": 3608,
+            "transitions": 3790,
+            "peak": 7,
+            "rawPeak": 7,
+            "pruned": 0,
+            "queries": 3613,
+            "fenwick": 7850,
+            "compileCycles": 0,
+            "blocks": 0
+          },
+          "block": {
+            "calls": 8,
+            "states": 190,
+            "transitions": 372,
+            "peak": 5,
+            "rawPeak": 5,
+            "pruned": 0,
+            "queries": 0,
+            "fenwick": 0,
+            "compileCycles": 1800,
+            "blocks": 120
+          },
+          "blockPareto": {
+            "calls": 8,
+            "states": 190,
+            "transitions": 372,
+            "peak": 5,
+            "rawPeak": 5,
+            "pruned": 0,
+            "queries": 195,
+            "fenwick": 417,
+            "compileCycles": 1800,
+            "blocks": 120
+          }
+        }
+      },
+      {
+        "P": 64,
+        "fixtures": 8,
+        "demand": 366,
+        "totalCycles": 7176,
+        "modes": {
+          "cycle": {
+            "calls": 8,
+            "states": 17756,
+            "transitions": 17980,
+            "peak": 15,
+            "rawPeak": 15,
+            "pruned": 0,
+            "queries": 0,
+            "fenwick": 0,
+            "compileCycles": 0,
+            "blocks": 0
+          },
+          "cyclePareto": {
+            "calls": 8,
+            "states": 17244,
+            "transitions": 17460,
+            "peak": 10,
+            "rawPeak": 14,
+            "pruned": 9,
+            "queries": 17260,
+            "fenwick": 40045,
+            "compileCycles": 0,
+            "blocks": 0
+          },
+          "block": {
+            "calls": 8,
+            "states": 232,
+            "transitions": 456,
+            "peak": 14,
+            "rawPeak": 14,
+            "pruned": 0,
+            "queries": 0,
+            "fenwick": 0,
+            "compileCycles": 7176,
+            "blocks": 120
+          },
+          "blockPareto": {
+            "calls": 8,
+            "states": 224,
+            "transitions": 440,
+            "peak": 9,
+            "rawPeak": 13,
+            "pruned": 9,
+            "queries": 240,
+            "fenwick": 552,
+            "compileCycles": 7176,
+            "blocks": 120
+          }
+        }
+      }
+    ]
+  },
+  "integrated": {
+    "status": "CCG18I_GENERIC_BLOCK_SEARCH_PASS",
+    "scope": "generic deterministic synthetic task calendars only",
+    "checks": {
+      "fixtures": 1114,
+      "feasible": 807,
+      "infeasible": 307,
+      "absoluteSchedules": 133006,
+      "legalSchedules": 94150,
+      "bankOracleNodes": 267870,
+      "oracleTraces": 14520,
+      "initialBoundChecks": 1114,
+      "initialEnvelopeTight": 661,
+      "initialEnvelopeStrict": 333,
+      "initialEnvelopeInfeasible": 120,
+      "initialEnvelopeStronger": 0,
+      "edfStronger": 2,
+      "edfExtraInfeasible": 1,
+      "edfFiniteStronger": 1,
+      "edfTight": 662,
+      "certificates": 61438,
+      "finiteIncumbents": 9736,
+      "witnessReplays": 4868,
+      "heuristicOrderChecks": 181900,
+      "strictFiniteGaps": 0,
+      "stoppedChecks": 64,
+      "resumePrefixChecks": 108,
+      "resourceInitialStronger": 0,
+      "resourceInitialExtraInfeasible": 0,
+      "resourceInitialFiniteStronger": 0,
+      "resourceInitialEqualsPrefix": 859,
+      "budgetInitialStronger": 0,
+      "budgetInitialEqualsPrefix": 859
+    },
+    "families": {
+      "threeTask": 1024,
+      "fourTask": 48,
+      "fiveTask": 16,
+      "sixTask": 16,
+      "sevenTask": 8,
+      "designed": 2
+    },
+    "metrics": {
+      "eager": {
+        "relaxStates": 112300,
+        "relaxTransitions": 289478,
+        "queueTransitions": 34,
+        "classifications": 7053,
+        "empty": 63,
+        "fastRedundant": 6868,
+        "portRedundant": 37,
+        "gap": 85,
+        "nestingChecks": 10249,
+        "endpointChecks": 490,
+        "prefixCalls": 18163,
+        "edfCalls": 4,
+        "skipEmpty": 92,
+        "skipRedundant": 18042,
+        "skipPrefixInfeasible": 2,
+        "skipWitness": 115,
+        "fallback": 4,
+        "traceSteps": 538,
+        "assignmentCycles": 534,
+        "assignmentServices": 368,
+        "productionCalls": 0,
+        "productionStates": 0,
+        "productionTransitions": 0,
+        "productionPeak": 0,
+        "productionRawPeak": 0,
+        "productionPruned": 0,
+        "productionQueries": 0,
+        "productionFenwick": 0,
+        "productionCompileCycles": 0,
+        "productionBlocks": 0,
+        "expanded": 6539,
+        "generated": 30503,
+        "accepted": 17527,
+        "exactDuplicate": 762,
+        "lowerPruned": 0,
+        "impossibleBound": 8933,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 196,
+        "heuristicCalls": 27574,
+        "windowBuilds": 13234,
+        "firstIncumbentExpansionSum": 5775,
+        "incumbentCases": 807,
+        "levelRequests": [
+          0,
+          0,
+          0,
+          0,
+          27574
+        ],
+        "levelMisses": [
+          0,
+          0,
+          0,
+          0,
+          25736
+        ],
+        "resourceCalls": 0,
+        "resourceForward": 0,
+        "resourceBackward": 0,
+        "resourceInfeasible": 0,
+        "resourcePositiveHolding": 0,
+        "resourcePositiveExcess": 0,
+        "resourcePriceStronger": 0,
+        "pops": 6539,
+        "refinementSteps": 0,
+        "refinementRaises": 0,
+        "refinementInfinity": 0,
+        "refinementRequeues": 0,
+        "refinementPruned": 0,
+        "unrefinedAtStop": 0,
+        "unrefinedDiscarded": 0,
+        "heapPushes": 17527,
+        "stalePops": 10,
+        "terminalLive": 10948
+      },
+      "lazy_prefix": {
+        "relaxStates": 112452,
+        "relaxTransitions": 289553,
+        "queueTransitions": 34,
+        "classifications": 5767,
+        "empty": 0,
+        "fastRedundant": 5659,
+        "portRedundant": 34,
+        "gap": 74,
+        "nestingChecks": 8233,
+        "endpointChecks": 450,
+        "prefixCalls": 24795,
+        "edfCalls": 4,
+        "skipEmpty": 0,
+        "skipRedundant": 6460,
+        "skipPrefixInfeasible": 0,
+        "skipWitness": 76,
+        "fallback": 4,
+        "traceSteps": 374,
+        "assignmentCycles": 370,
+        "assignmentServices": 241,
+        "productionCalls": 0,
+        "productionStates": 0,
+        "productionTransitions": 0,
+        "productionPeak": 0,
+        "productionRawPeak": 0,
+        "productionPruned": 0,
+        "productionQueries": 0,
+        "productionFenwick": 0,
+        "productionCompileCycles": 0,
+        "productionBlocks": 0,
+        "expanded": 6539,
+        "generated": 30503,
+        "accepted": 17528,
+        "exactDuplicate": 762,
+        "lowerPruned": 0,
+        "impossibleBound": 8932,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 196,
+        "heuristicCalls": 34114,
+        "windowBuilds": 13234,
+        "firstIncumbentExpansionSum": 5775,
+        "incumbentCases": 807,
+        "levelRequests": [
+          0,
+          0,
+          0,
+          27574,
+          6540
+        ],
+        "levelMisses": [
+          0,
+          0,
+          0,
+          25736,
+          6540
+        ],
+        "resourceCalls": 0,
+        "resourceForward": 0,
+        "resourceBackward": 0,
+        "resourceInfeasible": 0,
+        "resourcePositiveHolding": 0,
+        "resourcePositiveExcess": 0,
+        "resourcePriceStronger": 0,
+        "pops": 6543,
+        "refinementSteps": 6540,
+        "refinementRaises": 4,
+        "refinementInfinity": 1,
+        "refinementRequeues": 3,
+        "refinementPruned": 0,
+        "unrefinedAtStop": 10948,
+        "unrefinedDiscarded": 40,
+        "heapPushes": 17531,
+        "stalePops": 10,
+        "terminalLive": 10948
+      },
+      "lazy_resource": {
+        "relaxStates": 87623,
+        "relaxTransitions": 220529,
+        "queueTransitions": 34,
+        "classifications": 5892,
+        "empty": 0,
+        "fastRedundant": 5779,
+        "portRedundant": 34,
+        "gap": 79,
+        "nestingChecks": 8520,
+        "endpointChecks": 461,
+        "prefixCalls": 7241,
+        "edfCalls": 4,
+        "skipEmpty": 0,
+        "skipRedundant": 7156,
+        "skipPrefixInfeasible": 0,
+        "skipWitness": 81,
+        "fallback": 4,
+        "traceSteps": 398,
+        "assignmentCycles": 394,
+        "assignmentServices": 257,
+        "productionCalls": 0,
+        "productionStates": 0,
+        "productionTransitions": 0,
+        "productionPeak": 0,
+        "productionRawPeak": 0,
+        "productionPruned": 0,
+        "productionQueries": 0,
+        "productionFenwick": 0,
+        "productionCompileCycles": 0,
+        "productionBlocks": 0,
+        "expanded": 6539,
+        "generated": 30503,
+        "accepted": 17528,
+        "exactDuplicate": 762,
+        "lowerPruned": 0,
+        "impossibleBound": 8932,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 196,
+        "heuristicCalls": 34820,
+        "windowBuilds": 13234,
+        "firstIncumbentExpansionSum": 5775,
+        "incumbentCases": 807,
+        "levelRequests": [
+          0,
+          27574,
+          0,
+          0,
+          7246
+        ],
+        "levelMisses": [
+          0,
+          25736,
+          0,
+          0,
+          7241
+        ],
+        "resourceCalls": 18255,
+        "resourceForward": 59936,
+        "resourceBackward": 57274,
+        "resourceInfeasible": 767,
+        "resourcePositiveHolding": 2535,
+        "resourcePositiveExcess": 4730,
+        "resourcePriceStronger": 6008,
+        "pops": 8598,
+        "refinementSteps": 7246,
+        "refinementRaises": 2059,
+        "refinementInfinity": 1,
+        "refinementRequeues": 2058,
+        "refinementPruned": 0,
+        "unrefinedAtStop": 10247,
+        "unrefinedDiscarded": 35,
+        "heapPushes": 19586,
+        "stalePops": 10,
+        "terminalLive": 10948
+      },
+      "lazy_budget": {
+        "relaxStates": 87526,
+        "relaxTransitions": 220272,
+        "queueTransitions": 34,
+        "classifications": 5888,
+        "empty": 0,
+        "fastRedundant": 5775,
+        "portRedundant": 34,
+        "gap": 79,
+        "nestingChecks": 8506,
+        "endpointChecks": 461,
+        "prefixCalls": 7207,
+        "edfCalls": 4,
+        "skipEmpty": 0,
+        "skipRedundant": 7122,
+        "skipPrefixInfeasible": 0,
+        "skipWitness": 81,
+        "fallback": 4,
+        "traceSteps": 398,
+        "assignmentCycles": 394,
+        "assignmentServices": 257,
+        "productionCalls": 17488,
+        "productionStates": 113252,
+        "productionTransitions": 194776,
+        "productionPeak": 11,
+        "productionRawPeak": 11,
+        "productionPruned": 3158,
+        "productionQueries": 146559,
+        "productionFenwick": 325042,
+        "productionCompileCycles": 0,
+        "productionBlocks": 0,
+        "expanded": 6539,
+        "generated": 30503,
+        "accepted": 17528,
+        "exactDuplicate": 762,
+        "lowerPruned": 0,
+        "impossibleBound": 8932,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 196,
+        "heuristicCalls": 34786,
+        "windowBuilds": 13234,
+        "firstIncumbentExpansionSum": 5775,
+        "incumbentCases": 807,
+        "levelRequests": [
+          0,
+          0,
+          27574,
+          0,
+          7212
+        ],
+        "levelMisses": [
+          0,
+          0,
+          25736,
+          0,
+          7207
+        ],
+        "resourceCalls": 18255,
+        "resourceForward": 59936,
+        "resourceBackward": 57274,
+        "resourceInfeasible": 767,
+        "resourcePositiveHolding": 2535,
+        "resourcePositiveExcess": 4730,
+        "resourcePriceStronger": 6008,
+        "pops": 8564,
+        "refinementSteps": 7212,
+        "refinementRaises": 2025,
+        "refinementInfinity": 1,
+        "refinementRequeues": 2024,
+        "refinementPruned": 0,
+        "unrefinedAtStop": 10281,
+        "unrefinedDiscarded": 35,
+        "heapPushes": 19552,
+        "stalePops": 10,
+        "terminalLive": 10948
+      },
+      "lazy_block": {
+        "relaxStates": 87526,
+        "relaxTransitions": 220272,
+        "queueTransitions": 34,
+        "classifications": 5888,
+        "empty": 0,
+        "fastRedundant": 5775,
+        "portRedundant": 34,
+        "gap": 79,
+        "nestingChecks": 8506,
+        "endpointChecks": 461,
+        "prefixCalls": 7207,
+        "edfCalls": 4,
+        "skipEmpty": 0,
+        "skipRedundant": 7122,
+        "skipPrefixInfeasible": 0,
+        "skipWitness": 81,
+        "fallback": 4,
+        "traceSteps": 398,
+        "assignmentCycles": 394,
+        "assignmentServices": 257,
+        "productionCalls": 17488,
+        "productionStates": 89641,
+        "productionTransitions": 171165,
+        "productionPeak": 11,
+        "productionRawPeak": 11,
+        "productionPruned": 3158,
+        "productionQueries": 122948,
+        "productionFenwick": 274924,
+        "productionCompileCycles": 57274,
+        "productionBlocks": 46140,
+        "expanded": 6539,
+        "generated": 30503,
+        "accepted": 17528,
+        "exactDuplicate": 762,
+        "lowerPruned": 0,
+        "impossibleBound": 8932,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 196,
+        "heuristicCalls": 34786,
+        "windowBuilds": 13234,
+        "firstIncumbentExpansionSum": 5775,
+        "incumbentCases": 807,
+        "levelRequests": [
+          0,
+          0,
+          27574,
+          0,
+          7212
+        ],
+        "levelMisses": [
+          0,
+          0,
+          25736,
+          0,
+          7207
+        ],
+        "resourceCalls": 18255,
+        "resourceForward": 59936,
+        "resourceBackward": 57274,
+        "resourceInfeasible": 767,
+        "resourcePositiveHolding": 2535,
+        "resourcePositiveExcess": 4730,
+        "resourcePriceStronger": 6008,
+        "pops": 8564,
+        "refinementSteps": 7212,
+        "refinementRaises": 2025,
+        "refinementInfinity": 1,
+        "refinementRequeues": 2024,
+        "refinementPruned": 0,
+        "unrefinedAtStop": 10281,
+        "unrefinedDiscarded": 35,
+        "heapPushes": 19552,
+        "stalePops": 10,
+        "terminalLive": 10948
+      },
+      "lazy_block_full": {
+        "relaxStates": 87526,
+        "relaxTransitions": 220272,
+        "queueTransitions": 34,
+        "classifications": 5888,
+        "empty": 0,
+        "fastRedundant": 5775,
+        "portRedundant": 34,
+        "gap": 79,
+        "nestingChecks": 8506,
+        "endpointChecks": 461,
+        "prefixCalls": 7207,
+        "edfCalls": 4,
+        "skipEmpty": 0,
+        "skipRedundant": 7122,
+        "skipPrefixInfeasible": 0,
+        "skipWitness": 81,
+        "fallback": 4,
+        "traceSteps": 398,
+        "assignmentCycles": 394,
+        "assignmentServices": 257,
+        "productionCalls": 17488,
+        "productionStates": 91066,
+        "productionTransitions": 174015,
+        "productionPeak": 11,
+        "productionRawPeak": 11,
+        "productionPruned": 0,
+        "productionQueries": 0,
+        "productionFenwick": 0,
+        "productionCompileCycles": 57274,
+        "productionBlocks": 46140,
+        "expanded": 6539,
+        "generated": 30503,
+        "accepted": 17528,
+        "exactDuplicate": 762,
+        "lowerPruned": 0,
+        "impossibleBound": 8932,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 196,
+        "heuristicCalls": 34786,
+        "windowBuilds": 13234,
+        "firstIncumbentExpansionSum": 5775,
+        "incumbentCases": 807,
+        "levelRequests": [
+          0,
+          0,
+          27574,
+          0,
+          7212
+        ],
+        "levelMisses": [
+          0,
+          0,
+          25736,
+          0,
+          7207
+        ],
+        "resourceCalls": 18255,
+        "resourceForward": 59936,
+        "resourceBackward": 57274,
+        "resourceInfeasible": 767,
+        "resourcePositiveHolding": 2535,
+        "resourcePositiveExcess": 4730,
+        "resourcePriceStronger": 6008,
+        "pops": 8564,
+        "refinementSteps": 7212,
+        "refinementRaises": 2025,
+        "refinementInfinity": 1,
+        "refinementRequeues": 2024,
+        "refinementPruned": 0,
+        "unrefinedAtStop": 10281,
+        "unrefinedDiscarded": 35,
+        "heapPushes": 19552,
+        "stalePops": 10,
+        "terminalLive": 10948
+      }
+    },
+    "envelopeGap": {
+      "windows": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "trace": [
+        {
+          "u": 1,
+          "q": 1,
+          "cumulative": 1,
+          "lower": 0,
+          "upper": 1
+        },
+        {
+          "u": 2,
+          "q": 0,
+          "cumulative": 1,
+          "lower": 1,
+          "upper": 2
+        },
+        {
+          "u": 3,
+          "q": 1,
+          "cumulative": 2,
+          "lower": 2,
+          "upper": 2
+        }
+      ],
+      "assignable": false
+    },
+    "selected": [
+      {
+        "tag": "threeTask",
+        "m": {
+          "P": 2,
+          "B": 2,
+          "H": 2,
+          "J": 1,
+          "W": 1,
+          "O": 2,
+          "S": 3,
+          "M": 1,
+          "V": 2,
+          "D": 1,
+          "lambda": 1,
+          "T": 6,
+          "cap": 6,
+          "d": [
+            1,
+            1,
+            1
+          ],
+          "release": [
+            0,
+            0,
+            1
+          ],
+          "magic": [
+            1,
+            1,
+            0
+          ],
+          "edges": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "intervals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        "exact": 11,
+        "results": {
+          "eager": {
+            "initialBound": 11,
+            "expanded": 6,
+            "pops": 6,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 6,
+                "expanded": 6,
+                "raw": 11,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          },
+          "lazy_prefix": {
+            "initialBound": 11,
+            "expanded": 6,
+            "pops": 6,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 6,
+                "expanded": 6,
+                "raw": 11,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          },
+          "lazy_resource": {
+            "initialBound": 10,
+            "expanded": 6,
+            "pops": 10,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 10,
+                "lower": 10,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 10,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 10,
+                "expanded": 6,
+                "raw": 11,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          },
+          "lazy_budget": {
+            "initialBound": 10,
+            "expanded": 6,
+            "pops": 10,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 10,
+                "lower": 10,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 10,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 10,
+                "expanded": 6,
+                "raw": 11,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          },
+          "lazy_block": {
+            "initialBound": 10,
+            "expanded": 6,
+            "pops": 10,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 10,
+                "lower": 10,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 10,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 10,
+                "expanded": 6,
+                "raw": 11,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          },
+          "lazy_block_full": {
+            "initialBound": 10,
+            "expanded": 6,
+            "pops": 10,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 10,
+                "lower": 10,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 10,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 10,
+                "expanded": 6,
+                "raw": 11,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          }
+        }
+      },
+      {
+        "tag": "fourTask",
+        "m": {
+          "P": 1,
+          "B": 1,
+          "H": 2,
+          "J": 2,
+          "W": 2,
+          "O": 1,
+          "S": 4,
+          "M": 2,
+          "V": 1,
+          "D": 3,
+          "lambda": 2,
+          "T": 7,
+          "cap": 8,
+          "d": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "release": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "magic": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              1,
+              3,
+              0
+            ]
+          ],
+          "intervals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              3,
+              1
+            ]
+          ]
+        },
+        "exact": 31,
+        "results": {
+          "eager": {
+            "initialBound": 29,
+            "expanded": 12,
+            "pops": 12,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 12,
+                "expanded": 12,
+                "raw": 31,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          },
+          "lazy_prefix": {
+            "initialBound": 29,
+            "expanded": 12,
+            "pops": 12,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 12,
+                "expanded": 12,
+                "raw": 31,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          },
+          "lazy_resource": {
+            "initialBound": 29,
+            "expanded": 12,
+            "pops": 13,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 13,
+                "expanded": 12,
+                "raw": 31,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          },
+          "lazy_budget": {
+            "initialBound": 29,
+            "expanded": 12,
+            "pops": 13,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 13,
+                "expanded": 12,
+                "raw": 31,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          },
+          "lazy_block": {
+            "initialBound": 29,
+            "expanded": 12,
+            "pops": 13,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 13,
+                "expanded": 12,
+                "raw": 31,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          },
+          "lazy_block_full": {
+            "initialBound": 29,
+            "expanded": 12,
+            "pops": 13,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 13,
+                "expanded": 12,
+                "raw": 31,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          }
+        }
+      },
+      {
+        "tag": "sixTask",
+        "m": {
+          "P": 1,
+          "B": 1,
+          "H": 2,
+          "J": 2,
+          "W": 2,
+          "O": 1,
+          "S": 4,
+          "M": 2,
+          "V": 1,
+          "D": 3,
+          "lambda": 2,
+          "T": 9,
+          "cap": 12,
+          "d": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            1
+          ],
+          "release": [
+            0,
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "magic": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              2,
+              4,
+              0
+            ],
+            [
+              1,
+              3,
+              1
+            ],
+            [
+              3,
+              5,
+              0
+            ]
+          ],
+          "intervals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              4,
+              4,
+              1
+            ],
+            [
+              5,
+              5,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              1,
+              3,
+              1
+            ],
+            [
+              3,
+              5,
+              1
+            ]
+          ]
+        },
+        "exact": 47,
+        "results": {
+          "eager": {
+            "initialBound": 47,
+            "expanded": 9,
+            "pops": 9,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 9,
+                "expanded": 9,
+                "raw": 47,
+                "lower": 47,
+                "upper": 47
+              }
+            ],
+            "witness": {
+              "s": [
+                3,
+                5,
+                4,
+                7,
+                6,
+                8
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 47
+            }
+          },
+          "lazy_prefix": {
+            "initialBound": 47,
+            "expanded": 9,
+            "pops": 9,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 9,
+                "expanded": 9,
+                "raw": 47,
+                "lower": 47,
+                "upper": 47
+              }
+            ],
+            "witness": {
+              "s": [
+                3,
+                5,
+                4,
+                7,
+                6,
+                8
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 47
+            }
+          },
+          "lazy_resource": {
+            "initialBound": 47,
+            "expanded": 9,
+            "pops": 9,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 9,
+                "expanded": 9,
+                "raw": 47,
+                "lower": 47,
+                "upper": 47
+              }
+            ],
+            "witness": {
+              "s": [
+                3,
+                5,
+                4,
+                7,
+                6,
+                8
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 47
+            }
+          },
+          "lazy_budget": {
+            "initialBound": 47,
+            "expanded": 9,
+            "pops": 9,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 9,
+                "expanded": 9,
+                "raw": 47,
+                "lower": 47,
+                "upper": 47
+              }
+            ],
+            "witness": {
+              "s": [
+                3,
+                5,
+                4,
+                7,
+                6,
+                8
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 47
+            }
+          },
+          "lazy_block": {
+            "initialBound": 47,
+            "expanded": 9,
+            "pops": 9,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 9,
+                "expanded": 9,
+                "raw": 47,
+                "lower": 47,
+                "upper": 47
+              }
+            ],
+            "witness": {
+              "s": [
+                3,
+                5,
+                4,
+                7,
+                6,
+                8
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 47
+            }
+          },
+          "lazy_block_full": {
+            "initialBound": 47,
+            "expanded": 9,
+            "pops": 9,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 9,
+                "expanded": 9,
+                "raw": 47,
+                "lower": 47,
+                "upper": 47
+              }
+            ],
+            "witness": {
+              "s": [
+                3,
+                5,
+                4,
+                7,
+                6,
+                8
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 47
+            }
+          }
+        }
+      },
+      {
+        "tag": "sevenTask",
+        "m": {
+          "P": 2,
+          "B": 2,
+          "H": 2,
+          "J": 1,
+          "W": 1,
+          "O": 2,
+          "S": 3,
+          "M": 1,
+          "V": 2,
+          "D": 1,
+          "lambda": 1,
+          "T": 10,
+          "cap": 14,
+          "d": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "release": [
+            0,
+            1,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "magic": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              4,
+              6,
+              0
+            ],
+            [
+              1,
+              3,
+              0
+            ],
+            [
+              3,
+              5,
+              0
+            ],
+            [
+              5,
+              6,
+              0
+            ]
+          ],
+          "intervals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              4,
+              4,
+              1
+            ],
+            [
+              5,
+              5,
+              1
+            ],
+            [
+              6,
+              6,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              4,
+              6,
+              1
+            ],
+            [
+              1,
+              3,
+              1
+            ],
+            [
+              3,
+              5,
+              1
+            ],
+            [
+              5,
+              6,
+              1
+            ]
+          ]
+        },
+        "exact": 33,
+        "results": {
+          "eager": {
+            "initialBound": 31,
+            "expanded": 13,
+            "pops": 13,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 13,
+                "expanded": 13,
+                "raw": 33,
+                "lower": 33,
+                "upper": 33
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                4,
+                5,
+                6,
+                7,
+                7,
+                8
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  0,
+                  0
+                ],
+                null
+              ],
+              "c": 33
+            }
+          },
+          "lazy_prefix": {
+            "initialBound": 31,
+            "expanded": 13,
+            "pops": 13,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 13,
+                "expanded": 13,
+                "raw": 33,
+                "lower": 33,
+                "upper": 33
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                4,
+                5,
+                6,
+                7,
+                7,
+                8
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  0,
+                  0
+                ],
+                null
+              ],
+              "c": 33
+            }
+          },
+          "lazy_resource": {
+            "initialBound": 29,
+            "expanded": 13,
+            "pops": 38,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 29,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 16,
+                "expanded": 5,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 38,
+                "expanded": 13,
+                "raw": 33,
+                "lower": 33,
+                "upper": 33
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                4,
+                5,
+                6,
+                7,
+                7,
+                8
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  0,
+                  0
+                ],
+                null
+              ],
+              "c": 33
+            }
+          },
+          "lazy_budget": {
+            "initialBound": 29,
+            "expanded": 13,
+            "pops": 32,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 29,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 16,
+                "expanded": 5,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 32,
+                "expanded": 13,
+                "raw": 33,
+                "lower": 33,
+                "upper": 33
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                4,
+                5,
+                6,
+                7,
+                7,
+                8
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  0,
+                  0
+                ],
+                null
+              ],
+              "c": 33
+            }
+          },
+          "lazy_block": {
+            "initialBound": 29,
+            "expanded": 13,
+            "pops": 32,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 29,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 16,
+                "expanded": 5,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 32,
+                "expanded": 13,
+                "raw": 33,
+                "lower": 33,
+                "upper": 33
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                4,
+                5,
+                6,
+                7,
+                7,
+                8
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  0,
+                  0
+                ],
+                null
+              ],
+              "c": 33
+            }
+          },
+          "lazy_block_full": {
+            "initialBound": 29,
+            "expanded": 13,
+            "pops": 32,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 29,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 16,
+                "expanded": 5,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 32,
+                "expanded": 13,
+                "raw": 33,
+                "lower": 33,
+                "upper": 33
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                4,
+                5,
+                6,
+                7,
+                7,
+                8
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  0,
+                  0
+                ],
+                null
+              ],
+              "c": 33
+            }
+          }
+        }
+      },
+      {
+        "tag": "designed",
+        "m": {
+          "T": 5,
+          "cap": 2,
+          "d": [
+            1,
+            2
+          ],
+          "release": [
+            2,
+            3
+          ],
+          "magic": [
+            1,
+            1
+          ],
+          "edges": [],
+          "intervals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "P": 2,
+          "B": 1,
+          "H": 1,
+          "J": 1,
+          "W": 1,
+          "O": 1,
+          "S": 0,
+          "M": 1,
+          "V": 0,
+          "D": 0,
+          "lambda": 1
+        },
+        "exact": 6,
+        "results": {
+          "eager": {
+            "initialBound": 6,
+            "expanded": 5,
+            "pops": 5,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 5,
+                "expanded": 5,
+                "raw": 6,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          },
+          "lazy_prefix": {
+            "initialBound": 5,
+            "expanded": 5,
+            "pops": 8,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 5,
+                "lower": 5,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 5,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 8,
+                "expanded": 5,
+                "raw": 6,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          },
+          "lazy_resource": {
+            "initialBound": 5,
+            "expanded": 5,
+            "pops": 8,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 5,
+                "lower": 5,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 5,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 8,
+                "expanded": 5,
+                "raw": 6,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          },
+          "lazy_budget": {
+            "initialBound": 5,
+            "expanded": 5,
+            "pops": 8,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 5,
+                "lower": 5,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 5,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 8,
+                "expanded": 5,
+                "raw": 6,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          },
+          "lazy_block": {
+            "initialBound": 5,
+            "expanded": 5,
+            "pops": 8,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 5,
+                "lower": 5,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 5,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 8,
+                "expanded": 5,
+                "raw": 6,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          },
+          "lazy_block_full": {
+            "initialBound": 5,
+            "expanded": 5,
+            "pops": 8,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 5,
+                "lower": 5,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 5,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 8,
+                "expanded": 5,
+                "raw": 6,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          }
+        }
+      },
+      {
+        "tag": "designed",
+        "m": {
+          "T": 5,
+          "cap": 3,
+          "d": [
+            1,
+            2,
+            2
+          ],
+          "release": [
+            2,
+            3,
+            3
+          ],
+          "magic": [
+            1,
+            1,
+            1
+          ],
+          "edges": [],
+          "intervals": [],
+          "P": 1,
+          "B": 2,
+          "H": 4,
+          "J": 1,
+          "W": 1,
+          "O": 1,
+          "S": 0,
+          "M": 0,
+          "V": 0,
+          "D": 0,
+          "lambda": 0
+        },
+        "exact": "infeasible",
+        "results": {
+          "eager": {
+            "initialBound": "infeasible",
+            "expanded": 0,
+            "pops": 0,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          },
+          "lazy_prefix": {
+            "initialBound": 2,
+            "expanded": 0,
+            "pops": 1,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 2,
+                "lower": 2,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          },
+          "lazy_resource": {
+            "initialBound": 2,
+            "expanded": 0,
+            "pops": 1,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 2,
+                "lower": 2,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          },
+          "lazy_budget": {
+            "initialBound": 2,
+            "expanded": 0,
+            "pops": 1,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 2,
+                "lower": 2,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          },
+          "lazy_block": {
+            "initialBound": 2,
+            "expanded": 0,
+            "pops": 1,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 2,
+                "lower": 2,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          },
+          "lazy_block_full": {
+            "initialBound": 2,
+            "expanded": 0,
+            "pops": 1,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 2,
+                "lower": 2,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          }
+        }
+      }
+    ],
+    "limitations": [
+      "All refinements are generic independent-window bounds; precedence and occupancy correlations remain relaxed.",
+      "Expansion and frontier counts are not runtime benchmarks.",
+      "No full-size inherited schedule, hardware, coherent simulation, or Lean proof."
+    ]
+  }
+}
