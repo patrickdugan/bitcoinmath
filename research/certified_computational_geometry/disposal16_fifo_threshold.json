@@ -1,0 +1,183 @@
+{
+  "status": "CCG16_FIFO_BOB_THRESHOLD_PASS",
+  "source": "activation15_r8_n32_fifo.json",
+  "weights": {
+    "warm": 2,
+    "on": 256,
+    "start": 2048,
+    "hold": 1,
+    "spill": 1
+  },
+  "oldCost": 811152,
+  "threshold": 70553,
+  "below": {
+    "discard": 70552,
+    "cost": 811144,
+    "discarded": 8,
+    "area": 7328,
+    "on": 917,
+    "starts": 2
+  },
+  "at": {
+    "discard": 70553,
+    "cost": 811152,
+    "discarded": 8,
+    "area": 7328,
+    "on": 917,
+    "starts": 2
+  },
+  "probes": [
+    {
+      "discard": 74666,
+      "cost": 811152,
+      "discarded": 0,
+      "area": 571744,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 37333,
+      "cost": 545392,
+      "discarded": 8,
+      "area": 7328,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 56000,
+      "cost": 694728,
+      "discarded": 8,
+      "area": 7328,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 65333,
+      "cost": 769392,
+      "discarded": 8,
+      "area": 7328,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 70000,
+      "cost": 806728,
+      "discarded": 8,
+      "area": 7328,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 72333,
+      "cost": 811152,
+      "discarded": 0,
+      "area": 571744,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 71167,
+      "cost": 811152,
+      "discarded": 0,
+      "area": 571744,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 70584,
+      "cost": 811152,
+      "discarded": 0,
+      "area": 571744,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 70292,
+      "cost": 809064,
+      "discarded": 8,
+      "area": 7328,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 70438,
+      "cost": 810232,
+      "discarded": 8,
+      "area": 7328,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 70511,
+      "cost": 810816,
+      "discarded": 8,
+      "area": 7328,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 70548,
+      "cost": 811112,
+      "discarded": 8,
+      "area": 7328,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 70566,
+      "cost": 811152,
+      "discarded": 0,
+      "area": 571744,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 70557,
+      "cost": 811152,
+      "discarded": 0,
+      "area": 571744,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 70553,
+      "cost": 811152,
+      "discarded": 8,
+      "area": 7328,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 70551,
+      "cost": 811136,
+      "discarded": 8,
+      "area": 7328,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 70552,
+      "cost": 811144,
+      "discarded": 8,
+      "area": 7328,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 70553,
+      "cost": 811152,
+      "discarded": 8,
+      "area": 7328,
+      "on": 917,
+      "starts": 2
+    },
+    {
+      "discard": 70552,
+      "cost": 811144,
+      "discarded": 8,
+      "area": 7328,
+      "on": 917,
+      "starts": 2
+    }
+  ]
+}
