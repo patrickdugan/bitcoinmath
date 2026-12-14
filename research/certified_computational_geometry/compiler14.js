@@ -196,12 +196,13 @@ function CCG14(B,D,E,J,K){
     }
     return{cases,colorCases};
   }
-  function runTests(group="all",chunk=null){
+  function runTests(group="all",chunk=null,caseIndex=null){
     ck(["all","small","large"].includes(group),"test group");
     ck(chunk===null||group==="large"&&Number.isInteger(chunk)&&chunk>=0&&chunk<3,"test chunk");
+    ck(caseIndex===null||group==="large"&&chunk===null&&Number.isInteger(caseIndex)&&caseIndex>=0&&caseIndex<9,"test case");
     const banks=bankTests(),channels=[];
     let index=0;
-    const include=()=>chunk===null||Math.floor(index++/3)===chunk;
+    const include=()=>{const i=index++;return caseIndex!==null?i===caseIndex:chunk===null||Math.floor(i/3)===chunk;};
     const fixtures=group==="small"?[[1,2,1],[1,3,1],[2,2,1]]:group==="large"?[[2,3,2]]:[[1,2,1],[1,3,1],[2,2,1],[2,3,2]];
     for(const [r,N,w] of fixtures){
       const P0=E.compile(r,N,w,true,"prefix"),P1=K.compile(r,N,w,{lanes:r,recordCap:r*Math.floor(E.helpers.geometry(N,w,true).ops.length/2),policy:"suffix",fanBudget:4,fanMax:2,kind:"stream"});
@@ -216,7 +217,7 @@ function CCG14(B,D,E,J,K){
       channels.push({...E.fullTest(2,3,2,true,"stream",2,true,{...P,stages:L.mapped}),policy:"critical",originalWidth:Math.max(L.oldPeakAlice,L.oldPeakBob),reusedWidth:Math.max(L.peakAlice,L.peakBob),bankAudited:true});
     }
     ck(channels.every(x=>x.garbage===0&&Math.abs(x.fidelity-x.expected)<1e-9),"remapped channel");
-    return{status:"CCG14_TESTS_PASS",group,...(chunk===null?{}:{chunk}),banks,channels,counts:{channels:channels.length,localOutcomes:sum(channels.map(x=>x.local)),bankChecks:banks.cases,intervalChecks:banks.colorCases}};
+    return{status:"CCG14_TESTS_PASS",group,...(chunk===null?{}:{chunk}),...(caseIndex===null?{}:{caseIndex}),banks,channels,counts:{channels:channels.length,localOutcomes:sum(channels.map(x=>x.local)),bankChecks:banks.cases,intervalChecks:banks.colorCases}};
   }
   // Independent reuse witness. Two separately clean AND ancillas
   // have disjoint lifetimes; the shared control enforces the required
@@ -292,5 +293,5 @@ function CCG14(B,D,E,J,K){
   return{runAll,runTests,runSize,emit,bankTests,reuseTests};
 }
 const B=require("./compiler08.js")(),C=require("./compiler09.js")(B),D=require("./compiler10.js")(B,C),E=require("./compiler11.js")(B,D),J=require("./compiler12.js")(B,D,E),K=require("./compiler13.js")(B,D,E,J),api=CCG14(B,D,E,J,K);
-if(require.main===module){const a=process.argv.slice(2),v=a[0]==="--tests"?api.runTests(a[1]||"all",a[2]===undefined?null:Number(a[2])):a[0]==="--reuse"?api.reuseTests():a[0]==="--size"?api.runSize(...a.slice(1,5).map(Number),a[5]||"all"):a[0]==="--emit"?api.emit(...a.slice(1,4).map(Number),a[4]||"batch4-buffered"):api.runAll();console.log(JSON.stringify(v,(_,x)=>typeof x==="bigint"?String(x):x,2));}
+if(require.main===module){const a=process.argv.slice(2),v=a[0]==="--tests"?api.runTests(a[1]||"all",a[2]===undefined?null:Number(a[2])):a[0]==="--case"?api.runTests("large",null,Number(a[1])):a[0]==="--reuse"?api.reuseTests():a[0]==="--size"?api.runSize(...a.slice(1,5).map(Number),a[5]||"all"):a[0]==="--emit"?api.emit(...a.slice(1,4).map(Number),a[4]||"batch4-buffered"):api.runAll();console.log(JSON.stringify(v,(_,x)=>typeof x==="bigint"?String(x):x,2));}
 module.exports=CCG14;
