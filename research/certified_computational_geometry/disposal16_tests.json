@@ -1,0 +1,53 @@
+{
+  "status": "CCG16_DISPOSAL_OPTIMA_PASS",
+  "cases": 12288,
+  "feasible": 4736,
+  "improved": 1097,
+  "discarded": 1261,
+  "highPriceMatches": 1184,
+  "monotone": 3552,
+  "checkpoint": {
+    "on": 7,
+    "starts": 3,
+    "productive": 4,
+    "produced": 8,
+    "spilled": 0,
+    "discarded": 2,
+    "used": 6,
+    "stock": 0,
+    "peak": 2,
+    "area": 0,
+    "cost": 90,
+    "runs": [
+      [
+        1,
+        2
+      ],
+      [
+        511,
+        513
+      ],
+      [
+        1023,
+        1024
+      ]
+    ],
+    "drops": [
+      [
+        2,
+        1
+      ],
+      [
+        513,
+        1
+      ]
+    ],
+    "states": 12,
+    "periods": 1025,
+    "reachable": 12237,
+    "transitions": 24451,
+    "suffixVisits": 12282,
+    "checkpointSlots": 48,
+    "backtrackSlots": 6144
+  }
+}
