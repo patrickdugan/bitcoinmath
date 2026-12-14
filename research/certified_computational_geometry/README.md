@@ -63,3 +63,9 @@ The optimal scalar block fidelity can be attained by cyclic intervals in one fre
 [Executable reversible circuits and charged-link break-even](CCG08.md)
 
 `compiler08.js` emits elementary logical gate IR for two deterministic full-ball implementations and a direct exact control. The default invocation runs exhaustive small encoder tests, small coherent statevector simulations, precision diagnostics and streaming gate/depth/width counts. `--emit 2 2 1` emits the selected-word example. The first optimized compiler saves communication but has much larger local costs than direct evaluation. See the manuscript and receipt for the explicit accounting assumptions and remaining gaps.
+
+## CCG-09
+
+[Coherent sparse packets, reversible sorting and block-size trade-offs](CCG09.md)
+
+`compiler09.js` trades a few additional link qubits for a much simpler reversible mask/packet sorter and input-independent Fourier preparation. It compiles four routing/preparation variants and uses an exact equal-block budget DP, with separate parallel and sequential resource charges. The CCG-08 baseline remains reproducible. Run `node compiler09.js` and compare `compiler09_receipt.json`; `--emit 2 2 1` emits the small sample. The results are logical IR counts and finite regressions, not hardware timing.
