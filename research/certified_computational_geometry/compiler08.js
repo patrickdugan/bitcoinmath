@@ -99,7 +99,7 @@ function CCG08(){
     steps.push(e=>run(updates,e,true),e=>run(init,e,true));
     return{name:"B_prepare",party:"B",A,steps};
   }
-  function rankLayout(M,decode=false){
+  function rankLayout(M,decode=false,lookup=false){
     const {r,N,l,k}=M,A=alloc();
     const x={A,data:A.a(decode?"p":"q",r*N)};
     if(!decode)x.F=A.a("F",N);
@@ -108,6 +108,7 @@ function CCG08(){
     x.j=A.a("budget",k);x.prefix=A.a("prefix",1)[0];x.flag=A.a("flag",1)[0];
     if(decode)x.cmp=A.a("cmp",1)[0];
     x.carry=A.a("carry",Math.max(l,k));x.work=A.a("mc",Math.max(r,k+2));
+    if(lookup){x.selected=A.a("selected",l+(decode?1:0));if(decode)x.masked=A.a("masked",l)}
     return x;
   }
   function budgetStep(x,d,delta,e){
@@ -163,11 +164,90 @@ function CCG08(){
     }
     return steps;
   }
-  function compress(M){
+  // One table selection followed by one variable-word arithmetic pass,
+  // instead of a separate full-width arithmetic pass per table entry.
+  function wordAdd(e,x,y,c,subtract=false){
+    const n=x.length;check(y.length>=n&&c.length>=n-1,"word adder width");
+    function carry(i,f){
+      const a=x[i],b=y[i],z=c[i];
+      if(subtract)f(["X",a]);
+      f(["CCX",a,b,z]);
+      if(i){f(["CCX",a,c[i-1],z]);f(["CCX",b,c[i-1],z])}
+      if(subtract)f(["X",a]);
+    }
+    for(let i=0;i<n-1;i++)carry(i,e);
+    for(let i=n-1;i>=0;i--){
+      e(["CX",y[i],x[i]]);
+      if(i){e(["CX",c[i-1],x[i]]);reverseBlock(e,f=>carry(i-1,f))}
+    }
+  }
+  function geWord(e,x,y,target,c,work){
+    const n=x.length;check(y.length===n+1&&c.length>=n,"word comparator width");
+    function borrow(i,f){
+      f(["X",x[i]]);f(["CCX",x[i],y[i],c[i]]);
+      if(i){f(["CCX",x[i],c[i-1],c[i]]);f(["CCX",y[i],c[i-1],c[i]])}
+      f(["X",x[i]]);
+    }
+    for(let i=0;i<n;i++)borrow(i,e);
+    const controls=n?[y[n],c[n-1]]:[y[n]];
+    mcx(e,controls,controls.map(()=>0),target,work);
+    for(let i=n-1;i>=0;i--)reverseBlock(e,f=>borrow(i,f));
+  }
+  function selectCount(M,x,i,b,prev,d,conditionOnDigit,e){
+    for(let a=0;a<=M.w;a++)for(let p=0;p<=(prev.length?1:0);p++){
+      const C=M.zeroCount(i,b,a,p),bits=x.selected.filter((_,j)=>one(C,j));
+      if(!bits.length)continue;
+      const ext=[[x.prefix,p],...(conditionOnDigit?[[d[b],1]]:[])];
+      eq(e,x.j,a,ext,x.flag,x.work);
+      for(const z of bits)e(["CX",x.flag,z]);
+      eq(e,x.j,a,ext,x.flag,x.work);
+    }
+  }
+  function lookupRankBody(M,x){
+    const {r,N,w}=M,steps=[e=>setConst(e,x.j,w)],updates=[];
+    for(let i=0;i<N;i++){
+      const d=x.freq.slice(i*r,(i+1)*r);
+      for(let b=r-1;b>=0;b--){
+        const prev=d.slice(b+1);
+        steps.push(e=>{
+          nz(e,prev,x.prefix,x.work);
+          selectCount(M,x,i,b,prev,d,true,e);
+          wordAdd(e,x.code,x.selected,x.carry);
+          selectCount(M,x,i,b,prev,d,true,e);
+          nz(e,prev,x.prefix,x.work);
+        });
+      }
+      const f=e=>budgetStep(x,d,-1,e);updates.push(f);steps.push(f);
+    }
+    steps.push(e=>run(updates,e,true),e=>setConst(e,x.j,w));return steps;
+  }
+  function lookupDecodeBody(M,x){
+    const {r,N,w}=M,steps=[e=>{setConst(e,x.j,w);for(let i=0;i<x.code.length;i++)e(["CX",x.code[i],x.rem[i]])}];
+    for(let i=0;i<N;i++){
+      const d=x.freq.slice(i*r,(i+1)*r);
+      for(let b=r-1;b>=0;b--){
+        const prev=d.slice(b+1);
+        steps.push(e=>{
+          nz(e,prev,x.prefix,x.work);
+          selectCount(M,x,i,b,prev,d,false,e);
+          geWord(e,x.rem,x.selected,d[b],x.carry,x.work);
+          for(let k=0;k<x.masked.length;k++)e(["CCX",d[b],x.selected[k],x.masked[k]]);
+          wordAdd(e,x.rem,x.masked,x.carry,true);
+          for(let k=x.masked.length-1;k>=0;k--)e(["CCX",d[b],x.selected[k],x.masked[k]]);
+          selectCount(M,x,i,b,prev,d,false,e);
+          nz(e,prev,x.prefix,x.work);
+        });
+      }
+      steps.push(e=>budgetStep(x,d,-1,e));
+    }
+    return steps;
+  }
+  function compress(M,lookup=false){
     const {r,N}=M,P=prep(M);
-    const B=rankLayout(M),D=rankLayout(M,true),C=rankLayout(M);
+    const B=rankLayout(M,false,lookup),D=rankLayout(M,true,lookup),C=rankLayout(M,false,lookup);
     const freq=(x,e)=>{for(let i=0;i<r*N;i++)e(["CCX",x.data[i],x.F[Math.floor(i/r)],x.freq[i]])};
-    const rb=rankBody(M,B),dc=decodeBody(M,D),rc=rankBody(M,C);
+    const rank=lookup?lookupRankBody:rankBody,decode=lookup?lookupDecodeBody:decodeBody;
+    const rb=rank(M,B),dc=decode(M,D),rc=rank(M,C);
     const tx={name:"B_encode",party:"B",A:B.A,steps:[e=>freq(B,e),...rb,e=>freq(B,e)]};
     const act={name:"A_phase_erase",party:"A",A:D.A,steps:[...dc,e=>{for(let i=0;i<r*N;i++)e(["CZ",D.data[i],D.freq[i]])},e=>run(dc,e,true),e=>{for(const b of D.code)e(["H",b]);for(const b of D.code)e(["M",b])}]};
     const corr={name:"B_correct",party:"B",A:C.A,steps:[e=>freq(C,e),...rc,e=>{for(let i=0;i<C.code.length;i++)e(["ZC",C.code[i],i])},e=>run(rc,e,true),e=>freq(C,e),e=>{for(const b of C.F)e(["H",b])}]};
@@ -217,8 +297,8 @@ function CCG08(){
   function digits(v,r,N){const a=Array(N).fill(0);for(let i=N-1;i>=0;i--){a[i]=v%2**r;v=Math.floor(v/2**r)}return a}
   const packed=(x,r)=>x.reduce((a,z,i)=>a+(BigInt(z)<<BigInt(i*r)),0n);
   const wt=x=>x.filter(y=>y!==0).length;
-  function encTest(r,N,w){
-    const M=model(r,N,w),S=compress(M),tx=S.stages[1],dec=S.decoder;
+  function encTest(r,N,w,lookup=false){
+    const M=model(r,N,w),S=compress(M,lookup),tx=S.stages[1],dec=S.decoder;
     const tg=gateList(tx),dg=gateList(dec),di=gateList(dec,true);
     let k=0n,invalid=0;
     for(let v=0;v<2**(r*N);v++){
@@ -232,7 +312,7 @@ function CCG08(){
       basisApply(b,di);for(const [name,ids] of Object.entries(dec.A.reg))check(read(b,ids)===(name==="code"?k:0n),"decoder inverse "+name);
       k++;
     }
-    check(k===M.L,"lex count");return{r,N,w,valid:Number(k),invalid};
+    check(k===M.L,"lex count");return{r,N,w,lookup,valid:Number(k),invalid};
   }
   const bi=i=>1n<<BigInt(i);
   const has=(x,i)=>Boolean(x&bi(i));
@@ -241,8 +321,8 @@ function CCG08(){
   const extract=(x,ids)=>ids.reduce((s,b,i)=>s+(has(x,b)?bi(i):0n),0n);
   const mask=ids=>ids.reduce((s,b)=>s|bi(b),0n);
   const norm=s=>[...s.values()].reduce((a,b)=>a+b*b,0);
-  function simulate(M,terms,exact=false,angleBits=null){
-    const {r,N,l}=M,codeLen=exact?r*N:l,stages=exact?direct(M):compress(M).stages;
+  function simulate(M,terms,exact=false,angleBits=null,lookup=false){
+    const {r,N,l}=M,codeLen=exact?r*N:l,stages=exact?direct(M):compress(M,lookup).stages;
     const A=alloc(),p=A.a("p",r*N),q=A.a("q",r*N),F=A.a("F",N),code=A.a("code",codeLen),ref=A.a("ref",3),keep=mask([...p,...q,...F,...ref]),codeMask=mask(code);
     const init=new Map(),target=new Map();
     let termMass=0,gSum=0;
@@ -338,25 +418,25 @@ function CCG08(){
   }
   function runAll(){
     const encoding=[];
-    for(const [r,N] of [[1,2],[1,3],[2,1],[2,2],[2,3],[3,2]])for(let w=0;w<=N;w++)encoding.push(encTest(r,N,w));
+    for(const [r,N] of [[1,2],[1,3],[2,1],[2,2],[2,3],[3,2]])for(let w=0;w<=N;w++)for(const lookup of [false,true])encoding.push(encTest(r,N,w,lookup));
     const coherent=[];
     for(const [r,N,w] of [[1,1,0],[1,2,1],[1,3,1],[2,1,0],[2,2,1],[2,2,2]]){
       const M=model(r,N,w);
-      coherent.push({r,N,w,l:M.l,product:simulate(M,productTerms(r,N)),reference:simulate(M,refTerms(r,N))});
+      for(const lookup of [false,true])coherent.push({r,N,w,l:M.l,lookup,product:simulate(M,productTerms(r,N),false,null,lookup),reference:simulate(M,refTerms(r,N),false,null,lookup)});
     }
     const M=model(2,2,1),reference=refTerms(2,2);
-    const angles=[8,12,16].map(b=>({bits:b,...simulate(M,reference,false,b)}));
+    const angles=[8,12,16].map(b=>({bits:b,...simulate(M,reference,false,b,true)}));
     const baseline=simulate(M,reference,true);
     const resources=[];
     for(const [r,N,num,den] of [[2,4,3,4],[4,4,3,4],[4,8,9,10],[8,8,9,10],[4,16,9,10],[8,16,99,100]]){
-      const w=targetWeight(model(r,N,N),num,den),M=model(r,N,w),S=compress(M),a=totals(S.stages,M,M.l),b=totals(direct(M),M,r*N),saved=r*N-M.l;
-      const breakEven=saved>0?{numerator:a.depth-b.depth,denominator:saved}:null;
-      resources.push({r,N,w,L:M.L.toString(),l:M.l,target:num+"/"+den,fidelity:Number(M.cumulative(N,w))/2**N,saved,compressed:a,direct:b,breakEven});
+      const w=targetWeight(model(r,N,N),num,den),M=model(r,N,w),S=compress(M),a=totals(S.stages,M,M.l),opt=totals(compress(M,true).stages,M,M.l),b=totals(direct(M),M,r*N),saved=r*N-M.l;
+      const breakEven=saved>0?{numerator:opt.depth-b.depth,denominator:saved}:null;
+      resources.push({r,N,w,L:M.L.toString(),l:M.l,target:num+"/"+den,fidelity:Number(M.cumulative(N,w))/2**N,saved,compressed:a,lookup:opt,direct:b,breakEven});
     }
     return{status:"CCG08_GATE_IR_PASS",encoding,encodingWords:encoding.reduce((s,x)=>s+x.valid,0),coherent,angles,baseline,resources};
   }
-  function emit(r,N,w){
-    const M=model(r,N,w),S=compress(M);
+  function emit(r,N,w,lookup=true){
+    const M=model(r,N,w),S=compress(M,lookup);
     return {r,N,w,L:String(M.L),l:M.l,gateModel:"X CX CCX CZ H RY(control,target,successNumerator,successDenominator) M ZC; RY maps |0> to sqrt(1-p)|0>+sqrt(p)|1> when enabled",stages:S.stages.map(s=>({name:s.name,party:s.party,width:s.A.width(),registers:s.A.reg,gates:gateList(s)}))};
   }
   return{runAll,emit,model,compress,direct,stats,totals,encTest,simulate};
@@ -364,5 +444,5 @@ function CCG08(){
 // CLI
 const api=CCG08();
 const args=process.argv.slice(2);
-const result=args[0]==="--emit"?api.emit(...args.slice(1).map(Number)):api.runAll();
+const result=args[0]==="--emit"||args[0]==="--emit-serial"?api.emit(...args.slice(1).map(Number),args[0]==="--emit"):api.runAll();
 console.log(JSON.stringify(result,(_,v)=>typeof v==="bigint"?String(v):v,2));
