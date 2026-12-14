@@ -57,3 +57,9 @@ The repeated clean-isometry LP admits an exact type reduction and explicit polyn
 [Constructive scalar block protocols and charged local resources](CCG07.md)
 
 The optimal scalar block fidelity can be attained by cyclic intervals in one frequency shell, with coherent count-based preparation and reversible lexicographic coding. The manuscript charges quantum messages, consumed EPR pairs, classical bits and polynomial local gate/workspace bounds. A full-shell variant removes the offset message at a bounded quantum-budget overhead. Reproduce with `node implementation07.js > regenerated07.json` and `cmp implementation07_receipt.json regenerated07.json`. No compiled quantum circuit or hardware run is claimed.
+
+## CCG-08
+
+[Executable reversible circuits and charged-link break-even](CCG08.md)
+
+`compiler08.js` emits elementary logical gate IR for two deterministic full-ball implementations and a direct exact control. The default invocation runs exhaustive small encoder tests, small coherent statevector simulations, precision diagnostics and streaming gate/depth/width counts. `--emit 2 2 1` emits the selected-word example. The first optimized compiler saves communication but has much larger local costs than direct evaluation. See the manuscript and receipt for the explicit accounting assumptions and remaining gaps.
