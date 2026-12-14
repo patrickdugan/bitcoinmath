@@ -28,7 +28,7 @@ function Inventory14(){
     const a=audit(p,trace,arrivals);
     ck(a.used===total,"demand conservation");
     if(mode==="partial")ck(a.produced===total&&a.spilled===0&&a.stock===0,"divisible optimum");
-    return{mode,arrivals,requiredPeak:Math.max(0,...R.slice(0,100000)),...a};
+    return{mode,arrivals,requiredPeak:R.reduce((a,b)=>Math.max(a,b),0),...a};
   }
   // Deliberately independent forward cycle ledger. End-of-trace arrivals
   // are included in production; area is over [0,end).

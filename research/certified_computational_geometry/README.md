@@ -93,3 +93,9 @@ The optimal scalar block fidelity can be attained by cyclic intervals in one fre
 [Dependency-aware recorded routing and coherent control fanout](CCG13.md)
 
 `compiler13.js` implements a one-CZ measured Fredkin inverse, public DAG-based log placement, bounded coherent fanout, and dependency-preserving gate reordering. It compares 114 registered circuits and matched earlier controls under two magic-supply caps, with explicit width and conditional fidelity budgets. The monolithic run was split into eleven bounded receipt shards; see CCG13.md for commands and `aggregate13.js` for deterministic consolidation. No physical hardware or Lean verification is claimed.
+
+## CCG-14 and CCG-14A
+
+[Finite magic inventory and clean scratch lifetimes](CCG14.md) · [Minimum production for fixed demand](CCG14A.md)
+
+CCG-14 completes 224 registered schedule rows; 28 of 33 planned coherent fixtures pass, with five outstanding due to execution limits. CCG-14A proves the fixed-demand reserve recurrence and full-batch count optimality, checks the independent finite-state oracle, and replays two actual magic-injection traces. See `handoff14.json` for the matched audits and explicit partial-test status. No physical hardware performance claim is made.

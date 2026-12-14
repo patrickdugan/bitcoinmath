@@ -1,0 +1,115 @@
+{
+  "status": "CCG14_INVENTORY_GATING_PASS_COHERENT_PARTIAL",
+  "inventoryTests": {
+    "status": "INVENTORY14_OPTIMA_PASS",
+    "cases": 20000,
+    "feasible": 4738,
+    "partialOptimal": 4738,
+    "fullOptimal": 4738,
+    "fullWithSpill": 2430,
+    "boundary": 8
+  },
+  "matchedFixedSchedules": [
+    {
+      "r": 8,
+      "N": 16,
+      "label": "fan-full13",
+      "profile": "stream4",
+      "cycles": 86496,
+      "fidelityFloor": 0.9941712314020487,
+      "peak": 1103,
+      "base": {
+        "produced": 691968,
+        "used": 5388,
+        "spilled": 686572,
+        "stock": 8,
+        "area": 686572,
+        "batches": 172992
+      },
+      "full": {
+        "produced": 5472,
+        "used": 5388,
+        "spilled": 81,
+        "stock": 3,
+        "area": 819,
+        "batches": 1368
+      },
+      "partial": {
+        "produced": 5388,
+        "used": 5388,
+        "spilled": 0,
+        "stock": 0,
+        "area": 0,
+        "batches": 1407
+      },
+      "fullBatchReduction": 0.9920921198668147,
+      "partialAreaReduction": 1,
+      "source": "inventory14_r8_n16.json",
+      "matchedPriorReceipt": true
+    },
+    {
+      "r": 8,
+      "N": 32,
+      "label": "fan-quarter13",
+      "profile": "batch4-small",
+      "cycles": 74405,
+      "fidelityFloor": 0.9918728565519022,
+      "peak": 1682,
+      "base": {
+        "produced": 595232,
+        "used": 25224,
+        "spilled": 569976,
+        "stock": 32,
+        "area": 2281025,
+        "batches": 37202
+      },
+      "full": {
+        "produced": 25296,
+        "used": 25224,
+        "spilled": 63,
+        "stock": 9,
+        "area": 5446,
+        "batches": 1581
+      },
+      "partial": {
+        "produced": 25224,
+        "used": 25224,
+        "spilled": 0,
+        "stock": 0,
+        "area": 1089,
+        "batches": 1586
+      },
+      "fullBatchReduction": 0.9575022848233966,
+      "partialAreaReduction": 0.9995225830492871,
+      "source": "inventory14_r8_n32.json",
+      "matchedPriorReceipt": true
+    }
+  ],
+  "coherent": {
+    "completed": 28,
+    "planned": 33,
+    "localOutcomeChecks": 2640,
+    "strictReuseCases": 6,
+    "outstandingCases": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "experimentalInterpreter": "regression14.js: full case 4 execution timed out; no pass claimed"
+  },
+  "resourceSweep": {
+    "resourceRows": 224,
+    "bankAudits": 672,
+    "stageAudits": 1472,
+    "selections": 60,
+    "qualifiedSelections": 21,
+    "exactFidelityRechecks": 224,
+    "coherentChannels": 27,
+    "localOutcomeChecks": 2120,
+    "bankFixtures": 3456,
+    "intervalFixtures": 81,
+    "reuseWitnessCases": 6
+  }
+}
