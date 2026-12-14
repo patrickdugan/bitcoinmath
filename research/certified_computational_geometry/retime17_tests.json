@@ -1,0 +1,8 @@
+{
+  "status": "CCG17_FIXED_ORDER_OPTIMA_PASS",
+  "cases": 1920,
+  "magicCases": 1536,
+  "dependencyEdges": 5760,
+  "oracleNodes": 16946,
+  "phaseChecks": 1920
+}
