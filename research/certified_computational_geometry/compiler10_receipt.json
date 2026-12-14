@@ -256,6 +256,31 @@
       "N": 2,
       "w": 1,
       "relative": false,
+      "fallback": false,
+      "branches": 8,
+      "fidelity": 0.7500000000000001,
+      "mass": 1.0000000000000002,
+      "garbage": 0,
+      "branchError": 2.7755575615628914e-17
+    },
+    {
+      "r": 1,
+      "N": 2,
+      "w": 1,
+      "relative": false,
+      "fallback": true,
+      "branches": 8,
+      "fidelity": 0.25000000000000006,
+      "mass": 1.0000000000000002,
+      "garbage": 0,
+      "branchError": 2.7755575615628914e-17
+    },
+    {
+      "r": 1,
+      "N": 2,
+      "w": 1,
+      "relative": true,
+      "fallback": false,
       "branches": 8,
       "fidelity": 0.7500000000000001,
       "mass": 1.0000000000000002,
@@ -267,8 +292,9 @@
       "N": 2,
       "w": 1,
       "relative": true,
+      "fallback": true,
       "branches": 8,
-      "fidelity": 0.7500000000000001,
+      "fidelity": 0.25000000000000006,
       "mass": 1.0000000000000002,
       "garbage": 0,
       "branchError": 2.7755575615628914e-17
@@ -278,6 +304,31 @@
       "N": 3,
       "w": 1,
       "relative": false,
+      "fallback": false,
+      "branches": 16,
+      "fidelity": 0.5000000000000001,
+      "mass": 1.0000000000000002,
+      "garbage": 0,
+      "branchError": 1.3877787807814457e-17
+    },
+    {
+      "r": 1,
+      "N": 3,
+      "w": 1,
+      "relative": false,
+      "fallback": true,
+      "branches": 16,
+      "fidelity": 0.12500000000000003,
+      "mass": 1.0000000000000002,
+      "garbage": 0,
+      "branchError": 1.3877787807814457e-17
+    },
+    {
+      "r": 1,
+      "N": 3,
+      "w": 1,
+      "relative": true,
+      "fallback": false,
       "branches": 16,
       "fidelity": 0.5000000000000001,
       "mass": 1.0000000000000002,
@@ -289,8 +340,9 @@
       "N": 3,
       "w": 1,
       "relative": true,
+      "fallback": true,
       "branches": 16,
-      "fidelity": 0.5000000000000001,
+      "fidelity": 0.12500000000000003,
       "mass": 1.0000000000000002,
       "garbage": 0,
       "branchError": 1.3877787807814457e-17
@@ -300,6 +352,31 @@
       "N": 2,
       "w": 1,
       "relative": false,
+      "fallback": false,
+      "branches": 16,
+      "fidelity": 0.7500000000000001,
+      "mass": 1.0000000000000004,
+      "garbage": 0,
+      "branchError": 4.163336342344337e-17
+    },
+    {
+      "r": 2,
+      "N": 2,
+      "w": 1,
+      "relative": false,
+      "fallback": true,
+      "branches": 16,
+      "fidelity": 0.25000000000000006,
+      "mass": 1.0000000000000002,
+      "garbage": 0,
+      "branchError": 1.3877787807814457e-17
+    },
+    {
+      "r": 2,
+      "N": 2,
+      "w": 1,
+      "relative": true,
+      "fallback": false,
       "branches": 16,
       "fidelity": 0.7500000000000001,
       "mass": 1.0000000000000004,
@@ -311,17 +388,43 @@
       "N": 2,
       "w": 1,
       "relative": true,
+      "fallback": true,
       "branches": 16,
-      "fidelity": 0.7500000000000001,
-      "mass": 1.0000000000000004,
+      "fidelity": 0.25000000000000006,
+      "mass": 1.0000000000000002,
       "garbage": 0,
-      "branchError": 4.163336342344337e-17
+      "branchError": 1.3877787807814457e-17
     },
     {
       "r": 2,
       "N": 3,
       "w": 1,
       "relative": false,
+      "fallback": false,
+      "branches": 32,
+      "fidelity": 0.5000000000000001,
+      "mass": 1.0000000000000002,
+      "garbage": 0,
+      "branchError": 6.938893903907228e-18
+    },
+    {
+      "r": 2,
+      "N": 3,
+      "w": 1,
+      "relative": false,
+      "fallback": true,
+      "branches": 32,
+      "fidelity": 0.12500000000000003,
+      "mass": 1.0000000000000002,
+      "garbage": 0,
+      "branchError": 6.938893903907228e-18
+    },
+    {
+      "r": 2,
+      "N": 3,
+      "w": 1,
+      "relative": true,
+      "fallback": false,
       "branches": 32,
       "fidelity": 0.5000000000000001,
       "mass": 1.0000000000000002,
@@ -333,13 +436,15 @@
       "N": 3,
       "w": 1,
       "relative": true,
+      "fallback": true,
       "branches": 32,
-      "fidelity": 0.5000000000000001,
+      "fidelity": 0.12500000000000003,
       "mass": 1.0000000000000002,
       "garbage": 0,
       "branchError": 6.938893903907228e-18
     }
   ],
+  "endpointTests": 12,
   "comparisons": [
     {
       "r": 8,
@@ -649,8 +754,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 72,
-          "slotCycles": 72,
+          "width": 8,
+          "slotCycles": 8,
           "gates": {
             "H": 8
           }
@@ -1031,8 +1136,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 144,
-          "slotCycles": 144,
+          "width": 16,
+          "slotCycles": 16,
           "gates": {
             "H": 16
           }
@@ -1413,8 +1518,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 272,
-          "slotCycles": 272,
+          "width": 16,
+          "slotCycles": 16,
           "gates": {
             "H": 16
           }
@@ -1795,8 +1900,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 544,
-          "slotCycles": 544,
+          "width": 32,
+          "slotCycles": 32,
           "gates": {
             "H": 32
           }
@@ -2177,8 +2282,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 288,
-          "slotCycles": 288,
+          "width": 32,
+          "slotCycles": 32,
           "gates": {
             "H": 32
           }
@@ -2559,8 +2664,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 576,
-          "slotCycles": 576,
+          "width": 64,
+          "slotCycles": 64,
           "gates": {
             "H": 64
           }
@@ -2779,8 +2884,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 144,
-          "slotCycles": 144,
+          "width": 16,
+          "slotCycles": 16,
           "gates": {
             "H": 16
           }
@@ -3006,8 +3111,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 144,
-          "slotCycles": 144,
+          "width": 16,
+          "slotCycles": 16,
           "gates": {
             "H": 16
           }
@@ -3233,8 +3338,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 144,
-          "slotCycles": 144,
+          "width": 16,
+          "slotCycles": 16,
           "gates": {
             "H": 16
           }
@@ -3460,8 +3565,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 544,
-          "slotCycles": 544,
+          "width": 32,
+          "slotCycles": 32,
           "gates": {
             "H": 32
           }
@@ -3687,8 +3792,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 544,
-          "slotCycles": 544,
+          "width": 32,
+          "slotCycles": 32,
           "gates": {
             "H": 32
           }
@@ -3914,8 +4019,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 544,
-          "slotCycles": 544,
+          "width": 32,
+          "slotCycles": 32,
           "gates": {
             "H": 32
           }
@@ -4141,8 +4246,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 576,
-          "slotCycles": 576,
+          "width": 64,
+          "slotCycles": 64,
           "gates": {
             "H": 64
           }
@@ -4368,8 +4473,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 576,
-          "slotCycles": 576,
+          "width": 64,
+          "slotCycles": 64,
           "gates": {
             "H": 64
           }
@@ -4595,8 +4700,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 576,
-          "slotCycles": 576,
+          "width": 64,
+          "slotCycles": 64,
           "gates": {
             "H": 64
           }
@@ -4822,8 +4927,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 144,
-          "slotCycles": 144,
+          "width": 16,
+          "slotCycles": 16,
           "gates": {
             "H": 16
           }
@@ -5049,8 +5154,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 144,
-          "slotCycles": 144,
+          "width": 16,
+          "slotCycles": 16,
           "gates": {
             "H": 16
           }
@@ -5276,8 +5381,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 144,
-          "slotCycles": 144,
+          "width": 16,
+          "slotCycles": 16,
           "gates": {
             "H": 16
           }
@@ -5503,8 +5608,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 544,
-          "slotCycles": 544,
+          "width": 32,
+          "slotCycles": 32,
           "gates": {
             "H": 32
           }
@@ -5730,8 +5835,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 544,
-          "slotCycles": 544,
+          "width": 32,
+          "slotCycles": 32,
           "gates": {
             "H": 32
           }
@@ -5957,8 +6062,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 544,
-          "slotCycles": 544,
+          "width": 32,
+          "slotCycles": 32,
           "gates": {
             "H": 32
           }
@@ -6184,8 +6289,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 576,
-          "slotCycles": 576,
+          "width": 64,
+          "slotCycles": 64,
           "gates": {
             "H": 64
           }
@@ -6411,8 +6516,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 576,
-          "slotCycles": 576,
+          "width": 64,
+          "slotCycles": 64,
           "gates": {
             "H": 64
           }
@@ -6638,8 +6743,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 576,
-          "slotCycles": 576,
+          "width": 64,
+          "slotCycles": 64,
           "gates": {
             "H": 64
           }
@@ -6865,8 +6970,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 144,
-          "slotCycles": 144,
+          "width": 16,
+          "slotCycles": 16,
           "gates": {
             "H": 16
           }
@@ -7092,8 +7197,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 144,
-          "slotCycles": 144,
+          "width": 16,
+          "slotCycles": 16,
           "gates": {
             "H": 16
           }
@@ -7319,8 +7424,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 144,
-          "slotCycles": 144,
+          "width": 16,
+          "slotCycles": 16,
           "gates": {
             "H": 16
           }
@@ -7546,8 +7651,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 544,
-          "slotCycles": 544,
+          "width": 32,
+          "slotCycles": 32,
           "gates": {
             "H": 32
           }
@@ -7773,8 +7878,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 544,
-          "slotCycles": 544,
+          "width": 32,
+          "slotCycles": 32,
           "gates": {
             "H": 32
           }
@@ -8000,8 +8105,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 544,
-          "slotCycles": 544,
+          "width": 32,
+          "slotCycles": 32,
           "gates": {
             "H": 32
           }
@@ -8227,8 +8332,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 576,
-          "slotCycles": 576,
+          "width": 64,
+          "slotCycles": 64,
           "gates": {
             "H": 64
           }
@@ -8454,8 +8559,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 576,
-          "slotCycles": 576,
+          "width": 64,
+          "slotCycles": 64,
           "gates": {
             "H": 64
           }
@@ -8681,8 +8786,8 @@
           "depth": 1,
           "Tlayers": 0,
           "maxT": 0,
-          "width": 576,
-          "slotCycles": 576,
+          "width": 64,
+          "slotCycles": 64,
           "gates": {
             "H": 64
           }
@@ -8763,6 +8868,946 @@
         "onlineExpected": 1462.9335948078442,
         "onlineWorst": 1530.8214285714287
       }
+    }
+  ],
+  "network": [
+    {
+      "r": 8,
+      "N": 16,
+      "w": 13,
+      "contract": {
+        "name": "fourFactory",
+        "factory": 4,
+        "tCycle": 1,
+        "cCycle": 1,
+        "mCycle": 5,
+        "feedback": 3
+      },
+      "link": {
+        "qPer": 20,
+        "cPer": 1,
+        "qStartup": 100,
+        "cStartup": 100,
+        "bufferWait": 1000,
+        "pC": 1e-9,
+        "pT": 1e-8,
+        "pM": 1e-8,
+        "pQ": 1e-7,
+        "pBit": 1e-10,
+        "pMem": 1e-10
+      },
+      "packet": {
+        "packet": 120,
+        "idealFidelity": {
+          "num": "140442669368021",
+          "den": "140737488355328",
+          "decimal": 0.9979051851020486
+        },
+        "prepExpected": 365.78186916396953,
+        "prepWorst": 748,
+        "linkCycles": 2720,
+        "onlineExpected": 8110.7818691639695,
+        "onlineWorst": 8493,
+        "offlineLive": 7748,
+        "onlineWorstSlots": 3476140,
+        "offlineWorstSlots": 3301516,
+        "onlinePeakBob": 344,
+        "offlinePeakBob": 344,
+        "peakAlice": 328,
+        "worstT": 21528,
+        "worstLocalInstructions": 58888,
+        "measurementCount": 154,
+        "onlineErrorBound": 0.000613652,
+        "offlineErrorBound": 0.0005962376000000001,
+        "onlineFidelityFloor": 0.9972915331020487,
+        "offlineFidelityFloor": 0.9973089475020486
+      },
+      "direct": {
+        "packet": 128,
+        "idealFidelity": {
+          "num": "1",
+          "den": "1",
+          "decimal": 1
+        },
+        "prepExpected": 1,
+        "prepWorst": 1,
+        "linkCycles": 2888,
+        "onlineExpected": 3165,
+        "onlineWorst": 3165,
+        "offlineLive": 3167,
+        "onlineWorstSlots": 1235536,
+        "offlineWorstSlots": 1252144,
+        "onlinePeakBob": 272,
+        "offlinePeakBob": 272,
+        "peakAlice": 256,
+        "worstT": 896,
+        "worstLocalInstructions": 2464,
+        "measurementCount": 128,
+        "onlineErrorBound": 0.0001480464,
+        "offlineErrorBound": 0.00014975520000000002,
+        "onlineFidelityFloor": 0.9998519536,
+        "offlineFidelityFloor": 0.9998502448
+      },
+      "onlineExpectedAdvantage": -4945.7818691639695,
+      "offlineLiveAdvantage": -4581
+    },
+    {
+      "r": 8,
+      "N": 16,
+      "w": 13,
+      "contract": {
+        "name": "fourFactory",
+        "factory": 4,
+        "tCycle": 1,
+        "cCycle": 1,
+        "mCycle": 5,
+        "feedback": 3
+      },
+      "link": {
+        "qPer": 300,
+        "cPer": 1,
+        "qStartup": 100,
+        "cStartup": 100,
+        "bufferWait": 1000,
+        "pC": 1e-9,
+        "pT": 1e-8,
+        "pM": 1e-8,
+        "pQ": 1e-7,
+        "pBit": 1e-10,
+        "pMem": 1e-10
+      },
+      "packet": {
+        "packet": 120,
+        "idealFidelity": {
+          "num": "140442669368021",
+          "den": "140737488355328",
+          "decimal": 0.9979051851020486
+        },
+        "prepExpected": 365.78186916396953,
+        "prepWorst": 748,
+        "linkCycles": 36320,
+        "onlineExpected": 41710.78186916397,
+        "onlineWorst": 42093,
+        "offlineLive": 41348,
+        "onlineWorstSlots": 16647340,
+        "offlineWorstSlots": 16472716,
+        "onlinePeakBob": 344,
+        "offlinePeakBob": 344,
+        "peakAlice": 328,
+        "worstT": 21528,
+        "worstLocalInstructions": 58888,
+        "measurementCount": 154,
+        "onlineErrorBound": 0.0019307719999999999,
+        "offlineErrorBound": 0.0019133576,
+        "onlineFidelityFloor": 0.9959744131020486,
+        "offlineFidelityFloor": 0.9959918275020486
+      },
+      "direct": {
+        "packet": 128,
+        "idealFidelity": {
+          "num": "1",
+          "den": "1",
+          "decimal": 1
+        },
+        "prepExpected": 1,
+        "prepWorst": 1,
+        "linkCycles": 38728,
+        "onlineExpected": 39005,
+        "onlineWorst": 39005,
+        "offlineLive": 39007,
+        "onlineWorstSlots": 15571536,
+        "offlineWorstSlots": 15588144,
+        "onlinePeakBob": 272,
+        "offlinePeakBob": 272,
+        "peakAlice": 256,
+        "worstT": 896,
+        "worstLocalInstructions": 2464,
+        "measurementCount": 128,
+        "onlineErrorBound": 0.0015816464,
+        "offlineErrorBound": 0.0015833552000000001,
+        "onlineFidelityFloor": 0.9984183536,
+        "offlineFidelityFloor": 0.9984166448
+      },
+      "onlineExpectedAdvantage": -2705.7818691639695,
+      "offlineLiveAdvantage": -2341
+    },
+    {
+      "r": 8,
+      "N": 16,
+      "w": 13,
+      "contract": {
+        "name": "fourFactory",
+        "factory": 4,
+        "tCycle": 1,
+        "cCycle": 1,
+        "mCycle": 5,
+        "feedback": 3
+      },
+      "link": {
+        "qPer": 1000,
+        "cPer": 1,
+        "qStartup": 100,
+        "cStartup": 100,
+        "bufferWait": 1000,
+        "pC": 1e-9,
+        "pT": 1e-8,
+        "pM": 1e-8,
+        "pQ": 1e-7,
+        "pBit": 1e-10,
+        "pMem": 1e-10
+      },
+      "packet": {
+        "packet": 120,
+        "idealFidelity": {
+          "num": "140442669368021",
+          "den": "140737488355328",
+          "decimal": 0.9979051851020486
+        },
+        "prepExpected": 365.78186916396953,
+        "prepWorst": 748,
+        "linkCycles": 120320,
+        "onlineExpected": 125710.78186916397,
+        "onlineWorst": 126093,
+        "offlineLive": 125348,
+        "onlineWorstSlots": 49575340,
+        "offlineWorstSlots": 49400716,
+        "onlinePeakBob": 344,
+        "offlinePeakBob": 344,
+        "peakAlice": 328,
+        "worstT": 21528,
+        "worstLocalInstructions": 58888,
+        "measurementCount": 154,
+        "onlineErrorBound": 0.005223572,
+        "offlineErrorBound": 0.0052061576000000005,
+        "onlineFidelityFloor": 0.9926816131020486,
+        "offlineFidelityFloor": 0.9926990275020486
+      },
+      "direct": {
+        "packet": 128,
+        "idealFidelity": {
+          "num": "1",
+          "den": "1",
+          "decimal": 1
+        },
+        "prepExpected": 1,
+        "prepWorst": 1,
+        "linkCycles": 128328,
+        "onlineExpected": 128605,
+        "onlineWorst": 128605,
+        "offlineLive": 128607,
+        "onlineWorstSlots": 51411536,
+        "offlineWorstSlots": 51428144,
+        "onlinePeakBob": 272,
+        "offlinePeakBob": 272,
+        "peakAlice": 256,
+        "worstT": 896,
+        "worstLocalInstructions": 2464,
+        "measurementCount": 128,
+        "onlineErrorBound": 0.0051656464000000004,
+        "offlineErrorBound": 0.0051673552,
+        "onlineFidelityFloor": 0.9948343536,
+        "offlineFidelityFloor": 0.9948326448
+      },
+      "onlineExpectedAdvantage": 2894.2181308360305,
+      "offlineLiveAdvantage": 3259
+    },
+    {
+      "r": 16,
+      "N": 32,
+      "w": 24,
+      "contract": {
+        "name": "fourFactory",
+        "factory": 4,
+        "tCycle": 1,
+        "cCycle": 1,
+        "mCycle": 5,
+        "feedback": 3
+      },
+      "link": {
+        "qPer": 20,
+        "cPer": 1,
+        "qStartup": 100,
+        "cStartup": 100,
+        "bufferWait": 1000,
+        "pC": 1e-9,
+        "pT": 1e-8,
+        "pM": 1e-8,
+        "pQ": 1e-7,
+        "pBit": 1e-10,
+        "pMem": 1e-10
+      },
+      "packet": {
+        "packet": 416,
+        "idealFidelity": {
+          "num": "39572395175295163302763735565",
+          "den": "39614081257132168796771975168",
+          "decimal": 0.9989476953519022
+        },
+        "prepExpected": 559.5970919919997,
+        "prepWorst": 1136,
+        "linkCycles": 8936,
+        "onlineExpected": 36130.597091992,
+        "onlineWorst": 36707,
+        "offlineLive": 35574,
+        "onlineWorstSlots": 56310896,
+        "offlineWorstSlots": 55182896,
+        "onlinePeakBob": 1200,
+        "offlinePeakBob": 1200,
+        "peakAlice": 1168,
+        "worstT": 109936,
+        "worstLocalInstructions": 301516,
+        "measurementCount": 482,
+        "onlineErrorBound": 0.0069680092,
+        "offlineErrorBound": 0.0068553052,
+        "onlineFidelityFloor": 0.9919796861519022,
+        "offlineFidelityFloor": 0.9920923901519022
+      },
+      "direct": {
+        "packet": 512,
+        "idealFidelity": {
+          "num": "1",
+          "den": "1",
+          "decimal": 1
+        },
+        "prepExpected": 1,
+        "prepWorst": 1,
+        "linkCycles": 10952,
+        "onlineExpected": 11948,
+        "onlineWorst": 11948,
+        "offlineLive": 11950,
+        "onlineWorstSlots": 18411904,
+        "offlineWorstSlots": 18446144,
+        "onlinePeakBob": 1056,
+        "offlinePeakBob": 1056,
+        "peakAlice": 1024,
+        "worstT": 3584,
+        "worstLocalInstructions": 9792,
+        "measurementCount": 512,
+        "onlineErrorBound": 0.0019390976,
+        "offlineErrorBound": 0.0019426176,
+        "onlineFidelityFloor": 0.9980609024,
+        "offlineFidelityFloor": 0.9980573824
+      },
+      "onlineExpectedAdvantage": -24182.597091992,
+      "offlineLiveAdvantage": -23624
+    },
+    {
+      "r": 16,
+      "N": 32,
+      "w": 24,
+      "contract": {
+        "name": "fourFactory",
+        "factory": 4,
+        "tCycle": 1,
+        "cCycle": 1,
+        "mCycle": 5,
+        "feedback": 3
+      },
+      "link": {
+        "qPer": 300,
+        "cPer": 1,
+        "qStartup": 100,
+        "cStartup": 100,
+        "bufferWait": 1000,
+        "pC": 1e-9,
+        "pT": 1e-8,
+        "pM": 1e-8,
+        "pQ": 1e-7,
+        "pBit": 1e-10,
+        "pMem": 1e-10
+      },
+      "packet": {
+        "packet": 416,
+        "idealFidelity": {
+          "num": "39572395175295163302763735565",
+          "den": "39614081257132168796771975168",
+          "decimal": 0.9989476953519022
+        },
+        "prepExpected": 559.5970919919997,
+        "prepWorst": 1136,
+        "linkCycles": 125416,
+        "onlineExpected": 152610.597091992,
+        "onlineWorst": 153187,
+        "offlineLive": 152054,
+        "onlineWorstSlots": 227769456,
+        "offlineWorstSlots": 226641456,
+        "onlinePeakBob": 1200,
+        "offlinePeakBob": 1200,
+        "peakAlice": 1168,
+        "worstT": 109936,
+        "worstLocalInstructions": 301516,
+        "measurementCount": 482,
+        "onlineErrorBound": 0.0241138652,
+        "offlineErrorBound": 0.024001161200000003,
+        "onlineFidelityFloor": 0.9748338301519022,
+        "offlineFidelityFloor": 0.9749465341519022
+      },
+      "direct": {
+        "packet": 512,
+        "idealFidelity": {
+          "num": "1",
+          "den": "1",
+          "decimal": 1
+        },
+        "prepExpected": 1,
+        "prepWorst": 1,
+        "linkCycles": 154312,
+        "onlineExpected": 155308,
+        "onlineWorst": 155308,
+        "offlineLive": 155310,
+        "onlineWorstSlots": 243200384,
+        "offlineWorstSlots": 243234624,
+        "onlinePeakBob": 1056,
+        "offlinePeakBob": 1056,
+        "peakAlice": 1024,
+        "worstT": 3584,
+        "worstLocalInstructions": 9792,
+        "measurementCount": 512,
+        "onlineErrorBound": 0.0244179456,
+        "offlineErrorBound": 0.0244214656,
+        "onlineFidelityFloor": 0.9755820544,
+        "offlineFidelityFloor": 0.9755785344
+      },
+      "onlineExpectedAdvantage": 2697.4029080079927,
+      "offlineLiveAdvantage": 3256
+    },
+    {
+      "r": 16,
+      "N": 32,
+      "w": 24,
+      "contract": {
+        "name": "fourFactory",
+        "factory": 4,
+        "tCycle": 1,
+        "cCycle": 1,
+        "mCycle": 5,
+        "feedback": 3
+      },
+      "link": {
+        "qPer": 1000,
+        "cPer": 1,
+        "qStartup": 100,
+        "cStartup": 100,
+        "bufferWait": 1000,
+        "pC": 1e-9,
+        "pT": 1e-8,
+        "pM": 1e-8,
+        "pQ": 1e-7,
+        "pBit": 1e-10,
+        "pMem": 1e-10
+      },
+      "packet": {
+        "packet": 416,
+        "idealFidelity": {
+          "num": "39572395175295163302763735565",
+          "den": "39614081257132168796771975168",
+          "decimal": 0.9989476953519022
+        },
+        "prepExpected": 559.5970919919997,
+        "prepWorst": 1136,
+        "linkCycles": 416616,
+        "onlineExpected": 443810.597091992,
+        "onlineWorst": 444387,
+        "offlineLive": 443254,
+        "onlineWorstSlots": 656415856,
+        "offlineWorstSlots": 655287856,
+        "onlinePeakBob": 1200,
+        "offlinePeakBob": 1200,
+        "peakAlice": 1168,
+        "worstT": 109936,
+        "worstLocalInstructions": 301516,
+        "measurementCount": 482,
+        "onlineErrorBound": 0.0669785052,
+        "offlineErrorBound": 0.0668658012,
+        "onlineFidelityFloor": 0.9319691901519022,
+        "offlineFidelityFloor": 0.9320818941519022
+      },
+      "direct": {
+        "packet": 512,
+        "idealFidelity": {
+          "num": "1",
+          "den": "1",
+          "decimal": 1
+        },
+        "prepExpected": 1,
+        "prepWorst": 1,
+        "linkCycles": 512712,
+        "onlineExpected": 513708,
+        "onlineWorst": 513708,
+        "offlineLive": 513710,
+        "onlineWorstSlots": 805171584,
+        "offlineWorstSlots": 805205824,
+        "onlinePeakBob": 1056,
+        "offlinePeakBob": 1056,
+        "peakAlice": 1024,
+        "worstT": 3584,
+        "worstLocalInstructions": 9792,
+        "measurementCount": 512,
+        "onlineErrorBound": 0.0806150656,
+        "offlineErrorBound": 0.0806185856,
+        "onlineFidelityFloor": 0.9193849344,
+        "offlineFidelityFloor": 0.9193814144
+      },
+      "onlineExpectedAdvantage": 69897.40290800802,
+      "offlineLiveAdvantage": 70456
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
+      "contract": {
+        "name": "fourFactory",
+        "factory": 4,
+        "tCycle": 1,
+        "cCycle": 1,
+        "mCycle": 5,
+        "feedback": 3
+      },
+      "link": {
+        "qPer": 20,
+        "cPer": 1,
+        "qStartup": 100,
+        "cStartup": 100,
+        "bufferWait": 1000,
+        "pC": 1e-9,
+        "pT": 1e-8,
+        "pM": 1e-8,
+        "pQ": 1e-7,
+        "pBit": 1e-10,
+        "pMem": 1e-10
+      },
+      "packet": {
+        "packet": 400,
+        "idealFidelity": {
+          "num": "3125714268313985195517531826018937403158530420529044976123",
+          "den": "3138550867693340381917894711603833208051177722232017256448",
+          "decimal": 0.9959100234724603
+        },
+        "prepExpected": 960.9351031134971,
+        "prepWorst": 1932,
+        "linkCycles": 8600,
+        "onlineExpected": 50511.935103113494,
+        "onlineWorst": 51483,
+        "offlineLive": 49554,
+        "onlineWorstSlots": 98372628,
+        "offlineWorstSlots": 96461716,
+        "onlinePeakBob": 1648,
+        "offlinePeakBob": 1648,
+        "peakAlice": 1584,
+        "worstT": 171216,
+        "worstLocalInstructions": 469148,
+        "measurementCount": 530,
+        "onlineErrorBound": 0.0118921648,
+        "offlineErrorBound": 0.0117012656,
+        "onlineFidelityFloor": 0.9840178586724603,
+        "offlineFidelityFloor": 0.9842087578724603
+      },
+      "direct": {
+        "packet": 512,
+        "idealFidelity": {
+          "num": "1",
+          "den": "1",
+          "decimal": 1
+        },
+        "prepExpected": 1,
+        "prepWorst": 1,
+        "linkCycles": 10952,
+        "onlineExpected": 11899,
+        "onlineWorst": 11899,
+        "offlineLive": 11901,
+        "onlineWorstSlots": 18719936,
+        "offlineWorstSlots": 18786368,
+        "onlinePeakBob": 1088,
+        "offlinePeakBob": 1088,
+        "peakAlice": 1024,
+        "worstT": 3584,
+        "worstLocalInstructions": 9856,
+        "measurementCount": 512,
+        "onlineErrorBound": 0.0019699648,
+        "offlineErrorBound": 0.0019768,
+        "onlineFidelityFloor": 0.9980300352,
+        "offlineFidelityFloor": 0.9980232
+      },
+      "onlineExpectedAdvantage": -38612.935103113494,
+      "offlineLiveAdvantage": -37653
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
+      "contract": {
+        "name": "fourFactory",
+        "factory": 4,
+        "tCycle": 1,
+        "cCycle": 1,
+        "mCycle": 5,
+        "feedback": 3
+      },
+      "link": {
+        "qPer": 300,
+        "cPer": 1,
+        "qStartup": 100,
+        "cStartup": 100,
+        "bufferWait": 1000,
+        "pC": 1e-9,
+        "pT": 1e-8,
+        "pM": 1e-8,
+        "pQ": 1e-7,
+        "pBit": 1e-10,
+        "pMem": 1e-10
+      },
+      "packet": {
+        "packet": 400,
+        "idealFidelity": {
+          "num": "3125714268313985195517531826018937403158530420529044976123",
+          "den": "3138550867693340381917894711603833208051177722232017256448",
+          "decimal": 0.9959100234724603
+        },
+        "prepExpected": 960.9351031134971,
+        "prepWorst": 1932,
+        "linkCycles": 120600,
+        "onlineExpected": 162511.9351031135,
+        "onlineWorst": 163483,
+        "offlineLive": 161554,
+        "onlineWorstSlots": 265028628,
+        "offlineWorstSlots": 263117716,
+        "onlinePeakBob": 1648,
+        "offlinePeakBob": 1648,
+        "peakAlice": 1584,
+        "worstT": 171216,
+        "worstLocalInstructions": 469148,
+        "measurementCount": 530,
+        "onlineErrorBound": 0.028557764800000003,
+        "offlineErrorBound": 0.028366865600000003,
+        "onlineFidelityFloor": 0.9673522586724602,
+        "offlineFidelityFloor": 0.9675431578724603
+      },
+      "direct": {
+        "packet": 512,
+        "idealFidelity": {
+          "num": "1",
+          "den": "1",
+          "decimal": 1
+        },
+        "prepExpected": 1,
+        "prepWorst": 1,
+        "linkCycles": 154312,
+        "onlineExpected": 155259,
+        "onlineWorst": 155259,
+        "offlineLive": 155261,
+        "onlineWorstSlots": 248095936,
+        "offlineWorstSlots": 248162368,
+        "onlinePeakBob": 1088,
+        "offlinePeakBob": 1088,
+        "peakAlice": 1024,
+        "worstT": 3584,
+        "worstLocalInstructions": 9856,
+        "measurementCount": 512,
+        "onlineErrorBound": 0.024907564800000004,
+        "offlineErrorBound": 0.024914400000000003,
+        "onlineFidelityFloor": 0.9750924352,
+        "offlineFidelityFloor": 0.9750856
+      },
+      "onlineExpectedAdvantage": -7252.935103113501,
+      "offlineLiveAdvantage": -6293
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
+      "contract": {
+        "name": "fourFactory",
+        "factory": 4,
+        "tCycle": 1,
+        "cCycle": 1,
+        "mCycle": 5,
+        "feedback": 3
+      },
+      "link": {
+        "qPer": 1000,
+        "cPer": 1,
+        "qStartup": 100,
+        "cStartup": 100,
+        "bufferWait": 1000,
+        "pC": 1e-9,
+        "pT": 1e-8,
+        "pM": 1e-8,
+        "pQ": 1e-7,
+        "pBit": 1e-10,
+        "pMem": 1e-10
+      },
+      "packet": {
+        "packet": 400,
+        "idealFidelity": {
+          "num": "3125714268313985195517531826018937403158530420529044976123",
+          "den": "3138550867693340381917894711603833208051177722232017256448",
+          "decimal": 0.9959100234724603
+        },
+        "prepExpected": 960.9351031134971,
+        "prepWorst": 1932,
+        "linkCycles": 400600,
+        "onlineExpected": 442511.9351031135,
+        "onlineWorst": 443483,
+        "offlineLive": 441554,
+        "onlineWorstSlots": 681668628,
+        "offlineWorstSlots": 679757716,
+        "onlinePeakBob": 1648,
+        "offlinePeakBob": 1648,
+        "peakAlice": 1584,
+        "worstT": 171216,
+        "worstLocalInstructions": 469148,
+        "measurementCount": 530,
+        "onlineErrorBound": 0.0702217648,
+        "offlineErrorBound": 0.07003086559999999,
+        "onlineFidelityFloor": 0.9256882586724603,
+        "offlineFidelityFloor": 0.9258791578724603
+      },
+      "direct": {
+        "packet": 512,
+        "idealFidelity": {
+          "num": "1",
+          "den": "1",
+          "decimal": 1
+        },
+        "prepExpected": 1,
+        "prepWorst": 1,
+        "linkCycles": 512712,
+        "onlineExpected": 513659,
+        "onlineWorst": 513659,
+        "offlineLive": 513661,
+        "onlineWorstSlots": 821535936,
+        "offlineWorstSlots": 821602368,
+        "onlinePeakBob": 1088,
+        "offlinePeakBob": 1088,
+        "peakAlice": 1024,
+        "worstT": 3584,
+        "worstLocalInstructions": 9856,
+        "measurementCount": 512,
+        "onlineErrorBound": 0.08225156480000001,
+        "offlineErrorBound": 0.08225840000000001,
+        "onlineFidelityFloor": 0.9177484352,
+        "offlineFidelityFloor": 0.9177416
+      },
+      "onlineExpectedAdvantage": 71147.06489688653,
+      "offlineLiveAdvantage": 72107
+    }
+  ],
+  "batches": [
+    {
+      "r": 16,
+      "N": 128,
+      "ws": [
+        23,
+        23,
+        24,
+        24
+      ],
+      "K": 2,
+      "contract": {
+        "factory": 1000000,
+        "tCycle": 1,
+        "cCycle": 1,
+        "mCycle": 5,
+        "feedback": 3
+      },
+      "packet": 1632,
+      "saved": 416,
+      "fidelity": {
+        "num": "2440212546381934356889615379914458366157235961092591150041014180052973614172071094619979438384960743441232680300625",
+        "den": "2462625387274654950767440006258975862817483704404090416746768337765357610718575663213391640930307227550414249394176",
+        "decimal": 0.9908988021448425
+      },
+      "targetPassed": true,
+      "prepWorst": 942,
+      "live": 1784,
+      "liveT": 425248,
+      "prepTWorst": 14272,
+      "directLive": 185,
+      "directT": 14336,
+      "peakAlice": 4640,
+      "peakBob": 4768,
+      "offlineBreakEven": 3.84375,
+      "onlineWorstBreakEven": 6.105769230769231
+    },
+    {
+      "r": 16,
+      "N": 128,
+      "ws": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "K": 2,
+      "contract": {
+        "factory": 1000000,
+        "tCycle": 1,
+        "cCycle": 1,
+        "mCycle": 5,
+        "feedback": 3
+      },
+      "packet": 1664,
+      "saved": 384,
+      "fidelity": {
+        "num": "2452276009089551523555466964567951851289621145039884829165739426803335513623677755792401700053494092398525802100625",
+        "den": "2462625387274654950767440006258975862817483704404090416746768337765357610718575663213391640930307227550414249394176",
+        "decimal": 0.9957974208182119
+      },
+      "targetPassed": true,
+      "prepWorst": 942,
+      "live": 1784,
+      "liveT": 425472,
+      "prepTWorst": 14272,
+      "directLive": 185,
+      "directT": 14336,
+      "peakAlice": 4672,
+      "peakBob": 4800,
+      "offlineBreakEven": 4.1640625,
+      "onlineWorstBreakEven": 6.614583333333333
+    },
+    {
+      "r": 16,
+      "N": 128,
+      "ws": [
+        23,
+        23,
+        24,
+        24
+      ],
+      "K": 2,
+      "contract": {
+        "factory": 4,
+        "tCycle": 1,
+        "cCycle": 1,
+        "mCycle": 5,
+        "feedback": 3
+      },
+      "packet": 1632,
+      "saved": 416,
+      "fidelity": {
+        "num": "2440212546381934356889615379914458366157235961092591150041014180052973614172071094619979438384960743441232680300625",
+        "den": "2462625387274654950767440006258975862817483704404090416746768337765357610718575663213391640930307227550414249394176",
+        "decimal": 0.9908988021448425
+      },
+      "targetPassed": true,
+      "prepWorst": 3822,
+      "live": 106355,
+      "liveT": 425248,
+      "prepTWorst": 14272,
+      "directLive": 3687,
+      "directT": 14336,
+      "peakAlice": 4640,
+      "peakBob": 4768,
+      "offlineBreakEven": 246.79807692307693,
+      "onlineWorstBreakEven": 255.98317307692307
+    },
+    {
+      "r": 16,
+      "N": 128,
+      "ws": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "K": 2,
+      "contract": {
+        "factory": 4,
+        "tCycle": 1,
+        "cCycle": 1,
+        "mCycle": 5,
+        "feedback": 3
+      },
+      "packet": 1664,
+      "saved": 384,
+      "fidelity": {
+        "num": "2452276009089551523555466964567951851289621145039884829165739426803335513623677755792401700053494092398525802100625",
+        "den": "2462625387274654950767440006258975862817483704404090416746768337765357610718575663213391640930307227550414249394176",
+        "decimal": 0.9957974208182119
+      },
+      "targetPassed": true,
+      "prepWorst": 3818,
+      "live": 106411,
+      "liveT": 425472,
+      "prepTWorst": 14272,
+      "directLive": 3687,
+      "directT": 14336,
+      "peakAlice": 4672,
+      "peakBob": 4800,
+      "offlineBreakEven": 267.5104166666667,
+      "onlineWorstBreakEven": 277.4505208333333
+    },
+    {
+      "r": 16,
+      "N": 128,
+      "ws": [
+        23,
+        23,
+        24,
+        24
+      ],
+      "K": 2,
+      "contract": {
+        "factory": 1,
+        "tCycle": 1,
+        "cCycle": 1,
+        "mCycle": 5,
+        "feedback": 3
+      },
+      "packet": 1632,
+      "saved": 416,
+      "fidelity": {
+        "num": "2440212546381934356889615379914458366157235961092591150041014180052973614172071094619979438384960743441232680300625",
+        "den": "2462625387274654950767440006258975862817483704404090416746768337765357610718575663213391640930307227550414249394176",
+        "decimal": 0.9908988021448425
+      },
+      "targetPassed": true,
+      "prepWorst": 14298,
+      "live": 425279,
+      "liveT": 425248,
+      "prepTWorst": 14272,
+      "directLive": 14406,
+      "directT": 14336,
+      "peakAlice": 4640,
+      "peakBob": 4768,
+      "offlineBreakEven": 987.6754807692307,
+      "onlineWorstBreakEven": 1022.0432692307693
+    },
+    {
+      "r": 16,
+      "N": 128,
+      "ws": [
+        24,
+        24,
+        24,
+        24
+      ],
+      "K": 2,
+      "contract": {
+        "factory": 1,
+        "tCycle": 1,
+        "cCycle": 1,
+        "mCycle": 5,
+        "feedback": 3
+      },
+      "packet": 1664,
+      "saved": 384,
+      "fidelity": {
+        "num": "2452276009089551523555466964567951851289621145039884829165739426803335513623677755792401700053494092398525802100625",
+        "den": "2462625387274654950767440006258975862817483704404090416746768337765357610718575663213391640930307227550414249394176",
+        "decimal": 0.9957974208182119
+      },
+      "targetPassed": true,
+      "prepWorst": 14298,
+      "live": 425503,
+      "liveT": 425472,
+      "prepTWorst": 14272,
+      "directLive": 14406,
+      "directT": 14336,
+      "peakAlice": 4672,
+      "peakBob": 4800,
+      "offlineBreakEven": 1070.5651041666667,
+      "onlineWorstBreakEven": 1107.796875
     }
   ]
 }
