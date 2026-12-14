@@ -198,13 +198,19 @@ requirement is essential.
 ### Qubit-time and hardware accounting
 
 A separate timing contract is required for a memory-time
-conclusion. If each transmitted qubit is counted in live
-coherent storage for at least L time units, and these
-qubit-time contributions are separately charged, then
-V_Q >= L b. For an exact protocol with e=0 it follows that
-V_Q >= L r. Initial entanglement, link time, classical
-latency, local gates, fault-tolerance overhead, and energy
-are otherwise distinct resources and must be priced explicitly.
+conclusion. Write b_j for the actual number of qubits sent in
+branch j, as distinct from the worst-case budget b. If each
+transmitted qubit is counted in live coherent storage for at
+least L time units, and these contributions are separately
+charged, then V_Q(j) >= L b_j. For exact evaluation the reduced
+test output in every positive-weight refined branch is the
+same pure ideal state, so the Schmidt-rank argument gives
+e+b_j>=r for every such branch. With e=0 this implies
+V_Q(j)>=L r and also E[V_Q]>=L r. The approximate, variable-
+branch-budget setting requires a separate analysis. Initial
+entanglement, link time, classical latency, local gates,
+fault-tolerance overhead, and energy are otherwise distinct
+resources and must be priced explicitly.
 
 This is a communication-cut theorem for coherent evaluation of
 generic binary matrices. It says nothing by itself about Shor
@@ -243,4 +249,4 @@ the separate mathematical arguments above; it is not Lean.
   classical circuit and quantum cut models before applying
   any conclusion to cryptographic or hardware systems.
 
-No proof code, compiler result, or GPU/QPU job is claimed.
+No Lean proof code, compiler result, or GPU/QPU job is claimed.
