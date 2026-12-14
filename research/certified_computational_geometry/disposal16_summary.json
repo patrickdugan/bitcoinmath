@@ -1,0 +1,232 @@
+{
+  "status": "CCG16_FIXED_TRACE_AND_PHASE_CERTIFICATES_PASS",
+  "ledgers": 30,
+  "thresholdChecks": 4,
+  "phaseChecks": 8,
+  "cases": [
+    {
+      "policy": "fifo",
+      "prior": {
+        "cost": 1091883,
+        "cycles": 74665,
+        "peak": 1683,
+        "floor": 0.9918257375519022,
+        "prepDelay": 4,
+        "liveDelay": 4,
+        "errorUnits": "71219578",
+        "occupied": 582461
+      },
+      "picks": [
+        {
+          "discard": 0,
+          "cost": 514691,
+          "cycles": 74665,
+          "area": 8067,
+          "discarded": 2296,
+          "starts": 4,
+          "floor": 0.9918257375519022
+        },
+        {
+          "discard": 1,
+          "cost": 516987,
+          "cycles": 74665,
+          "area": 8067,
+          "discarded": 2296,
+          "starts": 4,
+          "floor": 0.9918257375519022
+        },
+        {
+          "discard": 16,
+          "cost": 525821,
+          "cycles": 74665,
+          "area": 16185,
+          "discarded": 14,
+          "starts": 8,
+          "floor": 0.9918257375519022
+        },
+        {
+          "discard": 128,
+          "cost": 527183,
+          "cycles": 74665,
+          "area": 16233,
+          "discarded": 12,
+          "starts": 8,
+          "floor": 0.9918257375519022
+        },
+        {
+          "discard": 4096,
+          "cost": 560227,
+          "cycles": 74665,
+          "area": 18045,
+          "discarded": 8,
+          "starts": 8,
+          "floor": 0.9918257375519022
+        }
+      ],
+      "phase": [
+        {
+          "wait": 0,
+          "requiredPeak": 16,
+          "periodOfPeak": 18539,
+          "peakDemand": 16,
+          "capacity": 16,
+          "feasible": true
+        },
+        {
+          "wait": 1,
+          "requiredPeak": 20,
+          "periodOfPeak": 18479,
+          "peakDemand": 20,
+          "capacity": 16,
+          "feasible": false
+        },
+        {
+          "wait": 2,
+          "requiredPeak": 24,
+          "periodOfPeak": 18484,
+          "peakDemand": 19,
+          "capacity": 16,
+          "feasible": false
+        },
+        {
+          "wait": 3,
+          "requiredPeak": 27,
+          "periodOfPeak": 18482,
+          "peakDemand": 21,
+          "capacity": 16,
+          "feasible": false
+        }
+      ],
+      "BobThreshold": 70553,
+      "BobNoDiscardCost": 811152,
+      "thresholdBelow": {
+        "discard": 70552,
+        "cost": 811144,
+        "discarded": 8,
+        "area": 7328,
+        "on": 917,
+        "starts": 2
+      },
+      "thresholdAt": {
+        "discard": 70553,
+        "cost": 811152,
+        "discarded": 8,
+        "area": 7328,
+        "on": 917,
+        "starts": 2
+      }
+    },
+    {
+      "policy": "critical",
+      "prior": {
+        "cost": 499827,
+        "cycles": 74409,
+        "peak": 1682,
+        "floor": 0.9918725333519022,
+        "prepDelay": 4,
+        "liveDelay": 4,
+        "errorUnits": "70751620",
+        "occupied": 6999
+      },
+      "picks": [
+        {
+          "discard": 0,
+          "cost": 493715,
+          "cycles": 74409,
+          "area": 2707,
+          "discarded": 1320,
+          "starts": 4,
+          "floor": 0.9918725333519022
+        },
+        {
+          "discard": 1,
+          "cost": 495035,
+          "cycles": 74409,
+          "area": 2707,
+          "discarded": 1320,
+          "starts": 4,
+          "floor": 0.9918725333519022
+        },
+        {
+          "discard": 16,
+          "cost": 499801,
+          "cycles": 74409,
+          "area": 6943,
+          "discarded": 2,
+          "starts": 8,
+          "floor": 0.9918725333519022
+        },
+        {
+          "discard": 128,
+          "cost": 499827,
+          "cycles": 74409,
+          "area": 6999,
+          "discarded": 0,
+          "starts": 8,
+          "floor": 0.9918725333519022
+        },
+        {
+          "discard": 4096,
+          "cost": 499827,
+          "cycles": 74409,
+          "area": 6999,
+          "discarded": 0,
+          "starts": 8,
+          "floor": 0.9918725333519022
+        }
+      ],
+      "phase": [
+        {
+          "wait": 0,
+          "requiredPeak": 16,
+          "periodOfPeak": 18479,
+          "peakDemand": 16,
+          "capacity": 16,
+          "feasible": true
+        },
+        {
+          "wait": 1,
+          "requiredPeak": 20,
+          "periodOfPeak": 18418,
+          "peakDemand": 20,
+          "capacity": 16,
+          "feasible": false
+        },
+        {
+          "wait": 2,
+          "requiredPeak": 24,
+          "periodOfPeak": 18423,
+          "peakDemand": 19,
+          "capacity": 16,
+          "feasible": false
+        },
+        {
+          "wait": 3,
+          "requiredPeak": 27,
+          "periodOfPeak": 18421,
+          "peakDemand": 21,
+          "capacity": 16,
+          "feasible": false
+        }
+      ],
+      "BobThreshold": 5,
+      "BobNoDiscardCost": 232032,
+      "thresholdBelow": {
+        "discard": 4,
+        "cost": 231964,
+        "discarded": 68,
+        "area": 780,
+        "on": 886,
+        "starts": 2
+      },
+      "thresholdAt": {
+        "discard": 5,
+        "cost": 232032,
+        "discarded": 68,
+        "area": 780,
+        "on": 886,
+        "starts": 2
+      }
+    }
+  ]
+}
