@@ -295,8 +295,8 @@ function CCG11(B,D){
     ck(maxError<1e-12&&measureErr<1e-12,"AND gadget");
     return{cases,maxError,measureErr};
   }
-  function fullTest(r,N,w,measured,kind,pattern,fallback=false){
-    const P=compile(r,N,w,measured,kind),l=P.codeLen,A=alloc(),p=A.a("p",r*N),q=A.a("q",r*N),F=A.a("F",N),code=A.a("code",l),ref=A.a("ref",2);
+  function fullTest(r,N,w,measured,kind,pattern,fallback=false,override=null){
+    const P=override??compile(r,N,w,measured,kind),l=P.codeLen,A=alloc(),p=A.a("p",r*N),q=A.a("q",r*N),F=A.a("F",N),code=A.a("code",l),ref=A.a("ref",2);
     const place=(v,ids)=>ids.reduce((s,x,i)=>s+(one(v,i)?bit(x):0n),0n);
     const extract=(v,ids)=>ids.reduce((s,x,i)=>s+(has(v,x)?bit(i):0n),0n);
     const cm=code.reduce((a,x)=>a|bit(x),0n),keep=[...p,...q,...F,...ref].reduce((a,x)=>a|bit(x),0n);
@@ -388,7 +388,7 @@ function CCG11(B,D){
     return{status:"CCG11_COMPACTION_PASS",gadgets,geometry,channels,comparisons,network};
   }
   function emit(r,N,w,kind="prefix"){return compile(r,N,w,true,kind)}
-  return{runAll,emit,compile,direct,costs,geometryTests,gadgetTests,fullTest,frontier};
+  return{runAll,emit,compile,direct,costs,geometryTests,gadgetTests,fullTest,frontier,helpers:{alloc,logic,geometry,topology,materialize,stage,adj,rtof,and4,copyAnd,correction}};
 }
 const B=require("./compiler08.js")(),C=require("./compiler09.js")(B),D=require("./compiler10.js")(B,C),api=CCG11(B,D);
 if(require.main===module){const a=process.argv.slice(2),v=a[0]==="--emit"?api.emit(...a.slice(1,4).map(Number),a[4]||"prefix"):api.runAll();console.log(JSON.stringify(v,(_,x)=>typeof x==="bigint"?String(x):x,2));}
