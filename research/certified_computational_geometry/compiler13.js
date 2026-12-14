@@ -172,9 +172,11 @@ function CCG13(B,D,E,J){
     const P=compile(r,N,w,spec),Q=priority?reorder(P,c4):P;
     return {...E.fullTest(r,N,w,true,spec.kind??"prefix",pattern,fallback,Q),spec:P.spec,priority};
   }
-  function runAll(){
+  function runTests(group="all"){
+    ck(["all","small","large"].includes(group),"test group");
     const gadget=gadgets(),channels=[];
-    for(const [r,N,w] of [[1,2,1],[1,3,1],[2,2,1],[2,3,2],[2,4,2]]){
+    const fixtures=group==="small"?[[1,2,1],[1,3,1],[2,2,1]]:group==="large"?[[2,3,2],[2,4,2]]:[[1,2,1],[1,3,1],[2,2,1],[2,3,2],[2,4,2]];
+    for(const [r,N,w] of fixtures){
       const S=geometry(N,w,true).ops.length,k=Math.floor(S/2)*r;
       const specs=[
         {lanes:r,recordCap:k,policy:"prefix",parity:false,fanBudget:0},
@@ -185,10 +187,13 @@ function CCG13(B,D,E,J){
       ];
       for(const s of specs)for(const priority of [false,true])for(const pattern of [0,1,2])channels.push(full(r,N,w,s,pattern,false,priority));
     }
-    for(const priority of [false,true])channels.push(full(2,3,2,{lanes:2,recordCap:999,policy:"slack",fanBudget:4,fanMax:2},2,true,priority));
-    const rows=[],selected=[];
-    const configs=[[8,8,6],[8,16,13],[16,16,13],[8,32,24],[16,32,24],[8,64,42]];
-    for(const [r,N,w] of configs){
+    if(group!=="small")for(const priority of [false,true])channels.push(full(2,3,2,{lanes:2,recordCap:999,policy:"slack",fanBudget:4,fanMax:2},2,true,priority));
+    return {status:"CCG13_TESTS_PASS",group,gadget,channels,counts:{channels:channels.length,localOutcomes:channels.reduce((a,x)=>a+x.local,0)}};
+  }
+  const configs=[[8,8,6],[8,16,13],[16,16,13],[8,32,24],[16,32,24],[8,64,42]];
+  function runSize(r,N,w,part="all"){
+      ck(["all","refs","plain","fan","other"].includes(part),"resource group");
+      const rows=[];
       const S=geometry(N,w,true).ops.length,cap=Math.floor(S/2)*r;
       const direct=E.direct(r,N),dir4=bestSchedule(direct,c4),dir16=bestSchedule(direct,c16);
       const baseline=E.compile(r,N,w,true,"prefix"),baselineT=E.costs(baseline,unit).liveT;
@@ -223,10 +228,18 @@ function CCG13(B,D,E,J){
         }
         rows.push({r,N,w,packet:P.codeLen,label,spec:P.spec??null,metrics:P.metrics??null,records,resources});
       }
-      for(const [label,P] of refs)visit(label,P);
-      for(const spec of specs)visit(spec.label,compile(r,N,w,spec));
-      const group=rows.filter(x=>x.r===r&&x.N===N&&x.w===w),maxWidth=x=>Math.max(x.A,x.B);
-      const old=group.find(x=>x.label==="ccg12-half"),oldFull=group.find(x=>x.label==="ccg12-full"),oldPrefix=group[0],oldStream=group[1];
+      if(part==="all"||part==="refs")for(const [label,P] of refs)visit(label,P);
+      for(const spec of specs){
+        const bucket=spec.label.startsWith("half-")?"plain":spec.label.startsWith("fan-")&&!spec.label.includes("stream")?"fan":"other";
+        if(part==="all"||part===bucket)visit(spec.label,compile(r,N,w,spec));
+      }
+      const selected=part==="all"?selectRows(rows):[];
+      return{status:"CCG13_RESOURCE_PASS",r,N,w,part,rows,selected,counts:{resourceRows:rows.length,intervals:rows.flatMap(x=>x.resources).flatMap(x=>x.intervals).length,widthSelections:selected.length}};
+  }
+  function selectRows(group){
+      ck(group.length===19,"complete registered group");
+      const {r,N,w}=group[0],selected=[],maxWidth=x=>Math.max(x.A,x.B);
+      const old=group.find(x=>x.label==="ccg12-half"),oldFull=group.find(x=>x.label==="ccg12-full"),oldPrefix=group.find(x=>x.label==="ccg11-prefix"),oldStream=group.find(x=>x.label==="ccg11-stream");
       const capList=[...new Set([maxWidth(oldStream.resources[0]),maxWidth(oldPrefix.resources[0]),maxWidth(old.resources[0]),maxWidth(oldFull.resources[0])])].sort((a,b)=>a-b);
       for(const c of ["four","sixteen"])for(const limit of capList){
         const rr=x=>x.resources.find(z=>z.contract===c);
@@ -239,12 +252,16 @@ function CCG13(B,D,E,J){
         const oldRescheduled=Math.min(...byContract.map(x=>rr(x).depth));
         selected.push({r,N,w,contract:c,limit,label:x.label,depth:a.depth,T:a.T,A:a.A,B:a.B,order:a.order,interval:a.intervals[0]?.interval??null,oldBest,oldRescheduled,pool:pool.length});
       }
-    }
+      return selected;
+  }
+  function runAll(){
+    const {gadget,channels}=runTests(),rows=[],selected=[];
+    for(const args of configs){const x=runSize(...args);rows.push(...x.rows);selected.push(...x.selected)}
     return{status:"CCG13_DAG_ROUTE_PASS",gadget,channels,rows,selected,counts:{channels:channels.length,localOutcomes:channels.reduce((a,x)=>a+x.local,0),resourceRows:rows.length,intervals:rows.flatMap(x=>x.resources).flatMap(x=>x.intervals).length,widthSelections:selected.length}};
   }
   function emit(r,N,w,spec,priority=true){const P=compile(r,N,w,spec);return priority?reorder(P,c4):P}
-  return{runAll,compile,emit,gadgets,full,bestSchedule,dependency,select};
+  return{runAll,runTests,runSize,selectRows,compile,emit,gadgets,full,bestSchedule,dependency,select};
 }
 const B=require("./compiler08.js")(),C=require("./compiler09.js")(B),D=require("./compiler10.js")(B,C),E=require("./compiler11.js")(B,D),J=require("./compiler12.js")(B,D,E),api=CCG13(B,D,E,J);
-if(require.main===module){const a=process.argv.slice(2),v=a[0]==="--emit"?api.emit(...a.slice(1,4).map(Number),JSON.parse(a[4]),a[5]!=="original"):api.runAll();console.log(JSON.stringify(v,(_,x)=>typeof x==="bigint"?String(x):x,2));}
+if(require.main===module){const a=process.argv.slice(2),v=a[0]==="--emit"?api.emit(...a.slice(1,4).map(Number),JSON.parse(a[4]),a[5]!=="original"):a[0]==="--tests"?api.runTests(a[1]||"all"):a[0]==="--size"?api.runSize(...a.slice(1,4).map(Number),a[4]||"all"):api.runAll();console.log(JSON.stringify(v,(_,x)=>typeof x==="bigint"?String(x):x,2));}
 module.exports=CCG13;
