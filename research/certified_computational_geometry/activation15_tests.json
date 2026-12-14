@@ -1,0 +1,39 @@
+{
+  "status": "CCG15_ACTIVATION_OPTIMA_PASS",
+  "cases": 9216,
+  "feasible": 3552,
+  "infeasible": 5664,
+  "warmInfeasible": 4842,
+  "checkpointWitness": {
+    "on": 6,
+    "starts": 3,
+    "productive": 3,
+    "produced": 6,
+    "spilled": 0,
+    "used": 6,
+    "stock": 0,
+    "peak": 3,
+    "area": 1022,
+    "cost": 1103,
+    "runs": [
+      [
+        1,
+        2
+      ],
+      [
+        511,
+        512
+      ],
+      [
+        1023,
+        1024
+      ]
+    ],
+    "states": 12,
+    "periods": 1025,
+    "reachable": 6633,
+    "transitions": 13257,
+    "checkpointSlots": 48,
+    "backtrackSlots": 6144
+  }
+}
