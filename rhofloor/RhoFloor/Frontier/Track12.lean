@@ -6024,13 +6024,15 @@ theorem track12_deg3_mc_f2mm_of_tensor_rank_lb {n R : ℕ}
     R ≤ 2 * C.mcSize :=
   le_trans hR (track12_deg3_mc_f2mm_ge_half_tensor_rank C hdeg hcomp)
 
-/-- **[HEADLINE A2'' — Upgraded Unbounded-Degree Affine-Stepped `MM_n` Theorem (`1/8 → 1/4`!)]:**
-Doubles Track 8's unbounded affine-stepped theorem from `n - 2⌈√(2 t_{≥3})⌉` to `n - ⌈√(4 t_{≥3})⌉`! -/
-theorem track12_affine_stepped_unbounded_tensor_rank_le {n : ℕ}
+/-- Expose the existing affine-stepped erasure witness for reuse by sharper
+polarized extraction theorems. -/
+theorem track12_affine_stepped_erasure {n : ℕ}
     (C : MCCircuit (n * n + n * n) (n * n))
-    (haff : IsAffineSteppedAbove3 C.program)
-    (hcomp : C.computes (f2MM n)) :
-    f2MMTensorRank (n - ceilSqrt (4 * degQuotDim C.program 2)) ≤ 2 * C.mcSize := by
+    (haff : IsAffineSteppedAbove3 C.program) :
+    ∃ V : Submodule (ZMod 2) (Fin (n * n + n * n) → ZMod 2),
+      (n * n + n * n) - Module.finrank (ZMod 2) V ≤ 2 * degQuotDim C.program 2 ∧
+      ∀ i : Fin (n * n + n * n + C.mcSize),
+        IsDegLe 2 (fun x : V => C.program.wireZ2 i x.1) := by
   let N := n * n + n * n
   obtain ⟨V₂, _, hV₂_codim, hV₂_deg2⟩ :=
     guitar_harmonics_peel_one_level C.program 2 2 (by omega) ⊤
@@ -6149,6 +6151,16 @@ theorem track12_affine_stepped_unbounded_tensor_rank_le {n : ℕ}
                   ∑ j : Fin (N + g), boolToZ2 (L₂.mask j) * C.program.wireZ2 ⟨j.1, by omega⟩ x) hv1)
               hu2 (fun x => by rw [hgate x.1, mul_comm]))
   rw [finrank_top, Module.finrank_fin_fun, degQuotDimOn_top] at hV₂_codim
+  exact ⟨V₂, hV₂_codim, hV₂_deg2⟩
+
+/-- **[HEADLINE A2'' — Upgraded Unbounded-Degree Affine-Stepped `MM_n` Theorem (`1/8 → 1/4`!)]:**
+Doubles Track 8's unbounded affine-stepped theorem from `n - 2⌈√(2 t_{≥3})⌉` to `n - ⌈√(4 t_{≥3})⌉`! -/
+theorem track12_affine_stepped_unbounded_tensor_rank_le {n : ℕ}
+    (C : MCCircuit (n * n + n * n) (n * n))
+    (haff : IsAffineSteppedAbove3 C.program)
+    (hcomp : C.computes (f2MM n)) :
+    f2MMTensorRank (n - ceilSqrt (4 * degQuotDim C.program 2)) ≤ 2 * C.mcSize := by
+  obtain ⟨V₂, hV₂_codim, hV₂_deg2⟩ := track12_affine_stepped_erasure C haff
   have h4 : 4 * degQuotDim C.program 2 = 2 * (2 * degQuotDim C.program 2) := by ring
   rw [h4]
   exact track12_subspace_deg2_tensor_rank_le C hcomp V₂ hV₂_codim hV₂_deg2
