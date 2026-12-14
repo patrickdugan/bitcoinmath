@@ -196,22 +196,66 @@ function CCG14(B,D,E,J,K){
     }
     return{cases,colorCases};
   }
-  function runTests(group="all"){
+  function runTests(group="all",chunk=null){
+    ck(["all","small","large"].includes(group),"test group");
+    ck(chunk===null||group==="large"&&Number.isInteger(chunk)&&chunk>=0&&chunk<3,"test chunk");
     const banks=bankTests(),channels=[];
+    let index=0;
+    const include=()=>chunk===null||Math.floor(index++/3)===chunk;
     const fixtures=group==="small"?[[1,2,1],[1,3,1],[2,2,1]]:group==="large"?[[2,3,2]]:[[1,2,1],[1,3,1],[2,2,1],[2,3,2]];
     for(const [r,N,w] of fixtures){
       const P0=E.compile(r,N,w,true,"prefix"),P1=K.compile(r,N,w,{lanes:r,recordCap:r*Math.floor(E.helpers.geometry(N,w,true).ops.length/2),policy:"suffix",fanBudget:4,fanMax:2,kind:"stream"});
       for(const [kind,P] of [["prefix",P0],["stream",P1]])for(const policy of ["fifo","critical"])for(const pattern of [0,1]){
+        if(!include())continue;
         const p={name:"test",batch:3,period:2,capacity:4,ports:2},L=live(model(P),p,2,policy,true),a=E.fullTest(r,N,w,true,kind,pattern,false,{...P,stages:L.mapped});
         channels.push({...a,policy,originalWidth:Math.max(L.oldPeakAlice,L.oldPeakBob),reusedWidth:Math.max(L.peakAlice,L.peakBob),bankAudited:true});
       }
     }
-    if(group!=="small"){
+    if(group!=="small"&&include()){
       const P=K.compile(2,3,2,{lanes:1,recordCap:2,policy:"slack",fanBudget:2,fanMax:2,kind:"stream"}),L=live(model(P),profiles[1],2,"critical",true);
       channels.push({...E.fullTest(2,3,2,true,"stream",2,true,{...P,stages:L.mapped}),policy:"critical",originalWidth:Math.max(L.oldPeakAlice,L.oldPeakBob),reusedWidth:Math.max(L.peakAlice,L.peakBob),bankAudited:true});
     }
     ck(channels.every(x=>x.garbage===0&&Math.abs(x.fidelity-x.expected)<1e-9),"remapped channel");
-    return{status:"CCG14_TESTS_PASS",group,banks,channels,counts:{channels:channels.length,localOutcomes:sum(channels.map(x=>x.local)),bankChecks:banks.cases,intervalChecks:banks.colorCases}};
+    return{status:"CCG14_TESTS_PASS",group,...(chunk===null?{}:{chunk}),banks,channels,counts:{channels:channels.length,localOutcomes:sum(channels.map(x=>x.local)),bankChecks:banks.cases,intervalChecks:banks.colorCases}};
+  }
+  // Independent reuse witness. Two separately clean AND ancillas
+  // have disjoint lifetimes; the shared control enforces the required
+  // order. Both carry coherent data and are erased with local feedback.
+  function reuseTests(){
+    const {and4,run,distance}=E.helpers;
+    const g=[],s={name:"reuse_fixture",party:"B",width:7,registers:{q:[0,1,2,3,4],temp:[5,6]},gates:g};
+    function step(a,b,t,m,z){
+      g.push(...and4(a,b,t),["CZ",t,z],["H",t],["ML",t,m],["CZL",a,b,m],["XL",t,m]);
+    }
+    // Add an explicit shared-control barrier from reset of the first
+    // scratch to the second gadget. Two CXs cancel but keep the
+    // first interval live until the second control has been touched.
+    // Instead use a clean unitary transfer of the zero scratch:
+    // the second temporary AND follows on q[0] after its first
+    // phase correction; the final reset may overlap its prefix.
+    step(0,1,5,0,2);g.push(["CX",5,0],["CX",5,0]);
+    step(0,3,6,1,4);
+    const p={name:"reuse",batch:4,period:1,capacity:4,ports:4},G=graph(s),b=bank(p),S=schedule(G,b,p,0,"critical"),L=lifetimes(G,S,true);
+    bankStats(p,b);
+    // Also construct an explicitly serialized legal schedule in which
+    // these two intervals do not overlap. The scheduler may overlap
+    // their H/T prefixes, so the second schedule is a positive reuse
+    // control independent of the resource heuristic.
+    const ts=[],te=[];let end=0;
+    for(let i=0;i<G.n;i++){
+      let t=end;for(const [j,l] of G.pred[i])t=Math.max(t,te[j]+l);
+      ts.push(t);te.push(t+G.dur[i]);end=te[i];
+    }
+    const M=lifetimes(G,{start:0,end,span:end,ts,te},true);
+    ck(M.width===6&&M.scratchPeak===1,"strict reuse witness");
+    const initial=new Map([[0n,[.5,0]],[7n,[0,.5]],[25n,[-.5,0]],[31n,[0,-.5]]]),expected=new Map();
+    for(const [x,v] of initial){const a=Number(x&1n),b=Number(x>>1n&1n),c=Number(x>>2n&1n),d=Number(x>>3n&1n),e=Number(x>>4n&1n),sign=(a*b*c+a*d*e)%2?-1:1;expected.set(x,[sign*v[0],sign*v[1]])}
+    let cases=0,maxError=0;
+    for(const X of [L,M])for(const pattern of [0,1,2]){
+      const stats={local:0,measureErr:0},out=run(initial,X.stage.gates,0n,pattern,stats),error=distance(out,expected);
+      ck(error<1e-12&&stats.measureErr<1e-12,"reused scratch channel");maxError=Math.max(maxError,error);cases++;
+    }
+    return{status:"CCG14_REUSE_WITNESS_PASS",cases,maxError,originalWidth:s.width,greedyWidth:L.width,serializedWidth:M.width,serializedDepth:end,greedyDepth:S.span,serializedScratchPeak:M.scratchPeak};
   }
   function registry(r,N,w){
     const S=E.helpers.geometry(N,w,true).ops.length,half=Math.floor(S/2)*r;
@@ -245,8 +289,8 @@ function CCG14(B,D,E,J,K){
     const P=K.compile(r,N,w,{lanes:r,recordCap:r*Math.floor(E.helpers.geometry(N,w,true).ops.length/2),policy:"suffix",fanBudget:r*N,fanMax:4,kind:"stream"}),z=assess(model(P),p,"critical",2,true),{mapped,...L}=z.live;
     return{profile:p,program:{...P,stages:mapped},receipt:{...z,live:L}};
   }
-  return{runAll,runTests,runSize,emit,bankTests};
+  return{runAll,runTests,runSize,emit,bankTests,reuseTests};
 }
 const B=require("./compiler08.js")(),C=require("./compiler09.js")(B),D=require("./compiler10.js")(B,C),E=require("./compiler11.js")(B,D),J=require("./compiler12.js")(B,D,E),K=require("./compiler13.js")(B,D,E,J),api=CCG14(B,D,E,J,K);
-if(require.main===module){const a=process.argv.slice(2),v=a[0]==="--tests"?api.runTests(a[1]||"all"):a[0]==="--size"?api.runSize(...a.slice(1,5).map(Number),a[5]||"all"):a[0]==="--emit"?api.emit(...a.slice(1,4).map(Number),a[4]||"batch4-buffered"):api.runAll();console.log(JSON.stringify(v,(_,x)=>typeof x==="bigint"?String(x):x,2));}
+if(require.main===module){const a=process.argv.slice(2),v=a[0]==="--tests"?api.runTests(a[1]||"all",a[2]===undefined?null:Number(a[2])):a[0]==="--reuse"?api.reuseTests():a[0]==="--size"?api.runSize(...a.slice(1,5).map(Number),a[5]||"all"):a[0]==="--emit"?api.emit(...a.slice(1,4).map(Number),a[4]||"batch4-buffered"):api.runAll();console.log(JSON.stringify(v,(_,x)=>typeof x==="bigint"?String(x):x,2));}
 module.exports=CCG14;
