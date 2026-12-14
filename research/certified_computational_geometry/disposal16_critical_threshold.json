@@ -1,0 +1,191 @@
+{
+  "status": "CCG16_CRITICAL_BOB_THRESHOLD_PASS",
+  "source": "activation15_r8_n32_quarter.json",
+  "weights": {
+    "warm": 2,
+    "on": 256,
+    "start": 2048,
+    "hold": 1,
+    "spill": 1
+  },
+  "oldCost": 232032,
+  "threshold": 5,
+  "below": {
+    "discard": 4,
+    "cost": 231964,
+    "discarded": 68,
+    "area": 780,
+    "on": 886,
+    "starts": 2
+  },
+  "at": {
+    "discard": 5,
+    "cost": 232032,
+    "discarded": 68,
+    "area": 780,
+    "on": 886,
+    "starts": 2
+  },
+  "probes": [
+    {
+      "discard": 74410,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 37205,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 18602,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 9301,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 4650,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 2325,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 1162,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 581,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 290,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 145,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 72,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 36,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 18,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 9,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 4,
+      "cost": 231964,
+      "discarded": 68,
+      "area": 780,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 7,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 6,
+      "cost": 232032,
+      "discarded": 0,
+      "area": 1052,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 5,
+      "cost": 232032,
+      "discarded": 68,
+      "area": 780,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 5,
+      "cost": 232032,
+      "discarded": 68,
+      "area": 780,
+      "on": 886,
+      "starts": 2
+    },
+    {
+      "discard": 4,
+      "cost": 231964,
+      "discarded": 68,
+      "area": 780,
+      "on": 886,
+      "starts": 2
+    }
+  ]
+}
