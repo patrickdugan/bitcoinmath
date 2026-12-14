@@ -39,3 +39,9 @@ The Fourier support bound is tight for the two-input oracle; the manuscript also
 [Exact clean-oracle fidelity and rounded radical dimension](CCG04.md)
 
 The clean-isometry fidelity frontier is an exact finite linear program, with a matching coherent protocol. The radical and linear quotient extrema are known at every codimension. Reproduce using `clean04.js`, `radical04.js`, and their JSON receipts. The manuscript includes the resource-contract boundaries and remaining open problems.
+
+## CCG-05
+
+[Full frequency support and regularized clean communication](CCG05.md)
+
+The invertible-field-family argument proves full support below the first lattice codimension and in the active quotient near lattice extremizers. The clean-oracle regularization has a maximum-mixture-entropy threshold, an exact asymptotic expected-budget rate, and a closed scalar block formula. Reproduce with `node frontier05.js > regenerated05.json` and `cmp frontier05_receipt.json regenerated05.json`. Proofs await independent review and Lean verification.
