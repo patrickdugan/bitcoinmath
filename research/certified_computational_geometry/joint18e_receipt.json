@@ -1,0 +1,1377 @@
+{
+  "status": "CCG18E_GENERIC_REDUNDANCY_PASS",
+  "windows": {
+    "counts": {
+      "multisets": 1001,
+      "portCases": 5005,
+      "empty": 1450,
+      "redundant": 2707,
+      "gap": 848,
+      "strictlyNestedButRedundant": 192,
+      "unboundedEquivalence": 1001,
+      "exactMinima": 35550,
+      "gapWitnesses": 848,
+      "bankComparisons": 24024,
+      "finiteBanks": 1537,
+      "infeasibleBanks": 4469
+    },
+    "classificationWork": {
+      "relaxStates": 0,
+      "relaxTransitions": 0,
+      "queueTransitions": 0,
+      "classifications": 5005,
+      "empty": 1450,
+      "fastRedundant": 2515,
+      "portRedundant": 192,
+      "gap": 848,
+      "nestingChecks": 12820,
+      "endpointChecks": 2201,
+      "prefixCalls": 0,
+      "edfCalls": 0,
+      "skipEmpty": 0,
+      "skipRedundant": 0,
+      "skipPrefixInfeasible": 0,
+      "skipWitness": 0,
+      "fallback": 0,
+      "traceSteps": 0,
+      "assignmentCycles": 0,
+      "assignmentServices": 0
+    },
+    "work": {
+      "envelope": {
+        "relaxStates": 41480,
+        "relaxTransitions": 85995,
+        "queueTransitions": 0,
+        "classifications": 0,
+        "empty": 0,
+        "fastRedundant": 0,
+        "portRedundant": 0,
+        "gap": 0,
+        "nestingChecks": 0,
+        "endpointChecks": 0,
+        "prefixCalls": 6006,
+        "edfCalls": 0,
+        "skipEmpty": 0,
+        "skipRedundant": 0,
+        "skipPrefixInfeasible": 0,
+        "skipWitness": 0,
+        "fallback": 0,
+        "traceSteps": 0,
+        "assignmentCycles": 0,
+        "assignmentServices": 0
+      },
+      "edf": {
+        "relaxStates": 41293,
+        "relaxTransitions": 81594,
+        "queueTransitions": 54360,
+        "classifications": 0,
+        "empty": 0,
+        "fastRedundant": 0,
+        "portRedundant": 0,
+        "gap": 0,
+        "nestingChecks": 0,
+        "endpointChecks": 0,
+        "prefixCalls": 0,
+        "edfCalls": 6006,
+        "skipEmpty": 0,
+        "skipRedundant": 0,
+        "skipPrefixInfeasible": 0,
+        "skipWitness": 0,
+        "fallback": 0,
+        "traceSteps": 0,
+        "assignmentCycles": 0,
+        "assignmentServices": 0
+      },
+      "selective": {
+        "relaxStates": 38401,
+        "relaxTransitions": 79481,
+        "queueTransitions": 13718,
+        "classifications": 6006,
+        "empty": 972,
+        "fastRedundant": 3504,
+        "portRedundant": 444,
+        "gap": 1086,
+        "nestingChecks": 18080,
+        "endpointChecks": 3878,
+        "prefixCalls": 3948,
+        "edfCalls": 1086,
+        "skipEmpty": 972,
+        "skipRedundant": 3948,
+        "skipPrefixInfeasible": 0,
+        "skipWitness": 0,
+        "fallback": 1086,
+        "traceSteps": 0,
+        "assignmentCycles": 0,
+        "assignmentServices": 0
+      },
+      "selective_witness": {
+        "relaxStates": 39249,
+        "relaxTransitions": 84917,
+        "queueTransitions": 808,
+        "classifications": 6006,
+        "empty": 972,
+        "fastRedundant": 3504,
+        "portRedundant": 444,
+        "gap": 1086,
+        "nestingChecks": 18080,
+        "endpointChecks": 3878,
+        "prefixCalls": 5034,
+        "edfCalls": 40,
+        "skipEmpty": 972,
+        "skipRedundant": 3948,
+        "skipPrefixInfeasible": 722,
+        "skipWitness": 324,
+        "fallback": 40,
+        "traceSteps": 1456,
+        "assignmentCycles": 1403,
+        "assignmentServices": 1250
+      }
+    },
+    "bankOracleNodes": 3279,
+    "translationChecks": 9,
+    "portWitness": {
+      "w": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "J": 2,
+      "prefixTraces": [
+        [
+          2,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0
+        ]
+      ],
+      "assignableTraces": [
+        [
+          2,
+          1,
+          1,
+          0
+        ],
+        [
+          2,
+          2,
+          0,
+          0
+        ]
+      ]
+    },
+    "priceWitness": {
+      "w": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          1
+        ]
+      ],
+      "m": {
+        "T": 4,
+        "P": 1,
+        "B": 2,
+        "H": 2,
+        "J": 2,
+        "W": 2,
+        "O": 1,
+        "S": 4,
+        "M": 2,
+        "V": 1,
+        "D": 3
+      },
+      "x": 2,
+      "a": 2,
+      "cost": 1
+    }
+  },
+  "integrated": {
+    "status": "CCG18E_GENERIC_SELECTIVE_SEARCH_PASS",
+    "scope": "generic deterministic synthetic task calendars only",
+    "checks": {
+      "fixtures": 1090,
+      "feasible": 783,
+      "infeasible": 307,
+      "absoluteSchedules": 81270,
+      "legalSchedules": 61114,
+      "bankOracleNodes": 155242,
+      "oracleTraces": 8972,
+      "initialBoundChecks": 1090,
+      "initialEnvelopeTight": 657,
+      "initialEnvelopeStrict": 313,
+      "initialEnvelopeInfeasible": 120,
+      "initialEnvelopeStronger": 0,
+      "edfStronger": 2,
+      "edfExtraInfeasible": 1,
+      "edfFiniteStronger": 1,
+      "edfTight": 658,
+      "certificates": 16030,
+      "finiteIncumbents": 3140,
+      "witnessReplays": 3132,
+      "heuristicOrderChecks": 71983
+    },
+    "families": {
+      "threeTask": 1024,
+      "fourTask": 48,
+      "fiveTask": 16,
+      "designed": 2
+    },
+    "metrics": {
+      "envelope": {
+        "relaxStates": 101006,
+        "relaxTransitions": 255035,
+        "queueTransitions": 0,
+        "classifications": 0,
+        "empty": 0,
+        "fastRedundant": 0,
+        "portRedundant": 0,
+        "gap": 0,
+        "nestingChecks": 0,
+        "endpointChecks": 0,
+        "prefixCalls": 18010,
+        "edfCalls": 0,
+        "skipEmpty": 0,
+        "skipRedundant": 0,
+        "skipPrefixInfeasible": 0,
+        "skipWitness": 0,
+        "fallback": 0,
+        "traceSteps": 0,
+        "assignmentCycles": 0,
+        "assignmentServices": 0,
+        "expanded": 5972,
+        "generated": 27723,
+        "accepted": 16126,
+        "exactDuplicate": 429,
+        "lowerPruned": 0,
+        "impossibleBound": 7999,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 80,
+        "heuristicCalls": 25215,
+        "windowBuilds": 12252,
+        "firstIncumbentExpansionSum": 5202,
+        "incumbentCases": 783
+      },
+      "edf": {
+        "relaxStates": 100953,
+        "relaxTransitions": 254723,
+        "queueTransitions": 135813,
+        "classifications": 0,
+        "empty": 0,
+        "fastRedundant": 0,
+        "portRedundant": 0,
+        "gap": 0,
+        "nestingChecks": 0,
+        "endpointChecks": 0,
+        "prefixCalls": 0,
+        "edfCalls": 17991,
+        "skipEmpty": 0,
+        "skipRedundant": 0,
+        "skipPrefixInfeasible": 0,
+        "skipWitness": 0,
+        "fallback": 0,
+        "traceSteps": 0,
+        "assignmentCycles": 0,
+        "assignmentServices": 0,
+        "expanded": 5966,
+        "generated": 27682,
+        "accepted": 16120,
+        "exactDuplicate": 429,
+        "lowerPruned": 0,
+        "impossibleBound": 7964,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 80,
+        "heuristicCalls": 25174,
+        "windowBuilds": 12248,
+        "firstIncumbentExpansionSum": 5202,
+        "incumbentCases": 783
+      },
+      "selective": {
+        "relaxStates": 100761,
+        "relaxTransitions": 254696,
+        "queueTransitions": 2057,
+        "classifications": 6584,
+        "empty": 46,
+        "fastRedundant": 6466,
+        "portRedundant": 9,
+        "gap": 63,
+        "nestingChecks": 8703,
+        "endpointChecks": 140,
+        "prefixCalls": 17698,
+        "edfCalls": 88,
+        "skipEmpty": 205,
+        "skipRedundant": 17698,
+        "skipPrefixInfeasible": 0,
+        "skipWitness": 0,
+        "fallback": 88,
+        "traceSteps": 0,
+        "assignmentCycles": 0,
+        "assignmentServices": 0,
+        "expanded": 5966,
+        "generated": 27682,
+        "accepted": 16120,
+        "exactDuplicate": 429,
+        "lowerPruned": 0,
+        "impossibleBound": 7964,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 80,
+        "heuristicCalls": 25174,
+        "windowBuilds": 12248,
+        "firstIncumbentExpansionSum": 5202,
+        "incumbentCases": 783
+      },
+      "selective_witness": {
+        "relaxStates": 100790,
+        "relaxTransitions": 254882,
+        "queueTransitions": 34,
+        "classifications": 6584,
+        "empty": 46,
+        "fastRedundant": 6466,
+        "portRedundant": 9,
+        "gap": 63,
+        "nestingChecks": 8703,
+        "endpointChecks": 140,
+        "prefixCalls": 17786,
+        "edfCalls": 4,
+        "skipEmpty": 205,
+        "skipRedundant": 17698,
+        "skipPrefixInfeasible": 3,
+        "skipWitness": 81,
+        "fallback": 4,
+        "traceSteps": 366,
+        "assignmentCycles": 362,
+        "assignmentServices": 198,
+        "expanded": 5966,
+        "generated": 27682,
+        "accepted": 16120,
+        "exactDuplicate": 429,
+        "lowerPruned": 0,
+        "impossibleBound": 7964,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 80,
+        "heuristicCalls": 25174,
+        "windowBuilds": 12248,
+        "firstIncumbentExpansionSum": 5202,
+        "incumbentCases": 783
+      }
+    },
+    "envelopeGap": {
+      "windows": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "trace": [
+        {
+          "u": 1,
+          "q": 1,
+          "cumulative": 1,
+          "lower": 0,
+          "upper": 1
+        },
+        {
+          "u": 2,
+          "q": 0,
+          "cumulative": 1,
+          "lower": 1,
+          "upper": 2
+        },
+        {
+          "u": 3,
+          "q": 1,
+          "cumulative": 2,
+          "lower": 2,
+          "upper": 2
+        }
+      ],
+      "assignable": false
+    },
+    "selected": [
+      {
+        "tag": "threeTask",
+        "m": {
+          "P": 2,
+          "B": 2,
+          "H": 2,
+          "J": 1,
+          "W": 1,
+          "O": 2,
+          "S": 3,
+          "M": 1,
+          "V": 2,
+          "D": 1,
+          "lambda": 1,
+          "T": 6,
+          "cap": 6,
+          "d": [
+            1,
+            1,
+            1
+          ],
+          "release": [
+            0,
+            0,
+            1
+          ],
+          "magic": [
+            1,
+            1,
+            0
+          ],
+          "edges": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "intervals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        "exact": 11,
+        "results": {
+          "envelope": {
+            "initialBound": 11,
+            "expanded": 6,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 1,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 4,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 6,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          },
+          "edf": {
+            "initialBound": 11,
+            "expanded": 6,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 1,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 4,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 6,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          },
+          "selective": {
+            "initialBound": 11,
+            "expanded": 6,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 1,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 4,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 6,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          },
+          "selective_witness": {
+            "initialBound": 11,
+            "expanded": 6,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 1,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 4,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 6,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          }
+        }
+      },
+      {
+        "tag": "fourTask",
+        "m": {
+          "P": 1,
+          "B": 1,
+          "H": 2,
+          "J": 2,
+          "W": 2,
+          "O": 1,
+          "S": 4,
+          "M": 2,
+          "V": 1,
+          "D": 3,
+          "lambda": 2,
+          "T": 7,
+          "cap": 8,
+          "d": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "release": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "magic": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              1,
+              3,
+              0
+            ]
+          ],
+          "intervals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              3,
+              1
+            ]
+          ]
+        },
+        "exact": 31,
+        "results": {
+          "envelope": {
+            "initialBound": 29,
+            "expanded": 12,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 1,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 4,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 12,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          },
+          "edf": {
+            "initialBound": 29,
+            "expanded": 12,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 1,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 4,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 12,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          },
+          "selective": {
+            "initialBound": 29,
+            "expanded": 12,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 1,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 4,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 12,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          },
+          "selective_witness": {
+            "initialBound": 29,
+            "expanded": 12,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 1,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 4,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 12,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          }
+        }
+      },
+      {
+        "tag": "designed",
+        "m": {
+          "T": 5,
+          "cap": 2,
+          "d": [
+            1,
+            2
+          ],
+          "release": [
+            2,
+            3
+          ],
+          "magic": [
+            1,
+            1
+          ],
+          "edges": [],
+          "intervals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "P": 2,
+          "B": 1,
+          "H": 1,
+          "J": 1,
+          "W": 1,
+          "O": 1,
+          "S": 0,
+          "M": 1,
+          "V": 0,
+          "D": 0,
+          "lambda": 1
+        },
+        "exact": 6,
+        "results": {
+          "envelope": {
+            "initialBound": 5,
+            "expanded": 5,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": 5,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 1,
+                "lower": 5,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 4,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 5,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          },
+          "edf": {
+            "initialBound": 6,
+            "expanded": 5,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 1,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 4,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 5,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          },
+          "selective": {
+            "initialBound": 6,
+            "expanded": 5,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 1,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 4,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 5,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          },
+          "selective_witness": {
+            "initialBound": 6,
+            "expanded": 5,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 1,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 4,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 5,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          }
+        }
+      },
+      {
+        "tag": "designed",
+        "m": {
+          "T": 5,
+          "cap": 3,
+          "d": [
+            1,
+            2,
+            2
+          ],
+          "release": [
+            2,
+            3,
+            3
+          ],
+          "magic": [
+            1,
+            1,
+            1
+          ],
+          "edges": [],
+          "intervals": [],
+          "P": 1,
+          "B": 2,
+          "H": 4,
+          "J": 1,
+          "W": 1,
+          "O": 1,
+          "S": 0,
+          "M": 0,
+          "V": 0,
+          "D": 0,
+          "lambda": 0
+        },
+        "exact": "infeasible",
+        "results": {
+          "envelope": {
+            "initialBound": 2,
+            "expanded": 6,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": 2,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 1,
+                "lower": 2,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 4,
+                "lower": 2,
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 6,
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          },
+          "edf": {
+            "initialBound": "infeasible",
+            "expanded": 0,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 0,
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          },
+          "selective": {
+            "initialBound": "infeasible",
+            "expanded": 0,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 0,
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          },
+          "selective_witness": {
+            "initialBound": "infeasible",
+            "expanded": 0,
+            "snapshots": [
+              {
+                "expanded": 0,
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "expanded": 0,
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          }
+        }
+      }
+    ],
+    "limitations": [
+      "EDF closes the independent-window assignment gap; precedence and occupancy correlations remain relaxed.",
+      "Expansion and frontier counts are not runtime benchmarks.",
+      "No full-size inherited schedule, hardware, coherent simulation, or Lean proof."
+    ]
+  }
+}
