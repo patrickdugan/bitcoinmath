@@ -68,7 +68,16 @@ The 32 additional deterministic synthetic window families use periods 1,4,16,64,
 | 16 | 3790 | 372 | 3790 | 372 | 1800 |
 | 64 | 17980 | 456 | 17460 | 440 | 7176 |
 
-Run `node joint18i.js --benchmark` for an exploratory elapsed-time comparison using identical fixtures and fixed alternating mode order, one warmup per mode and three measured repetitions. Timing results are host-dependent and deliberately separate from the deterministic receipt. The scaling experiment does not establish performance on actual quantum schedules or arbitrary task DAGs.
+Run `node joint18i.js --benchmark` for an exploratory elapsed-time comparison using identical fixtures and fixed alternating mode order, one warmup per mode and seven measured repetitions. Each measured sample solves the group of eight fixtures 32 times (256 solves); every batch checks the summed objective against the reference. The timed section excludes window generation, includes production state-map work and block compilation, and runs without witnesses. The separate `joint18i_timing.json` records all observed samples from a V8 isolate with a millisecond wall-clock timer; CPU model, host load, and runtime version were not available. The exact same benchmark routine is committed here; standalone Node execution was not performed.
+
+| Period | Cycle median ms | Block median ms | Cycle Pareto median ms | Block Pareto median ms |
+|---:|---:|---:|---:|---:|
+| 1 | 38 | 43 | 53 | 60 |
+| 4 | 46 | 18 | 95 | 31 |
+| 16 | 89 | 18 | 211 | 25 |
+| 64 | 438 | 47 | 982 | 57 |
+
+For P=64, the median no-Pareto time falls from 438 ms to 47 ms (9.32x), while the matched Pareto mode falls from 982 ms to 57 ms (17.23x). The no-Pareto block mode is slower at P=1 on this sample, and Pareto adds overhead in every measured block group. Timing fields are host-dependent and deliberately excluded from the deterministic receipt; no end-to-end joint-search timing or memory-byte measurement was performed. The scaling experiment does not establish performance on actual quantum schedules or arbitrary task DAGs.
 
 ## 5. Integrated generic search
 

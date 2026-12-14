@@ -530,7 +530,7 @@ function scaling18i(){
   }
   return {fixtures:cases.length,comparisons:cases.length*4,rows};
 }
-function benchmark18i(repetitions=3){
+function benchmark18i(repetitions=7,batches=32){
   const cases=scalingFixtures18i(),rows=[];
   for(const P of [1,4,16,64]){
     const selected=cases.filter(c=>c.P===P);
@@ -540,13 +540,15 @@ function benchmark18i(repetitions=3){
     for(const [,fn,p] of defs)if(run(fn,p)!==reference)throw Error("benchmark warmup");
     const samples=Object.fromEntries(defs.map(d=>[d[0],[]]));
     for(let i=0;i<repetitions;i++)for(const [name,fn,p] of (i%2===0?defs:defs.slice().reverse())){
-      const start=Date.now(),value=run(fn,p),elapsed=Date.now()-start;
-      if(value!==reference)throw Error("benchmark cost mismatch");
+      const start=Date.now();let value=0;
+      for(let k=0;k<batches;k++)value+=run(fn,p);
+      const elapsed=Date.now()-start;
+      if(value!==reference*batches)throw Error("benchmark cost mismatch");
       samples[name].push(elapsed);
     }
     rows.push({P,fixtures:selected.length,checksum:reference,samples,median:Object.fromEntries(Object.entries(samples).map(([k,a])=>[k,a.slice().sort((a,b)=>a-b)[Math.floor(a.length/2)]]))});
   }
-  return {timer:"Date.now milliseconds; exploratory host-dependent wall-clock, one warmup per mode, alternating fixed order",repetitions,rows};
+  return {timer:"Date.now milliseconds; exploratory host-dependent wall-clock, one warmup per mode, alternating fixed order; samples are total milliseconds per batch",repetitions,batches,rows};
 }
 function integrated18i(){
   "use strict";
