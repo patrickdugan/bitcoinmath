@@ -295,7 +295,7 @@ function CCG14(B,D,E,J,K){
     ck(p&&P,"trace registry");
     return{r,N,w,label,profile:p,...assess(model(P[1]),p,policy,qPer,false,true)};
   }
-  return{runAll,runTests,runSize,emit,bankTests,reuseTests,trace};
+  return{runAll,runTests,runSize,emit,bankTests,reuseTests,trace,helpers:{graph,bank,bankStats,schedule,lifetimes,registry,profiles,heap}};
 }
 const B=require("./compiler08.js")(),C=require("./compiler09.js")(B),D=require("./compiler10.js")(B,C),E=require("./compiler11.js")(B,D),J=require("./compiler12.js")(B,D,E),K=require("./compiler13.js")(B,D,E,J),api=CCG14(B,D,E,J,K);
 if(require.main===module){const a=process.argv.slice(2),v=a[0]==="--tests"?api.runTests(a[1]||"all",a[2]===undefined?null:Number(a[2])):a[0]==="--trace"?api.trace(...a.slice(1,5).map(Number),...a.slice(5,8)):a[0]==="--case"?api.runTests("large",null,Number(a[1])):a[0]==="--reuse"?api.reuseTests():a[0]==="--size"?api.runSize(...a.slice(1,5).map(Number),a[5]||"all"):a[0]==="--emit"?api.emit(...a.slice(1,4).map(Number),a[4]||"batch4-buffered"):api.runAll();console.log(JSON.stringify(v,(_,x)=>typeof x==="bigint"?String(x):x,2));}
