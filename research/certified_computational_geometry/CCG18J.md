@@ -73,7 +73,16 @@ Use the same 32 synthetic window families as CCG-18I (period 1,4,16,64; fourteen
 | 16 | 103264 | 15519 | 5634 | 1471 | 1800 |
 | 64 | 533759 | 51087 | 14414 | 2423 | 7176 |
 
-Run `node joint18j.js --benchmark` for separate exploratory host-dependent timings, with five repetitions of eight groups of eight solves per mode, one warmup and alternating order. The source checks all summed costs. Timings are excluded from the deterministic receipt.
+Run `node joint18j.js --benchmark` for separate exploratory host-dependent timings, with five repetitions of eight groups of eight solves per mode, one warmup and alternating order. The source checks all summed costs. Timings are excluded from the deterministic receipt. The observed V8 results are stored separately in `joint18j_timing.json`. Each sample comprises 64 solves (eight fixtures repeated eight times); the measured section includes fresh memo tables and block compilation but excludes window generation and witness recovery. CPU model, host load and precise V8 version were unavailable.
+
+| Period | Cycle median ms | Direct block median ms | Factored block median ms |
+|---:|---:|---:|---:|
+| 1 | 282 | 294 | 131 |
+| 4 | 719 | 638 | 296 |
+| 16 | 608 | 112 | 73 |
+| 64 | 3859 | 329 | 165 |
+
+These are exploratory host-dependent timings for the scalar-bank kernel, not end-to-end joint-search timings.
 
 ## 6. Scope
 

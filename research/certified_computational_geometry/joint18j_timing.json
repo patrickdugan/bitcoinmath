@@ -1,0 +1,139 @@
+{
+  "timer": "V8 Date.now milliseconds, host-dependent; each sample contains batches times eight solves; one warmup, alternating order; no witnesses",
+  "repetitions": 5,
+  "batches": 8,
+  "rows": [
+    {
+      "P": 1,
+      "fixtures": 8,
+      "checksum": 429,
+      "samples": {
+        "cycle": [
+          348,
+          281,
+          280,
+          283,
+          282
+        ],
+        "direct": [
+          299,
+          297,
+          294,
+          292,
+          289
+        ],
+        "suffix": [
+          131,
+          133,
+          131,
+          131,
+          131
+        ]
+      },
+      "median": {
+        "cycle": 282,
+        "direct": 294,
+        "suffix": 131
+      }
+    },
+    {
+      "P": 4,
+      "fixtures": 8,
+      "checksum": 890,
+      "samples": {
+        "cycle": [
+          738,
+          738,
+          719,
+          719,
+          718
+        ],
+        "direct": [
+          638,
+          644,
+          629,
+          639,
+          630
+        ],
+        "suffix": [
+          303,
+          302,
+          290,
+          291,
+          296
+        ]
+      },
+      "median": {
+        "cycle": 719,
+        "direct": 638,
+        "suffix": 296
+      }
+    },
+    {
+      "P": 16,
+      "fixtures": 8,
+      "checksum": 1058,
+      "samples": {
+        "cycle": [
+          614,
+          606,
+          608,
+          608,
+          610
+        ],
+        "direct": [
+          112,
+          110,
+          114,
+          111,
+          115
+        ],
+        "suffix": [
+          73,
+          72,
+          73,
+          72,
+          73
+        ]
+      },
+      "median": {
+        "cycle": 608,
+        "direct": 112,
+        "suffix": 73
+      }
+    },
+    {
+      "P": 64,
+      "fixtures": 8,
+      "checksum": 2261,
+      "samples": {
+        "cycle": [
+          3865,
+          3806,
+          3829,
+          3907,
+          3859
+        ],
+        "direct": [
+          329,
+          319,
+          329,
+          320,
+          330
+        ],
+        "suffix": [
+          163,
+          163,
+          165,
+          188,
+          168
+        ]
+      },
+      "median": {
+        "cycle": 3859,
+        "direct": 329,
+        "suffix": 165
+      }
+    }
+  ]
+}
