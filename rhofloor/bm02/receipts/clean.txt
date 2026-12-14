@@ -1,0 +1,256 @@
+2fbb687da3d71a0a2e9721d98735423c6c880429
+Clean local clone, no .lake directory before dependency restore
+Upstream base e66a17a019afe5dfe59047da033f276005e73301
+Track12 matches upstream byte-for-byte after inlining fdec626b14a929133d3c14818335f76ca2c80ffcd028f4efff44ca908f6d8079
+Track19 unchanged 06f2d4e3f2c511b9228d145502d325ca5234172ddfb485e270f4d5bda8e5bc12
+From https://github.com/lean-crypto-foundations/QuantumFoundations
+ * branch            5ecbeec205ce3e9e4a5b7cb900c181884856ba19 -> FETCH_HEAD
+ok QuantumFoundations
+From https://github.com/leanprover/cslib
+ * branch            22b39634cb3dc80d829683ad1f65c5680b722309 -> FETCH_HEAD
+ok cslib
+From https://github.com/leanprover-community/plausible
+ * branch            054b228ce0ac61d767c6e71ba73a24728f191b72 -> FETCH_HEAD
+ok plausible
+From https://github.com/Verified-zkEVM/PolyFun
+ * branch            528b3b1fda285487e55704409bd1b058dc18fcad -> FETCH_HEAD
+From https://github.com/leanprover-community/LeanSearchClient
+ * branch            4fb58e749ef3fc0395fe274f6cab70c2ea85f1c9 -> FETCH_HEAD
+ok PolyFun
+ok LeanSearchClient
+From https://github.com/Verified-zkEVM/VCV-io
+ * branch            8781becff83faa559bfd1f1abf376d6e3ecd8f2d -> FETCH_HEAD
+From https://github.com/leanprover-community/import-graph
+ * branch            8370c640afcd1cc3fb1cb9bf1560cc66eafee5e0 -> FETCH_HEAD
+ok importGraph
+From https://github.com/leanprover-community/ProofWidgets4
+ * branch            2f0f3520daeac2d9310ff25b7a877a0e5cdaa203 -> FETCH_HEAD
+ok VCVio
+ok proofwidgets
+From https://github.com/leanprover-community/aesop
+ * branch            66ff77cf0c4c898799e4b94d14db55f7a02d0c5a -> FETCH_HEAD
+ok aesop
+From https://github.com/leanprover-community/quote4
+ * branch            ff055a2fcc835935e0ae607339b455a5f5896b4b -> FETCH_HEAD
+ok Qq
+From https://github.com/leanprover-community/batteries
+ * branch            b4b25a3886a16daacaf6615c2eea7170a6e8f458 -> FETCH_HEAD
+From https://github.com/leanprover/lean4-cli
+ * branch            50810f72af7618bee62fe9800dc26e806c188703 -> FETCH_HEAD
+ok batteries
+ok Cli
+From https://github.com/leanprover-community/mathlib4
+ * branch            fc4f59e577feb1a4956671bc04ac18aaaf8cd842 -> FETCH_HEAD
+ok mathlib
+$ bash rhofloor/scripts/verify_bm02.sh
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a  lean-toolchain
+60353571334231dc0c6326a2a20acacc2dba762789e45d99e3afa09e2a89fb3c  lakefile.toml
+041f5b5e49650dde434a62257f1a6b75275eebaa02607f45b4af5f1108e407a6  lake-manifest.json
+a170d6db75daac6469446e9a9134cc0a54fc46c0b1c52958da9d3f46bddc4d13  RhoFloor/Frontier/Track12.lean
+06f2d4e3f2c511b9228d145502d325ca5234172ddfb485e270f4d5bda8e5bc12  RhoFloor/Frontier/Track19.lean
+4fa4fdb86841c7fe1ac825b06360f6761d7fb97782722dbcc8580bce77ee5f41  RhoFloor/Frontier/Track12Track19.lean
+d833f03afe53dec1b940ade4d7c146d029b479bae387b0d27964f8e111357978  scripts/Axioms.lean
+86df82f94613cd9e52bba8d2ae5990c04edf3361619ce1847b61d347da61498a  scripts/BM02Checks.lean
+b1dd6c53ddf9f2d48111beec67c9896022c688568553234b210d1a4cc40542b5  scripts/verify_bm02.sh
+✔ [5/62] Built Cache.Cli (377ms)
+✔ [7/62] Built Cache.Lean (412ms)
+✔ [9/62] Built Cache.Env (410ms)
+✔ [11/62] Built Cache.Cli:c.o (287ms)
+✔ [12/62] Built Cache.Lean:c.o (358ms)
+✔ [13/62] Built Cache.Env:c.o (255ms)
+✔ [14/62] Built Cache.Infra (355ms)
+✔ [16/62] Built Cache.Infra:c.o (208ms)
+✔ [17/62] Built Batteries.Tactic.OpenPrivate (1.1s)
+✔ [19/62] Built Cache.Location (488ms)
+✔ [21/62] Built Cache.Location:c.o (398ms)
+✔ [22/62] Built Cache.IO (1.5s)
+✔ [24/62] Built Batteries.Tactic.OpenPrivate:c.o (1.9s)
+✔ [25/62] Built Cache.Hashing (653ms)
+✔ [27/62] Built Cache.Hashing:c.o (1.0s)
+✔ [28/62] Built Cache.IO:c.o (2.2s)
+✔ [29/62] Built Cache.Requests (2.1s)
+✔ [31/62] Built Cache.Marker (421ms)
+✔ [33/62] Built Cache.Marker:c.o (222ms)
+✔ [34/62] Built Cache.Upload.Curl (487ms)
+✔ [36/62] Built Cache.Upload.Rclone (459ms)
+✔ [38/62] Built Cache.Query (554ms)
+✔ [40/62] Built Cache.Upload.Curl:c.o (388ms)
+✔ [41/62] Built Cache.Upload.Rclone:c.o (444ms)
+✔ [42/62] Built Cache.Upload.Azure (447ms)
+✔ [44/62] Built Cache.Upload.S3 (594ms)
+✔ [46/62] Built Cache.Query:c.o (472ms)
+✔ [47/62] Built Cache.Upload.Azure:c.o (221ms)
+✔ [48/62] Built Cache.Upload.S3:c.o (427ms)
+✔ [49/62] Built Cache.Warning (597ms)
+✔ [51/62] Built Cache.Upload.Defs (469ms)
+✔ [53/62] Built Cache.Upload.Defs:c.o (241ms)
+✔ [54/62] Built Cache.Upload (350ms)
+✔ [56/62] Built Cache.Warning:c.o (515ms)
+✔ [57/62] Built Cache.Upload:c.o (146ms)
+✔ [58/62] Built Cache.Main (1.3s)
+✔ [60/62] Built Cache.Requests:c.o (4.3s)
+✔ [61/62] Built Cache.Main:c.o (1.1s)
+✔ [62/62] Built cache:exe (783ms)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Decompressing 9116 already-cached file(s) (1 already decompressed)
+No files to download
+Decompressed 9116 already-cached file(s)
+Completed successfully in 48008 ms!
+✔ [6372/6377] Built RhoFloor.Frontier.Track19 (73s)
+✔ [6374/6377] Built RhoFloor.Frontier.Track12 (88s)
+✔ [6376/6377] Built RhoFloor.Frontier.Track12Track19 (3.6s)
+Build completed successfully (6377 jobs).
+BM02_CONTRACTS_PASS
+replaying RhoFloor.Frontier.Track12
+replaying RhoFloor.Frontier.Track19
+replaying RhoFloor.Frontier.Track12Track19
+BM02_REPLAY_PASS
+RhoFloor.Frontier.Track12: 1111 decls checked, bad=0
+RhoFloor.Frontier.Track19: 462 decls checked, bad=0
+RhoFloor.Frontier.Track12Track19: 39 decls checked, bad=0
+TOTAL: 3 modules, 1612 declarations checked, bad=0, banned_token_hits=0
+PASS: all declarations use only [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12.track12_affine_stepped_erasure {n : ℕ}
+  (C : RhoFloor.Frontier.Track12.MCCircuit (n * n + n * n) (n * n))
+  (haff : RhoFloor.Frontier.Track12.IsAffineSteppedAbove3 C.program) :
+  ∃ V,
+    n * n + n * n - Module.finrank (ZMod 2) ↥V ≤ 2 * RhoFloor.Frontier.Track12.degQuotDim C.program 2 ∧
+      ∀ (i : Fin (n * n + n * n + C.mcSize)), RhoFloor.Frontier.Track12.IsDegLe 2 fun x => C.program.wireZ2 i ↑x
+'RhoFloor.Frontier.Track12.track12_affine_stepped_erasure' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.affine_eval_to19 {k : ℕ} (a : RhoFloor.Frontier.Track12.MCAffine k)
+  (x : Fin k → Bool) : (RhoFloor.Frontier.Track12Track19.to19Affine a).eval x = a.eval x
+'RhoFloor.Frontier.Track12Track19.affine_eval_to19' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.allWires_to19 {n g : ℕ} (P : RhoFloor.Frontier.Track12.MCProgram n g)
+  (x : Fin n → Bool) : (RhoFloor.Frontier.Track12Track19.to19Program P).allWires x = P.allWires x
+'RhoFloor.Frontier.Track12Track19.allWires_to19' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.wireZ2_to19 {n g : ℕ} (P : RhoFloor.Frontier.Track12.MCProgram n g) (i : Fin (n + g))
+  (x : Fin n → ZMod 2) : (RhoFloor.Frontier.Track12Track19.to19Program P).wireZ2 i x = P.wireZ2 i x
+'RhoFloor.Frontier.Track12Track19.wireZ2_to19' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.circuit_eval_to19 {n m : ℕ} (C : RhoFloor.Frontier.Track12.MCCircuit n m)
+  (x : Fin n → Bool) : (RhoFloor.Frontier.Track12Track19.to19Circuit C).eval x = C.eval x
+'RhoFloor.Frontier.Track12Track19.circuit_eval_to19' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.circuit_size_to19 {n m : ℕ} (C : RhoFloor.Frontier.Track12.MCCircuit n m) :
+  (RhoFloor.Frontier.Track12Track19.to19Circuit C).mcSize = C.mcSize
+'RhoFloor.Frontier.Track12Track19.circuit_size_to19' depends on axioms: [propext]
+RhoFloor.Frontier.Track12Track19.f2MM_eq (n : ℕ) : RhoFloor.Frontier.Track19.f2MM n = RhoFloor.Frontier.Track12.f2MM n
+'RhoFloor.Frontier.Track12Track19.f2MM_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.derivIter_eq.{u_1} {E : Type u_1} [AddCommGroup E] {k : ℕ} (f : E → ZMod 2)
+  (v : Fin k → E) : RhoFloor.Frontier.Track19.f2DerivIter v f = RhoFloor.Frontier.Track12.f2DerivIter v f
+'RhoFloor.Frontier.Track12Track19.derivIter_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.degree_iff.{u_1} {E : Type u_1} [AddCommGroup E] (d : ℕ) (f : E → ZMod 2) :
+  RhoFloor.Frontier.Track12.IsDegLe d f ↔ RhoFloor.Frontier.Track19.IsDegLe d f
+'RhoFloor.Frontier.Track12Track19.degree_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.tensorRank_eq (n : ℕ) :
+  RhoFloor.Frontier.Track12.f2MMTensorRank n = RhoFloor.Frontier.Track19.f2MMTensorRank n
+'RhoFloor.Frontier.Track12Track19.tensorRank_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.sharp_subspace_tensor_rank_le {n h : ℕ}
+  (C : RhoFloor.Frontier.Track12.MCCircuit (n * n + n * n) (n * n))
+  (hcomp : C.computes (RhoFloor.Frontier.Track12.f2MM n)) (V : Submodule (ZMod 2) (Fin (n * n + n * n) → ZMod 2))
+  (hcodim : n * n + n * n - Module.finrank (ZMod 2) ↥V ≤ h)
+  (hdeg2 : ∀ (i : Fin (n * n + n * n + C.mcSize)), RhoFloor.Frontier.Track12.IsDegLe 2 fun x => C.program.wireZ2 i ↑x) :
+  RhoFloor.Frontier.Track12.f2MMTensorRank (n - h.sqrt) ≤ 2 * C.mcSize
+'RhoFloor.Frontier.Track12Track19.sharp_subspace_tensor_rank_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RhoFloor.Frontier.Track12Track19.deg3_sharp_tensor_rank_le {n : ℕ}
+  (C : RhoFloor.Frontier.Track12.MCCircuit (n * n + n * n) (n * n))
+  (hdeg : RhoFloor.Frontier.Track12.IsDegLeProgram 3 C.program)
+  (hcomp : C.computes (RhoFloor.Frontier.Track12.f2MM n)) :
+  RhoFloor.Frontier.Track12.f2MMTensorRank (n - (2 * RhoFloor.Frontier.Track12.cubicSpanDim C.program).sqrt) ≤
+    2 * C.mcSize
+'RhoFloor.Frontier.Track12Track19.deg3_sharp_tensor_rank_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.affine_stepped_sharp_tensor_rank_le {n : ℕ}
+  (C : RhoFloor.Frontier.Track12.MCCircuit (n * n + n * n) (n * n))
+  (haff : RhoFloor.Frontier.Track12.IsAffineSteppedAbove3 C.program)
+  (hcomp : C.computes (RhoFloor.Frontier.Track12.f2MM n)) :
+  RhoFloor.Frontier.Track12.f2MMTensorRank (n - (2 * RhoFloor.Frontier.Track12.degQuotDim C.program 2).sqrt) ≤
+    2 * C.mcSize
+'RhoFloor.Frontier.Track12Track19.affine_stepped_sharp_tensor_rank_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RhoFloor.Frontier.Track12Track19.bounded_rank_deg4_sharp_tensor_rank_le {n r : ℕ} (hr : 1 ≤ r)
+  (C : RhoFloor.Frontier.Track12.MCCircuit (n * n + n * n) (n * n))
+  (hcomp : C.computes (RhoFloor.Frontier.Track12.f2MM n))
+  (hrk : RhoFloor.Frontier.Track12.IsRankBoundedAbove3 r C.program) :
+  RhoFloor.Frontier.Track12.f2MMTensorRank
+      (n -
+        (2 * RhoFloor.Frontier.Track12.degQuotDim C.program 2 +
+            (r - 1) * RhoFloor.Frontier.Track12.degQuotDim C.program 3).sqrt) ≤
+    2 * C.mcSize
+'RhoFloor.Frontier.Track12Track19.bounded_rank_deg4_sharp_tensor_rank_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+RhoFloor.Frontier.Track12Track19.extracted_dim_eq_zero_iff (n h : ℕ) : n - h.sqrt = 0 ↔ n ^ 2 ≤ h
+'RhoFloor.Frontier.Track12Track19.extracted_dim_eq_zero_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.tensorRank_zero : RhoFloor.Frontier.Track12.f2MMTensorRank 0 = 0
+'RhoFloor.Frontier.Track12Track19.tensorRank_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.extracted_pow_le {k m : ℕ} (hu : RhoFloor.Frontier.Track12.f2MMTensorRank k ≤ 2 * m)
+  (hl : k ^ 9 ≤ RhoFloor.Frontier.Track12.f2MMTensorRank k ^ 4) : k ^ 9 ≤ (2 * m) ^ 4
+'RhoFloor.Frontier.Track12Track19.extracted_pow_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.deg3_span_lower_nat {n q : ℕ}
+  (C : RhoFloor.Frontier.Track12.MCCircuit (n * n + n * n) (n * n))
+  (hdeg : RhoFloor.Frontier.Track12.IsDegLeProgram 3 C.program) (hcomp : C.computes (RhoFloor.Frontier.Track12.f2MM n))
+  (hl :
+    have k := n - (2 * RhoFloor.Frontier.Track12.cubicSpanDim C.program).sqrt;
+    k ^ 9 ≤ RhoFloor.Frontier.Track12.f2MMTensorRank k ^ 4)
+  (hq : (2 * C.mcSize) ^ 4 < (q + 1) ^ 9) : (n - q) ^ 2 ≤ 2 * RhoFloor.Frontier.Track12.cubicSpanDim C.program
+'RhoFloor.Frontier.Track12Track19.deg3_span_lower_nat' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.pow_iff_rpow (k R : ℕ) : k ^ 9 ≤ R ^ 4 ↔ ↑k ^ (9 / 4) ≤ ↑R
+'RhoFloor.Frontier.Track12Track19.pow_iff_rpow' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.rank_lower_of_coeff_bound
+  (h :
+    ∀ (k R : ℕ),
+      2 ≤ k →
+        (∃ a b c,
+            ∀ (x y z : Fin k × Fin k),
+              ∑ i, a i x * b i y * c i z = if x.1 = z.1 ∧ x.2 = y.1 ∧ y.2 = z.2 then 1 else 0) →
+          ↑k ^ (9 / 4) ≤ ↑R)
+  (k : ℕ) : k ^ 9 ≤ RhoFloor.Frontier.Track12.f2MMTensorRank k ^ 4
+'RhoFloor.Frontier.Track12Track19.rank_lower_of_coeff_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.span_lower_real {n t m : ℕ}
+  (hu : RhoFloor.Frontier.Track12.f2MMTensorRank (n - (2 * t).sqrt) ≤ 2 * m)
+  (hl :
+    have k := n - (2 * t).sqrt;
+    k ^ 9 ≤ RhoFloor.Frontier.Track12.f2MMTensorRank k ^ 4) :
+  max 0 (↑n - (2 * ↑m) ^ (4 / 9)) ^ 2 / 2 ≤ ↑t
+'RhoFloor.Frontier.Track12Track19.span_lower_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.deg3_span_lower_real {n : ℕ}
+  (C : RhoFloor.Frontier.Track12.MCCircuit (n * n + n * n) (n * n))
+  (hdeg : RhoFloor.Frontier.Track12.IsDegLeProgram 3 C.program) (hcomp : C.computes (RhoFloor.Frontier.Track12.f2MM n))
+  (hl :
+    have k := n - (2 * RhoFloor.Frontier.Track12.cubicSpanDim C.program).sqrt;
+    k ^ 9 ≤ RhoFloor.Frontier.Track12.f2MMTensorRank k ^ 4) :
+  max 0 (↑n - (2 * ↑C.mcSize) ^ (4 / 9)) ^ 2 / 2 ≤ ↑(RhoFloor.Frontier.Track12.cubicSpanDim C.program)
+'RhoFloor.Frontier.Track12Track19.deg3_span_lower_real' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.span_liminf {t m : ℕ → ℕ}
+  (hu : ∀ (n : ℕ), RhoFloor.Frontier.Track12.f2MMTensorRank (n - (2 * t n).sqrt) ≤ 2 * m n)
+  (hl : ∀ (k : ℕ), k ^ 9 ≤ RhoFloor.Frontier.Track12.f2MMTensorRank k ^ 4)
+  (hm : (fun n => ↑(m n)) =o[Filter.atTop] fun n => ↑n ^ (9 / 4)) :
+  1 / 2 ≤ Filter.liminf (fun n => ENNReal.ofReal (↑(t n) / ↑n ^ 2)) Filter.atTop
+'RhoFloor.Frontier.Track12Track19.span_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.deg3_span_liminf
+  (C : (n : ℕ) → RhoFloor.Frontier.Track12.MCCircuit (n * n + n * n) (n * n))
+  (hdeg : ∀ (n : ℕ), RhoFloor.Frontier.Track12.IsDegLeProgram 3 (C n).program)
+  (hcomp : ∀ (n : ℕ), (C n).computes (RhoFloor.Frontier.Track12.f2MM n))
+  (hl : ∀ (k : ℕ), k ^ 9 ≤ RhoFloor.Frontier.Track12.f2MMTensorRank k ^ 4)
+  (hm : (fun n => ↑(C n).mcSize) =o[Filter.atTop] fun n => ↑n ^ (9 / 4)) :
+  1 / 2 ≤
+    Filter.liminf (fun n => ENNReal.ofReal (↑(RhoFloor.Frontier.Track12.cubicSpanDim (C n).program) / ↑n ^ 2))
+      Filter.atTop
+'RhoFloor.Frontier.Track12Track19.deg3_span_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+RhoFloor.Frontier.Track12Track19.affine_stepped_span_liminf
+  (C : (n : ℕ) → RhoFloor.Frontier.Track12.MCCircuit (n * n + n * n) (n * n))
+  (haff : ∀ (n : ℕ), RhoFloor.Frontier.Track12.IsAffineSteppedAbove3 (C n).program)
+  (hcomp : ∀ (n : ℕ), (C n).computes (RhoFloor.Frontier.Track12.f2MM n))
+  (hl : ∀ (k : ℕ), k ^ 9 ≤ RhoFloor.Frontier.Track12.f2MMTensorRank k ^ 4)
+  (hm : (fun n => ↑(C n).mcSize) =o[Filter.atTop] fun n => ↑n ^ (9 / 4)) :
+  1 / 2 ≤
+    Filter.liminf (fun n => ENNReal.ofReal (↑(RhoFloor.Frontier.Track12.degQuotDim (C n).program 2) / ↑n ^ 2))
+      Filter.atTop
+'RhoFloor.Frontier.Track12Track19.affine_stepped_span_liminf' depends on axioms: [propext, Classical.choice, Quot.sound]
+BM02_AXIOM_AUDIT_PASS (25 public theorems)
+exit=0 wall=234.37s user=451.02s sys=113.14s max_rss=5352908KiB
+Clean worktree after verification

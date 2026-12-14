@@ -1,0 +1,39 @@
+Baseline eafb6dca16e1f9b5f177ce5daa891be2e926bc42, Linux x86_64
+Lean (version 4.36.0, x86_64-unknown-linux-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Lake version 5.0.0-src+611c117 (Lean version 4.36.0)
+LEAN_NUM_THREADS=4, cgroup cpu.max=400000 100000, memory.max=17179869184
+SHA-256
+2b7ab1ed8b92d2e6abfaf41344823b510064dbc9c0260cac73eb496ab2dea6eb  lean-4.36.0-linux.tar.zst
+db7f559d05795e7af52e42bc966c90240a39dcb9712161c54c97afa546e20c00  bin/lean
+42678ccbc2605e2f892540dc7236e009fdd1224e823d104dfd72725d2f1a52d2  bin/lake
+2b2ff08805ace61c935b023f8114ac3f7f1d3bc79cb4e8c47ef7801a5af58798  bin/leanchecker
+2a6f790b66c57dabbf366c53b540003ac1feff4085d5356e1fbf8e9a6c21457c  baseline Track12Track19.lean
+afd1b3cf787e37a9a7c69e3f4c8c5e66e18bb276656b1a48ffb317c151e2b31d  baseline verify_bm02.sh
+Independent builds (from rhofloor)
+$ lake env lean -DwarningAsError=true RhoFloor/Frontier/Track19.lean
+exit=0 wall=40.80s user=71.13s sys=2.58s max_rss=2788764KiB
+$ lake env lean -DwarningAsError=true RhoFloor/Frontier/Track12.lean
+exit=0 wall=74.06s user=179.44s sys=4.26s max_rss=3313368KiB
+Repaired module 2fbb687da3d71a0a2e9721d98735423c6c880429
+$ lake env lean RhoFloor/Frontier/Track12Track19.lean
+exit=0 wall=4.79s user=4.35s sys=1.76s max_rss=2435580KiB
+Combined leanchecker invocation on all three modules exited 139. Separate invocations follow.
+$ lake env leanchecker -v RhoFloor.Frontier.Track12Track19
+replaying RhoFloor.Frontier.Track12Track19
+exit=0 wall=16.53s user=3.11s sys=7.85s max_rss=3305940KiB
+$ lake env leanchecker -v RhoFloor.Frontier.Track19
+replaying RhoFloor.Frontier.Track19
+exit=0 wall=12.38s user=6.40s sys=5.90s max_rss=3316968KiB
+$ lake env leanchecker -v RhoFloor.Frontier.Track12
+replaying RhoFloor.Frontier.Track12
+exit=0 wall=22.63s user=16.48s sys=6.03s max_rss=3387716KiB
+$ lake env lean --run scripts/Axioms.lean RhoFloor.Frontier.Track12 RhoFloor.Frontier.Track19 RhoFloor.Frontier.Track12Track19
+RhoFloor.Frontier.Track12: 1111 decls checked, bad=0
+RhoFloor.Frontier.Track19: 462 decls checked, bad=0
+RhoFloor.Frontier.Track12Track19: 39 decls checked, bad=0
+TOTAL: 3 modules, 1612 declarations checked, bad=0, banned_token_hits=0
+PASS: all declarations use only [propext, Classical.choice, Quot.sound]
+exit=0 wall=23.54s user=9.60s sys=7.44s max_rss=5387988KiB
+A development version of the receipt generator also rejected a print formatting option.
+<stdin>:2:0: error: Unknown option `pp.width`
+Removed that option. See clean.txt for the final verification including every public statement.

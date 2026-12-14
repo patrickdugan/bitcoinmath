@@ -1,0 +1,4 @@
+Upstream base e66a17a019afe5dfe59047da033f276005e73301
+Track12 matches upstream byte-for-byte after inlining fdec626b14a929133d3c14818335f76ca2c80ffcd028f4efff44ca908f6d8079
+Track19 unchanged 06f2d4e3f2c511b9228d145502d325ca5234172ddfb485e270f4d5bda8e5bc12
+Integer threshold and inversion checks passed for 2244422 triples
