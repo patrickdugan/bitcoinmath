@@ -26,7 +26,7 @@ function CCG09(B){
     }
     return{P,layers,count:idx};
   }
-  function make(M,fan=false){
+  function make(M,fan=false,fastPrep=true){
     const {r,N,w}=M,net=network(N),P=net.P,ell=w===0?0:N+r*w;
     const mk=(name,party,code,route)=>{
       const A=alloc(),data=A.a(party==="A"?"p":"q",r*N),F=party==="B"?A.a("F",N):null;
@@ -60,7 +60,17 @@ function CCG09(B){
       if(w===0)return{name:"B_prepare",party:"B",A,steps:[]};
       if(w===N)return{name:"B_prepare",party:"B",A,steps:[e=>F.forEach(x=>e(["H",x]))]};
       const cnt=A.a("onehot",w+1),steps=[e=>e(["X",cnt[0]])];
-      function advance(i,e){for(let k=w;k>0;k--)swap(e,F[i],cnt[k-1],cnt[k])}
+      const prepFan=fastPrep?A.a("prepFanout",Math.max(0,Math.floor((w+1)/2)-1)):[];
+      function advance(i,e){
+        if(!fastPrep){for(let k=w;k>0;k--)swap(e,F[i],cnt[k-1],cnt[k]);return}
+        // A cyclic right rotation equals two reversals. Each reversal
+        // consists of disjoint swaps, so the coherent control can be fanned
+        // out, used in parallel, and uncomputed.
+        for(const len of [w,w+1]){
+          const pairs=[];for(let j=0;j<Math.floor(len/2);j++)pairs.push([cnt[j],cnt[len-1-j]]);
+          if(pairs.length)swaps(e,F[i],pairs,prepFan);
+        }
+      }
       for(let i=0;i<N;i++){
         steps.push(e=>{
           for(let j=0;j<=Math.min(i,w);j++){
@@ -78,7 +88,7 @@ function CCG09(B){
       {name:"B_encode",party:"B",A:a.A,steps:[e=>encode(a,e)]},
       {name:"A_phase_erase",party:"A",A:p.A,steps:[e=>{if(w){route(p,e);for(let i=0;i<r*w;i++)e(["CZ",p.words[i],p.z[N+i]]);route(p,e,true)}for(const z of p.z)e(["H",z]);for(const z of p.z)e(["M",z])}]},
       {name:"B_correct",party:"B",A:c.A,steps:[e=>encode(c,e),e=>{for(let i=0;i<ell;i++)e(["ZC",c.z[i],i])},e=>reverse(e,g=>encode(c,g)),e=>c.F.forEach(x=>e(["H",x]))]}];
-    return{stages,codeLen:ell,expected:Number(M.cumulative(N,w))/2**N,net,fan};
+    return{stages,codeLen:ell,expected:Number(M.cumulative(N,w))/2**N,net,fan,fastPrep};
   }
   function list(s){const out=[];for(const f of s.steps)f(g=>out.push(g));return out}
   function set(a,ids,v){ids.forEach((x,i)=>a[x]=one(v,i))}
@@ -152,8 +162,8 @@ function CCG09(B){
     return terms;
   }
   function threshold(r,N,num,den){const M=B.model(r,N,N);for(let w=0;w<=N;w++)if(M.cumulative(N,w)*BigInt(den)>=pow(N)*BigInt(num))return w;throw Error("threshold")}
-  function resource(r,N,w,fan){
-    const M=B.model(r,N,w),S=make(M,fan);return B.totals(S.stages,M,S.codeLen);
+  function resource(r,N,w,fan,fastPrep=true){
+    const M=B.model(r,N,w),S=make(M,fan,fastPrep);return B.totals(S.stages,M,S.codeLen);
   }
   function exactPlan(r,N,Bsize,num,den){
     check(N%Bsize===0,"equal blocks");
@@ -185,18 +195,24 @@ function CCG09(B){
   }
   function planCost(r,N,Bsize,plan,cache){
     let total=0,serialDepth=0,seqA=0,seqB=0;
-    const stages=[];
+    const stages=[],implementations=[];
     for(const g of plan.groups){
       const k=[r,Bsize,g.w,g.direct].join(",");
       let x=cache.get(k);
-      if(!x){const M=B.model(r,Bsize,g.w);x=g.direct?B.totals(B.direct(M),M,r*Bsize):resource(r,Bsize,g.w,true);cache.set(k,x)}
+      if(!x){
+        const M=B.model(r,Bsize,g.w);
+        const options=g.direct?[{kind:"direct",cost:B.totals(B.direct(M),M,r*Bsize)}]:[false,true].flatMap(fan=>[false,true].map(fastPrep=>({kind:(fan?"fanout":"serial")+(fastPrep?"-parallel-prep":"-ripple-prep"),cost:resource(r,Bsize,g.w,fan,fastPrep)})));
+        options.sort((a,b)=>a.cost.depth-b.cost.depth||a.cost.total-b.cost.total);
+        x={...options[0].cost,kind:options[0].kind};cache.set(k,x);
+      }
+      implementations.push({w:g.w,count:g.count,kind:x.kind,total:x.total,depth:x.depth});
       total+=g.count*x.total;serialDepth+=g.count*x.depth;
       seqA=Math.max(seqA,x.peakAlice+r*(N-Bsize));seqB=Math.max(seqB,x.peakBob+(r+1)*(N-Bsize));
       x.stages.forEach((s,i)=>{if(!stages[i])stages[i]={party:s.party,width:0,depth:0};stages[i].width+=g.count*s.width;stages[i].depth=Math.max(stages[i].depth,s.depth)});
     }
     const parallelDepth=stages.reduce((a,s)=>a+s.depth,0),peakAlice=Math.max(...stages.filter(s=>s.party==="A").map(s=>s.width)),peakBob=Math.max(...stages.filter(s=>s.party==="B").map(s=>s.width));
     const parallelSlotLayers=stages.reduce((a,s)=>a+(s.width+(s.party==="A"?(r+1)*N:r*N))*s.depth,0);
-    return{total,serialDepth,parallelDepth,peakAlice,peakBob,serialPeakAlice:seqA,serialPeakBob:seqB,parallelSlotLayers};
+    return{total,serialDepth,parallelDepth,peakAlice,peakBob,serialPeakAlice:seqA,serialPeakBob:seqB,parallelSlotLayers,implementations};
   }
   function runAll(){
     const enc=[];
@@ -205,12 +221,15 @@ function CCG09(B){
     const coherent=[];
     for(const [r,N,w] of [[1,1,0],[1,2,1],[1,3,1],[2,1,1],[2,2,1],[2,2,2]]){
       const M=B.model(r,N,w);
-      for(const fan of [false,true]){const S=make(M,fan);coherent.push({r,N,w,fan,code:S.codeLen,product:B.simulate(M,product(r,N),false,null,false,S),reference:B.simulate(M,refs(r,N),false,null,false,S)})}
+      for(const fan of [false,true])for(const fastPrep of [false,true]){const S=make(M,fan,fastPrep);coherent.push({r,N,w,fan,fastPrep,code:S.codeLen,product:B.simulate(M,product(r,N),false,null,false,S),reference:B.simulate(M,refs(r,N),false,null,false,S)})}
     }
     const comparisons=[];
     for(const [r,N,num,den] of [[2,4,3,4],[4,4,3,4],[4,8,9,10],[8,8,9,10],[4,16,9,10],[8,16,99,100]]){
-      const w=threshold(r,N,num,den),M=B.model(r,N,w),a=resource(r,N,w,false),f=resource(r,N,w,true),old=B.totals(B.compress(M,true).stages,M,M.l),direct=B.totals(B.direct(M),M,r*N);
-      comparisons.push({r,N,w,target:num+"/"+den,fidelity:Number(M.cumulative(N,w))/2**N,packet:a.quantum,enumerative:M.l,serial:a,fanout:f,old,direct,saved:r*N-a.quantum,breakEven:a.quantum<r*N?{numerator:f.depth-direct.depth,denominator:r*N-a.quantum}:null});
+      const w=threshold(r,N,num,den),M=B.model(r,N,w),a=resource(r,N,w,false,false),f=resource(r,N,w,true,false),ap=resource(r,N,w,false,true),fp=resource(r,N,w,true,true),old=B.totals(B.compress(M,true).stages,M,M.l),direct=B.totals(B.direct(M),M,r*N);
+      const options=[{kind:"serial-ripple-prep",...a},{kind:"fanout-ripple-prep",...f},{kind:"serial-parallel-prep",...ap},{kind:"fanout-parallel-prep",...fp}];
+      options.sort((a,b)=>a.depth-b.depth||a.total-b.total);
+      const best=options[0];
+      comparisons.push({r,N,w,target:num+"/"+den,fidelity:Number(M.cumulative(N,w))/2**N,packet:a.quantum,enumerative:M.l,serial:a,fanout:f,serialParallelPrep:ap,fanoutParallelPrep:fp,bestKind:best.kind,bestDepth:best.depth,old,direct,saved:r*N-a.quantum,breakEven:a.quantum<r*N?{numerator:best.depth-direct.depth,denominator:r*N-a.quantum}:null});
     }
     const plans=[],cache=new Map();
     for(const [r,N] of [[8,128],[16,128],[8,256]])for(const b of [4,8,16,32,64,128,256].filter(b=>b<=N)){
@@ -219,9 +238,9 @@ function CCG09(B){
     }
     return{status:"CCG09_ROUTING_PASS",enc,coherent,comparisons,plans,counts:{configurations:enc.length,packets:enc.reduce((s,x)=>s+x.packets,0),phases:enc.reduce((s,x)=>s+x.phases,0),corrections:enc.reduce((s,x)=>s+x.corrections,0),coherent:coherent.length*2,plans:plans.length}};
   }
-  function emit(r,N,w,fan=true){
-    const M=B.model(r,N,w),S=make(M,fan);
-    return{r,N,w,fan,packetBits:S.codeLen,fidelity:S.expected,stages:S.stages.map(s=>({name:s.name,party:s.party,width:s.A.width(),registers:s.A.reg,gates:list(s)}))};
+  function emit(r,N,w,fan=true,fastPrep=true){
+    const M=B.model(r,N,w),S=make(M,fan,fastPrep);
+    return{r,N,w,fan,fastPrep,packetBits:S.codeLen,fidelity:S.expected,stages:S.stages.map(s=>({name:s.name,party:s.party,width:s.A.width(),registers:s.A.reg,gates:list(s)}))};
   }
   return{runAll,emit,make,encodeTests,resource,exactPlan};
 }
