@@ -1,0 +1,4000 @@
+{
+  "status": "CCG18K_GENERIC_SHARED_SUFFIX_PASS",
+  "bank": {
+    "count": {
+      "families": 1001,
+      "bankCases": 45045,
+      "feasible": 18012,
+      "infeasible": 27033,
+      "bankComparisons": 180180,
+      "witnessReplays": 54036,
+      "oracleNodes": 79893,
+      "oracleHistories": 38527,
+      "intervalChecks": 18156,
+      "intervalFeasible": 7732,
+      "intervalInfeasible": 10424,
+      "strictHoldingWitnesses": 4503,
+      "sharedComparisons": 45045
+    },
+    "work": {
+      "cycle": {
+        "blockCompileCycles": 0,
+        "blockCompiled": 0,
+        "blockStates": 0,
+        "blockDemandChoices": 0,
+        "blockTransitions": 0,
+        "blockStockMinSteps": 0,
+        "blockAreaMisses": 0,
+        "blockBinarySteps": 0,
+        "traceSteps": 72048,
+        "relaxStates": 557533,
+        "relaxTransitions": 1389728,
+        "queueTransitions": 0
+      },
+      "direct": {
+        "blockCompileCycles": 180180,
+        "blockCompiled": 138138,
+        "blockStates": 446603,
+        "blockDemandChoices": 675329,
+        "blockTransitions": 1235100,
+        "blockStockMinSteps": 0,
+        "blockAreaMisses": 173637,
+        "blockBinarySteps": 208557,
+        "traceSteps": 72048,
+        "relaxStates": 0,
+        "relaxTransitions": 0,
+        "queueTransitions": 0
+      },
+      "suffix": {
+        "blockCompileCycles": 180180,
+        "blockCompiled": 138138,
+        "blockStates": 446603,
+        "blockDemandChoices": 675329,
+        "blockTransitions": 675329,
+        "blockStockMinSteps": 445396,
+        "blockAreaMisses": 173637,
+        "blockBinarySteps": 208557,
+        "traceSteps": 72048,
+        "relaxStates": 0,
+        "relaxTransitions": 0,
+        "queueTransitions": 0
+      },
+      "interval": {
+        "blockCompileCycles": 10380,
+        "blockCompiled": 2900,
+        "blockStates": 0,
+        "blockDemandChoices": 0,
+        "blockTransitions": 0,
+        "blockStockMinSteps": 0,
+        "blockAreaMisses": 7732,
+        "blockBinarySteps": 25097,
+        "traceSteps": 0,
+        "relaxStates": 0,
+        "relaxTransitions": 0,
+        "queueTransitions": 0
+      },
+      "shared": {
+        "blockCompileCycles": 14058,
+        "blockCompiled": 5838,
+        "blockStates": 58648,
+        "blockDemandChoices": 100474,
+        "blockTransitions": 100474,
+        "blockStockMinSteps": 73541,
+        "blockAreaMisses": 7746,
+        "blockBinarySteps": 15352,
+        "traceSteps": 72048,
+        "relaxStates": 0,
+        "relaxTransitions": 0,
+        "queueTransitions": 0,
+        "sharedCalls": 45045,
+        "sharedShapes": 5838,
+        "sharedShapeHits": 94350,
+        "sharedSuffixes": 25641,
+        "sharedSuffixHits": 74547,
+        "sharedRoots": 32670,
+        "sharedRootHits": 12375,
+        "sharedInputCycles": 130680,
+        "sharedStateHits": 82137,
+        "sharedZeroMissCalls": 12375
+      }
+    },
+    "configs": 45,
+    "shapeWitness": {
+      "L": [
+        0,
+        0
+      ],
+      "U": [
+        1,
+        1
+      ],
+      "J": 1,
+      "q": 0,
+      "p": 1,
+      "minimum": 0,
+      "maximum": 1
+    },
+    "nontrivial": {
+      "windows": [
+        [
+          0,
+          0
+        ]
+      ],
+      "m": {
+        "P": 2,
+        "B": 1,
+        "H": 2,
+        "J": 2,
+        "W": 1,
+        "O": 2,
+        "S": 3,
+        "M": 1,
+        "V": 2,
+        "D": 1,
+        "T": 4
+      },
+      "t": 0,
+      "x": 2,
+      "a": 1,
+      "L": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "U": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "cost": 3,
+      "witness": {
+        "cost": 3,
+        "trace": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "word": [
+          null,
+          null,
+          [
+            0,
+            1
+          ],
+          null
+        ]
+      }
+    }
+  },
+  "suffix": {
+    "count": {
+      "queries": 2880,
+      "comparisons": 5760,
+      "feasible": 1987,
+      "infeasible": 893,
+      "replays": 1987,
+      "reverseComparisons": 2880
+    },
+    "work": {
+      "cycle": {
+        "blockCompileCycles": 0,
+        "blockCompiled": 0,
+        "blockStates": 0,
+        "blockDemandChoices": 0,
+        "blockTransitions": 0,
+        "blockStockMinSteps": 0,
+        "blockAreaMisses": 0,
+        "blockBinarySteps": 0,
+        "traceSteps": 0,
+        "relaxStates": 47281,
+        "relaxTransitions": 92569,
+        "queueTransitions": 0,
+        "sharedCalls": 0,
+        "sharedShapes": 0,
+        "sharedShapeHits": 0,
+        "sharedSuffixes": 0,
+        "sharedSuffixHits": 0,
+        "sharedRoots": 0,
+        "sharedRootHits": 0,
+        "sharedInputCycles": 0,
+        "sharedStateHits": 0,
+        "sharedZeroMissCalls": 0
+      },
+      "local": {
+        "blockCompileCycles": 12960,
+        "blockCompiled": 6528,
+        "blockStates": 15993,
+        "blockDemandChoices": 25535,
+        "blockTransitions": 25535,
+        "blockStockMinSteps": 18606,
+        "blockAreaMisses": 8397,
+        "blockBinarySteps": 16907,
+        "traceSteps": 0,
+        "relaxStates": 0,
+        "relaxTransitions": 0,
+        "queueTransitions": 0,
+        "sharedCalls": 0,
+        "sharedShapes": 0,
+        "sharedShapeHits": 0,
+        "sharedSuffixes": 0,
+        "sharedSuffixHits": 0,
+        "sharedRoots": 0,
+        "sharedRootHits": 0,
+        "sharedInputCycles": 0,
+        "sharedStateHits": 0,
+        "sharedZeroMissCalls": 0
+      },
+      "shared": {
+        "blockCompileCycles": 784,
+        "blockCompiled": 324,
+        "blockStates": 2426,
+        "blockDemandChoices": 3873,
+        "blockTransitions": 3873,
+        "blockStockMinSteps": 1171,
+        "blockAreaMisses": 801,
+        "blockBinarySteps": 1861,
+        "traceSteps": 8701,
+        "relaxStates": 0,
+        "relaxTransitions": 0,
+        "queueTransitions": 0,
+        "sharedCalls": 2880,
+        "sharedShapes": 324,
+        "sharedShapeHits": 1326,
+        "sharedSuffixes": 538,
+        "sharedSuffixHits": 1112,
+        "sharedRoots": 591,
+        "sharedRootHits": 2289,
+        "sharedInputCycles": 3408,
+        "sharedStateHits": 2837,
+        "sharedZeroMissCalls": 1553
+      }
+    }
+  },
+  "integrated": {
+    "status": "CCG18K_GENERIC_SHARED_SUFFIX_SEARCH_PASS",
+    "scope": "generic deterministic synthetic task calendars only",
+    "checks": {
+      "fixtures": 1114,
+      "feasible": 807,
+      "infeasible": 307,
+      "absoluteSchedules": 133006,
+      "legalSchedules": 94150,
+      "bankOracleNodes": 267870,
+      "oracleTraces": 14520,
+      "initialBoundChecks": 1114,
+      "initialEnvelopeTight": 661,
+      "initialEnvelopeStrict": 333,
+      "initialEnvelopeInfeasible": 120,
+      "initialEnvelopeStronger": 0,
+      "edfStronger": 2,
+      "edfExtraInfeasible": 1,
+      "edfFiniteStronger": 1,
+      "edfTight": 662,
+      "certificates": 68340,
+      "finiteIncumbents": 11362,
+      "witnessReplays": 5681,
+      "heuristicOrderChecks": 186015,
+      "strictFiniteGaps": 0,
+      "stoppedChecks": 73,
+      "resumePrefixChecks": 126,
+      "resourceInitialStronger": 0,
+      "resourceInitialExtraInfeasible": 0,
+      "resourceInitialFiniteStronger": 0,
+      "resourceInitialEqualsPrefix": 859,
+      "budgetInitialStronger": 0,
+      "budgetInitialEqualsPrefix": 0
+    },
+    "families": {
+      "threeTask": 1024,
+      "fourTask": 48,
+      "fiveTask": 16,
+      "sixTask": 16,
+      "sevenTask": 8,
+      "designed": 2
+    },
+    "metrics": {
+      "eager_cycle": {
+        "relaxStates": 112300,
+        "relaxTransitions": 289478,
+        "queueTransitions": 34,
+        "classifications": 7053,
+        "empty": 63,
+        "fastRedundant": 6868,
+        "portRedundant": 37,
+        "gap": 85,
+        "nestingChecks": 10249,
+        "endpointChecks": 490,
+        "prefixCalls": 18163,
+        "edfCalls": 4,
+        "skipEmpty": 92,
+        "skipRedundant": 18042,
+        "skipPrefixInfeasible": 2,
+        "skipWitness": 115,
+        "fallback": 4,
+        "traceSteps": 538,
+        "assignmentCycles": 534,
+        "assignmentServices": 368,
+        "blockCompileCycles": 0,
+        "blockCompiled": 0,
+        "blockStates": 0,
+        "blockDemandChoices": 0,
+        "blockTransitions": 0,
+        "blockStockMinSteps": 0,
+        "blockAreaMisses": 0,
+        "blockBinarySteps": 0,
+        "sharedCalls": 0,
+        "sharedShapes": 0,
+        "sharedShapeHits": 0,
+        "sharedSuffixes": 0,
+        "sharedSuffixHits": 0,
+        "sharedRoots": 0,
+        "sharedRootHits": 0,
+        "sharedInputCycles": 0,
+        "sharedStateHits": 0,
+        "sharedZeroMissCalls": 0,
+        "expanded": 6539,
+        "generated": 30503,
+        "accepted": 17527,
+        "exactDuplicate": 762,
+        "lowerPruned": 0,
+        "impossibleBound": 8933,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 196,
+        "heuristicCalls": 27574,
+        "windowBuilds": 13234,
+        "firstIncumbentExpansionSum": 5775,
+        "incumbentCases": 807,
+        "levelRequests": [
+          0,
+          0,
+          0,
+          0,
+          27574
+        ],
+        "levelMisses": [
+          0,
+          0,
+          0,
+          0,
+          25736
+        ],
+        "resourceCalls": 0,
+        "resourceForward": 0,
+        "resourceBackward": 0,
+        "resourceInfeasible": 0,
+        "resourcePositiveHolding": 0,
+        "resourcePositiveExcess": 0,
+        "resourcePriceStronger": 0,
+        "pops": 6539,
+        "refinementSteps": 0,
+        "refinementRaises": 0,
+        "refinementInfinity": 0,
+        "refinementRequeues": 0,
+        "refinementPruned": 0,
+        "unrefinedAtStop": 0,
+        "unrefinedDiscarded": 0,
+        "heapPushes": 17527,
+        "stalePops": 10,
+        "terminalLive": 10948
+      },
+      "eager_local": {
+        "relaxStates": 41,
+        "relaxTransitions": 62,
+        "queueTransitions": 34,
+        "classifications": 7053,
+        "empty": 63,
+        "fastRedundant": 6868,
+        "portRedundant": 37,
+        "gap": 85,
+        "nestingChecks": 10249,
+        "endpointChecks": 490,
+        "prefixCalls": 18163,
+        "edfCalls": 4,
+        "skipEmpty": 92,
+        "skipRedundant": 18042,
+        "skipPrefixInfeasible": 2,
+        "skipWitness": 115,
+        "fallback": 4,
+        "traceSteps": 538,
+        "assignmentCycles": 534,
+        "assignmentServices": 368,
+        "blockCompileCycles": 25720,
+        "blockCompiled": 20212,
+        "blockStates": 78182,
+        "blockDemandChoices": 147589,
+        "blockTransitions": 147589,
+        "blockStockMinSteps": 91001,
+        "blockAreaMisses": 38857,
+        "blockBinarySteps": 51379,
+        "sharedCalls": 0,
+        "sharedShapes": 0,
+        "sharedShapeHits": 0,
+        "sharedSuffixes": 0,
+        "sharedSuffixHits": 0,
+        "sharedRoots": 0,
+        "sharedRootHits": 0,
+        "sharedInputCycles": 0,
+        "sharedStateHits": 0,
+        "sharedZeroMissCalls": 0,
+        "expanded": 6539,
+        "generated": 30503,
+        "accepted": 17527,
+        "exactDuplicate": 762,
+        "lowerPruned": 0,
+        "impossibleBound": 8933,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 196,
+        "heuristicCalls": 27574,
+        "windowBuilds": 13234,
+        "firstIncumbentExpansionSum": 5775,
+        "incumbentCases": 807,
+        "levelRequests": [
+          0,
+          0,
+          0,
+          0,
+          27574
+        ],
+        "levelMisses": [
+          0,
+          0,
+          0,
+          0,
+          25736
+        ],
+        "resourceCalls": 0,
+        "resourceForward": 0,
+        "resourceBackward": 0,
+        "resourceInfeasible": 0,
+        "resourcePositiveHolding": 0,
+        "resourcePositiveExcess": 0,
+        "resourcePriceStronger": 0,
+        "pops": 6539,
+        "refinementSteps": 0,
+        "refinementRaises": 0,
+        "refinementInfinity": 0,
+        "refinementRequeues": 0,
+        "refinementPruned": 0,
+        "unrefinedAtStop": 0,
+        "unrefinedDiscarded": 0,
+        "heapPushes": 17527,
+        "stalePops": 10,
+        "terminalLive": 10948
+      },
+      "eager_shared": {
+        "relaxStates": 41,
+        "relaxTransitions": 62,
+        "queueTransitions": 34,
+        "classifications": 7053,
+        "empty": 63,
+        "fastRedundant": 6868,
+        "portRedundant": 37,
+        "gap": 85,
+        "nestingChecks": 10249,
+        "endpointChecks": 490,
+        "prefixCalls": 18163,
+        "edfCalls": 4,
+        "skipEmpty": 92,
+        "skipRedundant": 18042,
+        "skipPrefixInfeasible": 2,
+        "skipWitness": 115,
+        "fallback": 4,
+        "traceSteps": 538,
+        "assignmentCycles": 534,
+        "assignmentServices": 368,
+        "blockCompileCycles": 8098,
+        "blockCompiled": 5843,
+        "blockStates": 27134,
+        "blockDemandChoices": 50467,
+        "blockTransitions": 50467,
+        "blockStockMinSteps": 30653,
+        "blockAreaMisses": 11539,
+        "blockBinarySteps": 16806,
+        "sharedCalls": 18163,
+        "sharedShapes": 5843,
+        "sharedShapeHits": 14369,
+        "sharedSuffixes": 9010,
+        "sharedSuffixHits": 11202,
+        "sharedRoots": 6990,
+        "sharedRootHits": 11173,
+        "sharedInputCycles": 25720,
+        "sharedStateHits": 20118,
+        "sharedZeroMissCalls": 11092,
+        "expanded": 6539,
+        "generated": 30503,
+        "accepted": 17527,
+        "exactDuplicate": 762,
+        "lowerPruned": 0,
+        "impossibleBound": 8933,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 196,
+        "heuristicCalls": 27574,
+        "windowBuilds": 13234,
+        "firstIncumbentExpansionSum": 5775,
+        "incumbentCases": 807,
+        "levelRequests": [
+          0,
+          0,
+          0,
+          0,
+          27574
+        ],
+        "levelMisses": [
+          0,
+          0,
+          0,
+          0,
+          25736
+        ],
+        "resourceCalls": 0,
+        "resourceForward": 0,
+        "resourceBackward": 0,
+        "resourceInfeasible": 0,
+        "resourcePositiveHolding": 0,
+        "resourcePositiveExcess": 0,
+        "resourcePriceStronger": 0,
+        "pops": 6539,
+        "refinementSteps": 0,
+        "refinementRaises": 0,
+        "refinementInfinity": 0,
+        "refinementRequeues": 0,
+        "refinementPruned": 0,
+        "unrefinedAtStop": 0,
+        "unrefinedDiscarded": 0,
+        "heapPushes": 17527,
+        "stalePops": 10,
+        "terminalLive": 10948
+      },
+      "lazy_cycle": {
+        "relaxStates": 87623,
+        "relaxTransitions": 220529,
+        "queueTransitions": 34,
+        "classifications": 5892,
+        "empty": 0,
+        "fastRedundant": 5779,
+        "portRedundant": 34,
+        "gap": 79,
+        "nestingChecks": 8520,
+        "endpointChecks": 461,
+        "prefixCalls": 7241,
+        "edfCalls": 4,
+        "skipEmpty": 0,
+        "skipRedundant": 7156,
+        "skipPrefixInfeasible": 0,
+        "skipWitness": 81,
+        "fallback": 4,
+        "traceSteps": 398,
+        "assignmentCycles": 394,
+        "assignmentServices": 257,
+        "blockCompileCycles": 0,
+        "blockCompiled": 0,
+        "blockStates": 0,
+        "blockDemandChoices": 0,
+        "blockTransitions": 0,
+        "blockStockMinSteps": 0,
+        "blockAreaMisses": 0,
+        "blockBinarySteps": 0,
+        "sharedCalls": 0,
+        "sharedShapes": 0,
+        "sharedShapeHits": 0,
+        "sharedSuffixes": 0,
+        "sharedSuffixHits": 0,
+        "sharedRoots": 0,
+        "sharedRootHits": 0,
+        "sharedInputCycles": 0,
+        "sharedStateHits": 0,
+        "sharedZeroMissCalls": 0,
+        "expanded": 6539,
+        "generated": 30503,
+        "accepted": 17528,
+        "exactDuplicate": 762,
+        "lowerPruned": 0,
+        "impossibleBound": 8932,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 196,
+        "heuristicCalls": 34820,
+        "windowBuilds": 13234,
+        "firstIncumbentExpansionSum": 5775,
+        "incumbentCases": 807,
+        "levelRequests": [
+          0,
+          27574,
+          0,
+          0,
+          7246
+        ],
+        "levelMisses": [
+          0,
+          25736,
+          0,
+          0,
+          7241
+        ],
+        "resourceCalls": 18255,
+        "resourceForward": 59936,
+        "resourceBackward": 57274,
+        "resourceInfeasible": 767,
+        "resourcePositiveHolding": 2535,
+        "resourcePositiveExcess": 4730,
+        "resourcePriceStronger": 6008,
+        "pops": 8598,
+        "refinementSteps": 7246,
+        "refinementRaises": 2059,
+        "refinementInfinity": 1,
+        "refinementRequeues": 2058,
+        "refinementPruned": 0,
+        "unrefinedAtStop": 10247,
+        "unrefinedDiscarded": 35,
+        "heapPushes": 19586,
+        "stalePops": 10,
+        "terminalLive": 10948
+      },
+      "lazy_local": {
+        "relaxStates": 41,
+        "relaxTransitions": 62,
+        "queueTransitions": 34,
+        "classifications": 5892,
+        "empty": 0,
+        "fastRedundant": 5779,
+        "portRedundant": 34,
+        "gap": 79,
+        "nestingChecks": 8520,
+        "endpointChecks": 461,
+        "prefixCalls": 7241,
+        "edfCalls": 4,
+        "skipEmpty": 0,
+        "skipRedundant": 7156,
+        "skipPrefixInfeasible": 0,
+        "skipWitness": 81,
+        "fallback": 4,
+        "traceSteps": 398,
+        "assignmentCycles": 394,
+        "assignmentServices": 257,
+        "blockCompileCycles": 22313,
+        "blockCompiled": 17504,
+        "blockStates": 58879,
+        "blockDemandChoices": 111159,
+        "blockTransitions": 111159,
+        "blockStockMinSteps": 72861,
+        "blockAreaMisses": 32370,
+        "blockBinarySteps": 43488,
+        "sharedCalls": 0,
+        "sharedShapes": 0,
+        "sharedShapeHits": 0,
+        "sharedSuffixes": 0,
+        "sharedSuffixHits": 0,
+        "sharedRoots": 0,
+        "sharedRootHits": 0,
+        "sharedInputCycles": 0,
+        "sharedStateHits": 0,
+        "sharedZeroMissCalls": 0,
+        "expanded": 6539,
+        "generated": 30503,
+        "accepted": 17528,
+        "exactDuplicate": 762,
+        "lowerPruned": 0,
+        "impossibleBound": 8932,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 196,
+        "heuristicCalls": 34820,
+        "windowBuilds": 13234,
+        "firstIncumbentExpansionSum": 5775,
+        "incumbentCases": 807,
+        "levelRequests": [
+          0,
+          27574,
+          0,
+          0,
+          7246
+        ],
+        "levelMisses": [
+          0,
+          25736,
+          0,
+          0,
+          7241
+        ],
+        "resourceCalls": 18255,
+        "resourceForward": 59936,
+        "resourceBackward": 57274,
+        "resourceInfeasible": 767,
+        "resourcePositiveHolding": 2535,
+        "resourcePositiveExcess": 4730,
+        "resourcePriceStronger": 6008,
+        "pops": 8598,
+        "refinementSteps": 7246,
+        "refinementRaises": 2059,
+        "refinementInfinity": 1,
+        "refinementRequeues": 2058,
+        "refinementPruned": 0,
+        "unrefinedAtStop": 10247,
+        "unrefinedDiscarded": 35,
+        "heapPushes": 19586,
+        "stalePops": 10,
+        "terminalLive": 10948
+      },
+      "lazy_shared": {
+        "relaxStates": 41,
+        "relaxTransitions": 62,
+        "queueTransitions": 34,
+        "classifications": 5892,
+        "empty": 0,
+        "fastRedundant": 5779,
+        "portRedundant": 34,
+        "gap": 79,
+        "nestingChecks": 8520,
+        "endpointChecks": 461,
+        "prefixCalls": 7241,
+        "edfCalls": 4,
+        "skipEmpty": 0,
+        "skipRedundant": 7156,
+        "skipPrefixInfeasible": 0,
+        "skipWitness": 81,
+        "fallback": 4,
+        "traceSteps": 398,
+        "assignmentCycles": 394,
+        "assignmentServices": 257,
+        "blockCompileCycles": 7311,
+        "blockCompiled": 5309,
+        "blockStates": 22798,
+        "blockDemandChoices": 44294,
+        "blockTransitions": 44294,
+        "blockStockMinSteps": 28577,
+        "blockAreaMisses": 10473,
+        "blockBinarySteps": 15329,
+        "sharedCalls": 7241,
+        "sharedShapes": 5309,
+        "sharedShapeHits": 12195,
+        "sharedSuffixes": 8108,
+        "sharedSuffixHits": 9396,
+        "sharedRoots": 5892,
+        "sharedRootHits": 1349,
+        "sharedInputCycles": 22313,
+        "sharedStateHits": 9610,
+        "sharedZeroMissCalls": 3445,
+        "expanded": 6539,
+        "generated": 30503,
+        "accepted": 17528,
+        "exactDuplicate": 762,
+        "lowerPruned": 0,
+        "impossibleBound": 8932,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 196,
+        "heuristicCalls": 34820,
+        "windowBuilds": 13234,
+        "firstIncumbentExpansionSum": 5775,
+        "incumbentCases": 807,
+        "levelRequests": [
+          0,
+          27574,
+          0,
+          0,
+          7246
+        ],
+        "levelMisses": [
+          0,
+          25736,
+          0,
+          0,
+          7241
+        ],
+        "resourceCalls": 18255,
+        "resourceForward": 59936,
+        "resourceBackward": 57274,
+        "resourceInfeasible": 767,
+        "resourcePositiveHolding": 2535,
+        "resourcePositiveExcess": 4730,
+        "resourcePriceStronger": 6008,
+        "pops": 8598,
+        "refinementSteps": 7246,
+        "refinementRaises": 2059,
+        "refinementInfinity": 1,
+        "refinementRequeues": 2058,
+        "refinementPruned": 0,
+        "unrefinedAtStop": 10247,
+        "unrefinedDiscarded": 35,
+        "heapPushes": 19586,
+        "stalePops": 10,
+        "terminalLive": 10948
+      },
+      "lazy_prefix_shared": {
+        "relaxStates": 41,
+        "relaxTransitions": 62,
+        "queueTransitions": 34,
+        "classifications": 5767,
+        "empty": 0,
+        "fastRedundant": 5659,
+        "portRedundant": 34,
+        "gap": 74,
+        "nestingChecks": 8233,
+        "endpointChecks": 450,
+        "prefixCalls": 24795,
+        "edfCalls": 4,
+        "skipEmpty": 0,
+        "skipRedundant": 6460,
+        "skipPrefixInfeasible": 0,
+        "skipWitness": 76,
+        "fallback": 4,
+        "traceSteps": 374,
+        "assignmentCycles": 370,
+        "assignmentServices": 241,
+        "blockCompileCycles": 8124,
+        "blockCompiled": 5858,
+        "blockStates": 27214,
+        "blockDemandChoices": 50485,
+        "blockTransitions": 50485,
+        "blockStockMinSteps": 30659,
+        "blockAreaMisses": 11553,
+        "blockBinarySteps": 16836,
+        "sharedCalls": 24795,
+        "sharedShapes": 5858,
+        "sharedShapeHits": 14454,
+        "sharedSuffixes": 9029,
+        "sharedSuffixHits": 11283,
+        "sharedRoots": 7053,
+        "sharedRootHits": 17742,
+        "sharedInputCycles": 25860,
+        "sharedStateHits": 26684,
+        "sharedZeroMissCalls": 17650,
+        "expanded": 6539,
+        "generated": 30503,
+        "accepted": 17528,
+        "exactDuplicate": 762,
+        "lowerPruned": 0,
+        "impossibleBound": 8932,
+        "dominanceRemoved": 0,
+        "dominanceRejected": 0,
+        "dominanceChecks": 0,
+        "reopened": 0,
+        "peakOpen": 196,
+        "heuristicCalls": 34114,
+        "windowBuilds": 13234,
+        "firstIncumbentExpansionSum": 5775,
+        "incumbentCases": 807,
+        "levelRequests": [
+          0,
+          0,
+          0,
+          27574,
+          6540
+        ],
+        "levelMisses": [
+          0,
+          0,
+          0,
+          25736,
+          6540
+        ],
+        "resourceCalls": 0,
+        "resourceForward": 0,
+        "resourceBackward": 0,
+        "resourceInfeasible": 0,
+        "resourcePositiveHolding": 0,
+        "resourcePositiveExcess": 0,
+        "resourcePriceStronger": 0,
+        "pops": 6543,
+        "refinementSteps": 6540,
+        "refinementRaises": 4,
+        "refinementInfinity": 1,
+        "refinementRequeues": 3,
+        "refinementPruned": 0,
+        "unrefinedAtStop": 10948,
+        "unrefinedDiscarded": 40,
+        "heapPushes": 17531,
+        "stalePops": 10,
+        "terminalLive": 10948
+      }
+    },
+    "envelopeGap": {
+      "windows": [
+        [
+          1,
+          3
+        ],
+        [
+          2,
+          2
+        ]
+      ],
+      "trace": [
+        {
+          "u": 1,
+          "q": 1,
+          "cumulative": 1,
+          "lower": 0,
+          "upper": 1
+        },
+        {
+          "u": 2,
+          "q": 0,
+          "cumulative": 1,
+          "lower": 1,
+          "upper": 2
+        },
+        {
+          "u": 3,
+          "q": 1,
+          "cumulative": 2,
+          "lower": 2,
+          "upper": 2
+        }
+      ],
+      "assignable": false
+    },
+    "selected": [
+      {
+        "tag": "threeTask",
+        "m": {
+          "P": 2,
+          "B": 2,
+          "H": 2,
+          "J": 1,
+          "W": 1,
+          "O": 2,
+          "S": 3,
+          "M": 1,
+          "V": 2,
+          "D": 1,
+          "lambda": 1,
+          "T": 6,
+          "cap": 6,
+          "d": [
+            1,
+            1,
+            1
+          ],
+          "release": [
+            0,
+            0,
+            1
+          ],
+          "magic": [
+            1,
+            1,
+            0
+          ],
+          "edges": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "intervals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              0,
+              1,
+              1
+            ]
+          ]
+        },
+        "exact": 11,
+        "results": {
+          "eager_cycle": {
+            "initialBound": 11,
+            "expanded": 6,
+            "pops": 6,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 6,
+                "expanded": 6,
+                "raw": 11,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          },
+          "eager_local": {
+            "initialBound": 11,
+            "expanded": 6,
+            "pops": 6,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 6,
+                "expanded": 6,
+                "raw": 11,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          },
+          "eager_shared": {
+            "initialBound": 11,
+            "expanded": 6,
+            "pops": 6,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 6,
+                "expanded": 6,
+                "raw": 11,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          },
+          "lazy_cycle": {
+            "initialBound": 10,
+            "expanded": 6,
+            "pops": 10,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 10,
+                "lower": 10,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 10,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 10,
+                "expanded": 6,
+                "raw": 11,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          },
+          "lazy_local": {
+            "initialBound": 10,
+            "expanded": 6,
+            "pops": 10,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 10,
+                "lower": 10,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 10,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 10,
+                "expanded": 6,
+                "raw": 11,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          },
+          "lazy_shared": {
+            "initialBound": 10,
+            "expanded": 6,
+            "pops": 10,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 10,
+                "lower": 10,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 10,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 10,
+                "expanded": 6,
+                "raw": 11,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          },
+          "lazy_prefix_shared": {
+            "initialBound": 11,
+            "expanded": 6,
+            "pops": 6,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 11,
+                "lower": 11,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 6,
+                "expanded": 6,
+                "raw": 11,
+                "lower": 11,
+                "upper": 11
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                5,
+                5
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null
+              ],
+              "c": 11
+            }
+          }
+        }
+      },
+      {
+        "tag": "fourTask",
+        "m": {
+          "P": 1,
+          "B": 1,
+          "H": 2,
+          "J": 2,
+          "W": 2,
+          "O": 1,
+          "S": 4,
+          "M": 2,
+          "V": 1,
+          "D": 3,
+          "lambda": 2,
+          "T": 7,
+          "cap": 8,
+          "d": [
+            1,
+            2,
+            1,
+            1
+          ],
+          "release": [
+            0,
+            0,
+            1,
+            2
+          ],
+          "magic": [
+            1,
+            1,
+            1,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              1,
+              3,
+              0
+            ]
+          ],
+          "intervals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              1,
+              3,
+              1
+            ]
+          ]
+        },
+        "exact": 31,
+        "results": {
+          "eager_cycle": {
+            "initialBound": 29,
+            "expanded": 12,
+            "pops": 12,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 12,
+                "expanded": 12,
+                "raw": 31,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          },
+          "eager_local": {
+            "initialBound": 29,
+            "expanded": 12,
+            "pops": 12,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 12,
+                "expanded": 12,
+                "raw": 31,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          },
+          "eager_shared": {
+            "initialBound": 29,
+            "expanded": 12,
+            "pops": 12,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 12,
+                "expanded": 12,
+                "raw": 31,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          },
+          "lazy_cycle": {
+            "initialBound": 29,
+            "expanded": 12,
+            "pops": 13,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 13,
+                "expanded": 12,
+                "raw": 31,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          },
+          "lazy_local": {
+            "initialBound": 29,
+            "expanded": 12,
+            "pops": 13,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 13,
+                "expanded": 12,
+                "raw": 31,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          },
+          "lazy_shared": {
+            "initialBound": 29,
+            "expanded": 12,
+            "pops": 13,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 13,
+                "expanded": 12,
+                "raw": 31,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          },
+          "lazy_prefix_shared": {
+            "initialBound": 29,
+            "expanded": 12,
+            "pops": 12,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 12,
+                "expanded": 12,
+                "raw": 31,
+                "lower": 31,
+                "upper": 31
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3,
+                5,
+                6
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 31
+            }
+          }
+        }
+      },
+      {
+        "tag": "sixTask",
+        "m": {
+          "P": 1,
+          "B": 1,
+          "H": 2,
+          "J": 2,
+          "W": 2,
+          "O": 1,
+          "S": 4,
+          "M": 2,
+          "V": 1,
+          "D": 3,
+          "lambda": 2,
+          "T": 9,
+          "cap": 12,
+          "d": [
+            1,
+            1,
+            2,
+            1,
+            1,
+            1
+          ],
+          "release": [
+            0,
+            0,
+            1,
+            2,
+            3,
+            3
+          ],
+          "magic": [
+            1,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              2,
+              4,
+              0
+            ],
+            [
+              1,
+              3,
+              1
+            ],
+            [
+              3,
+              5,
+              0
+            ]
+          ],
+          "intervals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              4,
+              4,
+              1
+            ],
+            [
+              5,
+              5,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              1,
+              3,
+              1
+            ],
+            [
+              3,
+              5,
+              1
+            ]
+          ]
+        },
+        "exact": 47,
+        "results": {
+          "eager_cycle": {
+            "initialBound": 47,
+            "expanded": 9,
+            "pops": 9,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 9,
+                "expanded": 9,
+                "raw": 47,
+                "lower": 47,
+                "upper": 47
+              }
+            ],
+            "witness": {
+              "s": [
+                3,
+                5,
+                4,
+                7,
+                6,
+                8
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 47
+            }
+          },
+          "eager_local": {
+            "initialBound": 47,
+            "expanded": 9,
+            "pops": 9,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 9,
+                "expanded": 9,
+                "raw": 47,
+                "lower": 47,
+                "upper": 47
+              }
+            ],
+            "witness": {
+              "s": [
+                3,
+                5,
+                4,
+                7,
+                6,
+                8
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 47
+            }
+          },
+          "eager_shared": {
+            "initialBound": 47,
+            "expanded": 9,
+            "pops": 9,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 9,
+                "expanded": 9,
+                "raw": 47,
+                "lower": 47,
+                "upper": 47
+              }
+            ],
+            "witness": {
+              "s": [
+                3,
+                5,
+                4,
+                7,
+                6,
+                8
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 47
+            }
+          },
+          "lazy_cycle": {
+            "initialBound": 47,
+            "expanded": 9,
+            "pops": 9,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 9,
+                "expanded": 9,
+                "raw": 47,
+                "lower": 47,
+                "upper": 47
+              }
+            ],
+            "witness": {
+              "s": [
+                3,
+                5,
+                4,
+                7,
+                6,
+                8
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 47
+            }
+          },
+          "lazy_local": {
+            "initialBound": 47,
+            "expanded": 9,
+            "pops": 9,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 9,
+                "expanded": 9,
+                "raw": 47,
+                "lower": 47,
+                "upper": 47
+              }
+            ],
+            "witness": {
+              "s": [
+                3,
+                5,
+                4,
+                7,
+                6,
+                8
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 47
+            }
+          },
+          "lazy_shared": {
+            "initialBound": 47,
+            "expanded": 9,
+            "pops": 9,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 9,
+                "expanded": 9,
+                "raw": 47,
+                "lower": 47,
+                "upper": 47
+              }
+            ],
+            "witness": {
+              "s": [
+                3,
+                5,
+                4,
+                7,
+                6,
+                8
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 47
+            }
+          },
+          "lazy_prefix_shared": {
+            "initialBound": 47,
+            "expanded": 9,
+            "pops": 9,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 47,
+                "lower": 47,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 9,
+                "expanded": 9,
+                "raw": 47,
+                "lower": 47,
+                "upper": 47
+              }
+            ],
+            "witness": {
+              "s": [
+                3,
+                5,
+                4,
+                7,
+                6,
+                8
+              ],
+              "p": [
+                null,
+                [
+                  0,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ],
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 47
+            }
+          }
+        }
+      },
+      {
+        "tag": "sevenTask",
+        "m": {
+          "P": 2,
+          "B": 2,
+          "H": 2,
+          "J": 1,
+          "W": 1,
+          "O": 2,
+          "S": 3,
+          "M": 1,
+          "V": 2,
+          "D": 1,
+          "lambda": 1,
+          "T": 10,
+          "cap": 14,
+          "d": [
+            1,
+            2,
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          "release": [
+            0,
+            1,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "magic": [
+            1,
+            0,
+            1,
+            0,
+            1,
+            0,
+            1
+          ],
+          "edges": [
+            [
+              0,
+              2,
+              0
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              4,
+              6,
+              0
+            ],
+            [
+              1,
+              3,
+              0
+            ],
+            [
+              3,
+              5,
+              0
+            ],
+            [
+              5,
+              6,
+              0
+            ]
+          ],
+          "intervals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ],
+            [
+              2,
+              2,
+              1
+            ],
+            [
+              3,
+              3,
+              1
+            ],
+            [
+              4,
+              4,
+              1
+            ],
+            [
+              5,
+              5,
+              1
+            ],
+            [
+              6,
+              6,
+              1
+            ],
+            [
+              0,
+              2,
+              1
+            ],
+            [
+              2,
+              4,
+              1
+            ],
+            [
+              4,
+              6,
+              1
+            ],
+            [
+              1,
+              3,
+              1
+            ],
+            [
+              3,
+              5,
+              1
+            ],
+            [
+              5,
+              6,
+              1
+            ]
+          ]
+        },
+        "exact": 33,
+        "results": {
+          "eager_cycle": {
+            "initialBound": 31,
+            "expanded": 13,
+            "pops": 13,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 13,
+                "expanded": 13,
+                "raw": 33,
+                "lower": 33,
+                "upper": 33
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                4,
+                5,
+                6,
+                7,
+                7,
+                8
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  0,
+                  0
+                ],
+                null
+              ],
+              "c": 33
+            }
+          },
+          "eager_local": {
+            "initialBound": 31,
+            "expanded": 13,
+            "pops": 13,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 13,
+                "expanded": 13,
+                "raw": 33,
+                "lower": 33,
+                "upper": 33
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                4,
+                5,
+                6,
+                7,
+                7,
+                8
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  0,
+                  0
+                ],
+                null
+              ],
+              "c": 33
+            }
+          },
+          "eager_shared": {
+            "initialBound": 31,
+            "expanded": 13,
+            "pops": 13,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 13,
+                "expanded": 13,
+                "raw": 33,
+                "lower": 33,
+                "upper": 33
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                4,
+                5,
+                6,
+                7,
+                7,
+                8
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  0,
+                  0
+                ],
+                null
+              ],
+              "c": 33
+            }
+          },
+          "lazy_cycle": {
+            "initialBound": 29,
+            "expanded": 13,
+            "pops": 38,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 29,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 16,
+                "expanded": 5,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 38,
+                "expanded": 13,
+                "raw": 33,
+                "lower": 33,
+                "upper": 33
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                4,
+                5,
+                6,
+                7,
+                7,
+                8
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  0,
+                  0
+                ],
+                null
+              ],
+              "c": 33
+            }
+          },
+          "lazy_local": {
+            "initialBound": 29,
+            "expanded": 13,
+            "pops": 38,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 29,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 16,
+                "expanded": 5,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 38,
+                "expanded": 13,
+                "raw": 33,
+                "lower": 33,
+                "upper": 33
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                4,
+                5,
+                6,
+                7,
+                7,
+                8
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  0,
+                  0
+                ],
+                null
+              ],
+              "c": 33
+            }
+          },
+          "lazy_shared": {
+            "initialBound": 29,
+            "expanded": 13,
+            "pops": 38,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 29,
+                "lower": 29,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 29,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 16,
+                "expanded": 5,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 38,
+                "expanded": 13,
+                "raw": 33,
+                "lower": 33,
+                "upper": 33
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                4,
+                5,
+                6,
+                7,
+                7,
+                8
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  0,
+                  0
+                ],
+                null
+              ],
+              "c": 33
+            }
+          },
+          "lazy_prefix_shared": {
+            "initialBound": 31,
+            "expanded": 13,
+            "pops": 13,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 31,
+                "lower": 31,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 13,
+                "expanded": 13,
+                "raw": 33,
+                "lower": 33,
+                "upper": 33
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                4,
+                5,
+                6,
+                7,
+                7,
+                8
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  0,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  0,
+                  0
+                ],
+                null
+              ],
+              "c": 33
+            }
+          }
+        }
+      },
+      {
+        "tag": "designed",
+        "m": {
+          "T": 5,
+          "cap": 2,
+          "d": [
+            1,
+            2
+          ],
+          "release": [
+            2,
+            3
+          ],
+          "magic": [
+            1,
+            1
+          ],
+          "edges": [],
+          "intervals": [
+            [
+              0,
+              0,
+              1
+            ],
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "P": 2,
+          "B": 1,
+          "H": 1,
+          "J": 1,
+          "W": 1,
+          "O": 1,
+          "S": 0,
+          "M": 1,
+          "V": 0,
+          "D": 0,
+          "lambda": 1
+        },
+        "exact": 6,
+        "results": {
+          "eager_cycle": {
+            "initialBound": 6,
+            "expanded": 5,
+            "pops": 5,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 5,
+                "expanded": 5,
+                "raw": 6,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          },
+          "eager_local": {
+            "initialBound": 6,
+            "expanded": 5,
+            "pops": 5,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 5,
+                "expanded": 5,
+                "raw": 6,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          },
+          "eager_shared": {
+            "initialBound": 6,
+            "expanded": 5,
+            "pops": 5,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 1,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 4,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 5,
+                "expanded": 5,
+                "raw": 6,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          },
+          "lazy_cycle": {
+            "initialBound": 5,
+            "expanded": 5,
+            "pops": 8,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 5,
+                "lower": 5,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 5,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 8,
+                "expanded": 5,
+                "raw": 6,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          },
+          "lazy_local": {
+            "initialBound": 5,
+            "expanded": 5,
+            "pops": 8,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 5,
+                "lower": 5,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 5,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 8,
+                "expanded": 5,
+                "raw": 6,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          },
+          "lazy_shared": {
+            "initialBound": 5,
+            "expanded": 5,
+            "pops": 8,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 5,
+                "lower": 5,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 5,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 8,
+                "expanded": 5,
+                "raw": 6,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          },
+          "lazy_prefix_shared": {
+            "initialBound": 5,
+            "expanded": 5,
+            "pops": 8,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 5,
+                "lower": 5,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": 6,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 4,
+                "expanded": 2,
+                "raw": 5,
+                "lower": 6,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 8,
+                "expanded": 5,
+                "raw": 6,
+                "lower": 6,
+                "upper": 6
+              }
+            ],
+            "witness": {
+              "s": [
+                4,
+                3
+              ],
+              "p": [
+                null,
+                null,
+                [
+                  1,
+                  0
+                ],
+                null,
+                [
+                  1,
+                  0
+                ]
+              ],
+              "c": 6
+            }
+          }
+        }
+      },
+      {
+        "tag": "designed",
+        "m": {
+          "T": 5,
+          "cap": 3,
+          "d": [
+            1,
+            2,
+            2
+          ],
+          "release": [
+            2,
+            3,
+            3
+          ],
+          "magic": [
+            1,
+            1,
+            1
+          ],
+          "edges": [],
+          "intervals": [],
+          "P": 1,
+          "B": 2,
+          "H": 4,
+          "J": 1,
+          "W": 1,
+          "O": 1,
+          "S": 0,
+          "M": 0,
+          "V": 0,
+          "D": 0,
+          "lambda": 0
+        },
+        "exact": "infeasible",
+        "results": {
+          "eager_cycle": {
+            "initialBound": "infeasible",
+            "expanded": 0,
+            "pops": 0,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          },
+          "eager_local": {
+            "initialBound": "infeasible",
+            "expanded": 0,
+            "pops": 0,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          },
+          "eager_shared": {
+            "initialBound": "infeasible",
+            "expanded": 0,
+            "pops": 0,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          },
+          "lazy_cycle": {
+            "initialBound": 2,
+            "expanded": 0,
+            "pops": 1,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 2,
+                "lower": 2,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          },
+          "lazy_local": {
+            "initialBound": 2,
+            "expanded": 0,
+            "pops": 1,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 2,
+                "lower": 2,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          },
+          "lazy_shared": {
+            "initialBound": 2,
+            "expanded": 0,
+            "pops": 1,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 2,
+                "lower": 2,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          },
+          "lazy_prefix_shared": {
+            "initialBound": 2,
+            "expanded": 0,
+            "pops": 1,
+            "snapshots": [
+              {
+                "pops": 0,
+                "expanded": 0,
+                "raw": 2,
+                "lower": 2,
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              },
+              {
+                "pops": 1,
+                "expanded": 0,
+                "raw": "infeasible",
+                "lower": "infeasible",
+                "upper": "no_incumbent"
+              }
+            ],
+            "witness": null
+          }
+        }
+      }
+    ],
+    "limitations": [
+      "All refinements are generic independent-window bounds; precedence and occupancy correlations remain relaxed.",
+      "Expansion and frontier counts are not runtime benchmarks.",
+      "No full-size inherited schedule, hardware, coherent simulation, or Lean proof."
+    ]
+  }
+}
