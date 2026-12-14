@@ -1,0 +1,613 @@
+{
+  "status": "CCG03_PASS",
+  "exhaustive": [
+    {
+      "n": 1,
+      "records": [
+        {
+          "h": 0,
+          "count": 1,
+          "minK": 4,
+          "minExactCost": 2,
+          "minBudgetCost": 2,
+          "baseEqualityCount": 1,
+          "classificationChecks": 0,
+          "costDistribution": {
+            "2": 1
+          }
+        },
+        {
+          "h": 1,
+          "count": 3,
+          "minK": 1,
+          "minExactCost": 0,
+          "minBudgetCost": 0,
+          "baseEqualityCount": 3,
+          "classificationChecks": 0,
+          "costDistribution": {
+            "0": 3
+          }
+        },
+        {
+          "h": 2,
+          "count": 1,
+          "minK": 1,
+          "minExactCost": 0,
+          "minBudgetCost": 0,
+          "baseEqualityCount": 0,
+          "classificationChecks": 0,
+          "costDistribution": {
+            "0": 1
+          }
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "records": [
+        {
+          "h": 0,
+          "count": 1,
+          "minK": 256,
+          "minExactCost": 8,
+          "minBudgetCost": 8,
+          "baseEqualityCount": 1,
+          "classificationChecks": 1,
+          "costDistribution": {
+            "8": 1
+          }
+        },
+        {
+          "h": 1,
+          "count": 255,
+          "minK": 128,
+          "minExactCost": 7,
+          "minBudgetCost": 7,
+          "baseEqualityCount": 0,
+          "classificationChecks": 0,
+          "costDistribution": {
+            "7": 255
+          }
+        },
+        {
+          "h": 2,
+          "count": 10795,
+          "minK": 16,
+          "minExactCost": 4,
+          "minBudgetCost": 4,
+          "baseEqualityCount": 6,
+          "classificationChecks": 6,
+          "costDistribution": {
+            "4": 6,
+            "6": 10789
+          }
+        },
+        {
+          "h": 3,
+          "count": 97155,
+          "minK": 8,
+          "minExactCost": 3,
+          "minBudgetCost": 3,
+          "baseEqualityCount": 0,
+          "classificationChecks": 0,
+          "costDistribution": {
+            "3": 90,
+            "4": 369,
+            "5": 96696
+          }
+        },
+        {
+          "h": 4,
+          "count": 200787,
+          "minK": 1,
+          "minExactCost": 0,
+          "minBudgetCost": 0,
+          "baseEqualityCount": 5,
+          "classificationChecks": 5,
+          "costDistribution": {
+            "0": 5,
+            "2": 198,
+            "3": 3492,
+            "4": 197092
+          }
+        },
+        {
+          "h": 5,
+          "count": 97155,
+          "minK": 1,
+          "minExactCost": 0,
+          "minBudgetCost": 0,
+          "baseEqualityCount": 0,
+          "classificationChecks": 0,
+          "costDistribution": {
+            "0": 129,
+            "2": 5814,
+            "3": 91212
+          }
+        },
+        {
+          "h": 6,
+          "count": 10795,
+          "minK": 1,
+          "minExactCost": 0,
+          "minBudgetCost": 0,
+          "baseEqualityCount": 0,
+          "classificationChecks": 0,
+          "costDistribution": {
+            "0": 955,
+            "2": 9840
+          }
+        },
+        {
+          "h": 7,
+          "count": 255,
+          "minK": 1,
+          "minExactCost": 0,
+          "minBudgetCost": 0,
+          "baseEqualityCount": 0,
+          "classificationChecks": 0,
+          "costDistribution": {
+            "0": 255
+          }
+        },
+        {
+          "h": 8,
+          "count": 1,
+          "minK": 1,
+          "minExactCost": 0,
+          "minBudgetCost": 0,
+          "baseEqualityCount": 0,
+          "classificationChecks": 0,
+          "costDistribution": {
+            "0": 1
+          }
+        }
+      ]
+    }
+  ],
+  "structured": [
+    {
+      "n": 2,
+      "k": 0,
+      "j": 0,
+      "h": 0,
+      "K": 256,
+      "quotient": 8,
+      "cost": 8
+    },
+    {
+      "n": 2,
+      "k": 0,
+      "j": 1,
+      "h": 1,
+      "K": 128,
+      "quotient": 7,
+      "cost": 7
+    },
+    {
+      "n": 2,
+      "k": 1,
+      "j": 0,
+      "h": 2,
+      "K": 16,
+      "quotient": 4,
+      "cost": 4
+    },
+    {
+      "n": 2,
+      "k": 1,
+      "j": 1,
+      "h": 3,
+      "K": 8,
+      "quotient": 3,
+      "cost": 3
+    },
+    {
+      "n": 3,
+      "k": 0,
+      "j": 0,
+      "h": 0,
+      "K": 262144,
+      "quotient": 18,
+      "cost": 18
+    },
+    {
+      "n": 3,
+      "k": 0,
+      "j": 1,
+      "h": 1,
+      "K": 131072,
+      "quotient": 17,
+      "cost": 17
+    },
+    {
+      "n": 3,
+      "k": 0,
+      "j": 2,
+      "h": 2,
+      "K": 65536,
+      "quotient": 16,
+      "cost": 16
+    },
+    {
+      "n": 3,
+      "k": 1,
+      "j": 0,
+      "h": 3,
+      "K": 4096,
+      "quotient": 12,
+      "cost": 12
+    },
+    {
+      "n": 3,
+      "k": 1,
+      "j": 1,
+      "h": 4,
+      "K": 2048,
+      "quotient": 11,
+      "cost": 11
+    },
+    {
+      "n": 3,
+      "k": 1,
+      "j": 2,
+      "h": 5,
+      "K": 1024,
+      "quotient": 10,
+      "cost": 10
+    },
+    {
+      "n": 3,
+      "k": 2,
+      "j": 0,
+      "h": 6,
+      "K": 64,
+      "quotient": 6,
+      "cost": 6
+    },
+    {
+      "n": 3,
+      "k": 2,
+      "j": 1,
+      "h": 7,
+      "K": 32,
+      "quotient": 5,
+      "cost": 5
+    },
+    {
+      "n": 3,
+      "k": 2,
+      "j": 2,
+      "h": 8,
+      "K": 16,
+      "quotient": 4,
+      "cost": 4
+    }
+  ],
+  "instruments": [
+    {
+      "K": 2,
+      "L": 1,
+      "subsets": 2,
+      "probabilityVectors": 3
+    },
+    {
+      "K": 2,
+      "L": 2,
+      "subsets": 1,
+      "probabilityVectors": 3
+    },
+    {
+      "K": 3,
+      "L": 1,
+      "subsets": 3,
+      "probabilityVectors": 10
+    },
+    {
+      "K": 3,
+      "L": 2,
+      "subsets": 3,
+      "probabilityVectors": 10
+    },
+    {
+      "K": 3,
+      "L": 3,
+      "subsets": 1,
+      "probabilityVectors": 10
+    },
+    {
+      "K": 4,
+      "L": 1,
+      "subsets": 4,
+      "probabilityVectors": 35
+    },
+    {
+      "K": 4,
+      "L": 2,
+      "subsets": 6,
+      "probabilityVectors": 35
+    },
+    {
+      "K": 4,
+      "L": 3,
+      "subsets": 4,
+      "probabilityVectors": 35
+    },
+    {
+      "K": 4,
+      "L": 4,
+      "subsets": 1,
+      "probabilityVectors": 35
+    },
+    {
+      "K": 5,
+      "L": 1,
+      "subsets": 5,
+      "probabilityVectors": 126
+    },
+    {
+      "K": 5,
+      "L": 2,
+      "subsets": 10,
+      "probabilityVectors": 126
+    },
+    {
+      "K": 5,
+      "L": 3,
+      "subsets": 10,
+      "probabilityVectors": 126
+    },
+    {
+      "K": 5,
+      "L": 4,
+      "subsets": 5,
+      "probabilityVectors": 126
+    },
+    {
+      "K": 5,
+      "L": 5,
+      "subsets": 1,
+      "probabilityVectors": 126
+    },
+    {
+      "K": 6,
+      "L": 1,
+      "subsets": 6,
+      "probabilityVectors": 462
+    },
+    {
+      "K": 6,
+      "L": 2,
+      "subsets": 15,
+      "probabilityVectors": 462
+    },
+    {
+      "K": 6,
+      "L": 3,
+      "subsets": 20,
+      "probabilityVectors": 462
+    },
+    {
+      "K": 6,
+      "L": 4,
+      "subsets": 15,
+      "probabilityVectors": 462
+    },
+    {
+      "K": 6,
+      "L": 5,
+      "subsets": 6,
+      "probabilityVectors": 462
+    },
+    {
+      "K": 6,
+      "L": 6,
+      "subsets": 1,
+      "probabilityVectors": 462
+    },
+    {
+      "K": 7,
+      "L": 1,
+      "subsets": 7,
+      "probabilityVectors": 1716
+    },
+    {
+      "K": 7,
+      "L": 2,
+      "subsets": 21,
+      "probabilityVectors": 1716
+    },
+    {
+      "K": 7,
+      "L": 3,
+      "subsets": 35,
+      "probabilityVectors": 1716
+    },
+    {
+      "K": 7,
+      "L": 4,
+      "subsets": 35,
+      "probabilityVectors": 1716
+    },
+    {
+      "K": 7,
+      "L": 5,
+      "subsets": 21,
+      "probabilityVectors": 1716
+    },
+    {
+      "K": 7,
+      "L": 6,
+      "subsets": 7,
+      "probabilityVectors": 1716
+    },
+    {
+      "K": 7,
+      "L": 7,
+      "subsets": 1,
+      "probabilityVectors": 1716
+    },
+    {
+      "K": 8,
+      "L": 1,
+      "subsets": 8,
+      "probabilityVectors": 6435
+    },
+    {
+      "K": 8,
+      "L": 2,
+      "subsets": 28,
+      "probabilityVectors": 6435
+    },
+    {
+      "K": 8,
+      "L": 3,
+      "subsets": 56,
+      "probabilityVectors": 6435
+    },
+    {
+      "K": 8,
+      "L": 4,
+      "subsets": 70,
+      "probabilityVectors": 6435
+    },
+    {
+      "K": 8,
+      "L": 5,
+      "subsets": 56,
+      "probabilityVectors": 6435
+    },
+    {
+      "K": 8,
+      "L": 6,
+      "subsets": 28,
+      "probabilityVectors": 6435
+    },
+    {
+      "K": 8,
+      "L": 7,
+      "subsets": 8,
+      "probabilityVectors": 6435
+    },
+    {
+      "K": 8,
+      "L": 8,
+      "subsets": 1,
+      "probabilityVectors": 6435
+    },
+    {
+      "K": 9,
+      "L": 1,
+      "subsets": 9,
+      "probabilityVectors": 24310
+    },
+    {
+      "K": 9,
+      "L": 2,
+      "subsets": 36,
+      "probabilityVectors": 24310
+    },
+    {
+      "K": 9,
+      "L": 3,
+      "subsets": 84,
+      "probabilityVectors": 24310
+    },
+    {
+      "K": 9,
+      "L": 4,
+      "subsets": 126,
+      "probabilityVectors": 24310
+    },
+    {
+      "K": 9,
+      "L": 5,
+      "subsets": 126,
+      "probabilityVectors": 24310
+    },
+    {
+      "K": 9,
+      "L": 6,
+      "subsets": 84,
+      "probabilityVectors": 24310
+    },
+    {
+      "K": 9,
+      "L": 7,
+      "subsets": 36,
+      "probabilityVectors": 24310
+    },
+    {
+      "K": 9,
+      "L": 8,
+      "subsets": 9,
+      "probabilityVectors": 24310
+    },
+    {
+      "K": 9,
+      "L": 9,
+      "subsets": 1,
+      "probabilityVectors": 24310
+    },
+    {
+      "K": 10,
+      "L": 1,
+      "subsets": 10,
+      "probabilityVectors": 92378
+    },
+    {
+      "K": 10,
+      "L": 2,
+      "subsets": 45,
+      "probabilityVectors": 92378
+    },
+    {
+      "K": 10,
+      "L": 3,
+      "subsets": 120,
+      "probabilityVectors": 92378
+    },
+    {
+      "K": 10,
+      "L": 4,
+      "subsets": 210,
+      "probabilityVectors": 92378
+    },
+    {
+      "K": 10,
+      "L": 5,
+      "subsets": 252,
+      "probabilityVectors": 92378
+    },
+    {
+      "K": 10,
+      "L": 6,
+      "subsets": 210,
+      "probabilityVectors": 92378
+    },
+    {
+      "K": 10,
+      "L": 7,
+      "subsets": 120,
+      "probabilityVectors": 92378
+    },
+    {
+      "K": 10,
+      "L": 8,
+      "subsets": 45,
+      "probabilityVectors": 92378
+    },
+    {
+      "K": 10,
+      "L": 9,
+      "subsets": 10,
+      "probabilityVectors": 92378
+    },
+    {
+      "K": 10,
+      "L": 10,
+      "subsets": 1,
+      "probabilityVectors": 92378
+    }
+  ]
+}
