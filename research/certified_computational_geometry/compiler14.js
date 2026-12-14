@@ -58,7 +58,7 @@ function CCG14(B,D,E,J,K){
     ck(j===x.issues.length,"issue index");for(const [k,v] of Object.entries({stock,area,produced,spilled,used,peak}))ck(x[k]===v,"bank audit "+k);
     return true;
   }
-  function bankStats(p,b){const x=b.finish();auditBank(p,x);const {issues,...rest}=x;return{...rest,issueCycles:issues.length,maxIssue:issues.reduce((m,x)=>Math.max(m,x[1]),0),audited:true}}
+  function bankStats(p,b,capture=false){const x=b.finish();auditBank(p,x);const {issues,...rest}=x;return{...rest,issueCycles:issues.length,maxIssue:issues.reduce((m,x)=>Math.max(m,x[1]),0),audited:true,...(capture?{issues}:{})}}
   function graph(s,c=timing){
     const g=s.gates,n=g.length,pred=[],succ=Array.from({length:n},()=>[]),first=new Int32Array(s.width).fill(-1),last=new Int32Array(s.width).fill(-1),dur=new Int32Array(n),tail=new Float64Array(n),local=new Map(),raw=new Map();
     const persist=new Set(Object.entries(s.registers).filter(([k])=>["p","q","F","code"].includes(k)).flatMap(x=>x[1]));
@@ -142,16 +142,16 @@ function CCG14(B,D,E,J,K){
     return L;
   }
   const model=P=>({P,live:P.stages.map(x=>graph(x)),attempt:graph(P.prep.attempt),reset:P.prep.reset?graph(P.prep.reset):null});
-  function prep(M,p,policy,cap=2){
+  function prep(M,p,policy,cap=2,capture=false){
     const b=bank(p),k=M.P.prep.deterministic?1:cap;let t=0,T=0,meas=0,total=0,area=0,peak=0;const rows=[];
     for(let i=0;i<k;i++)for(const [kind,G] of [["attempt",M.attempt],["reset",M.P.prep.deterministic?null:M.reset]]){
       if(!G)continue;
       const S=schedule(G,b,p,t,policy);t=S.end;T+=G.T;meas+=G.M;total+=G.n;area+=(G.s.width+p.capacity)*S.span;peak=Math.max(peak,G.s.width+p.capacity);
       rows.push({kind,span:S.span,T:G.T,total:G.n,width:G.s.width,lower:S.lower});
     }
-    const z=bankStats(p,b);ck(z.used===T,"prep magic");return{worst:t,T,meas,total,area,peak,bank:z,rows};
+    const z=bankStats(p,b,capture);ck(z.used===T,"prep magic");return{worst:t,T,meas,total,area,peak,bank:z,rows};
   }
-  function live(M,p,qPer,policy,emit=false){
+  function live(M,p,qPer,policy,emit=false,capture=false){
     const {P}=M,{r,N,codeLen:l}=P,base=(2*r+1)*N,banks={A:bank(p),B:bank(p)},rows=[],mapped=[];
     // Offline prepared mask is SWAPped into the blank output. Both
     // live banks start empty, independently of the offline bank.
@@ -167,15 +167,15 @@ function CCG14(B,D,E,J,K){
       rows.push({name:s.name,party:s.party,start:S.start,end:S.end,depth:S.span,critical:S.critical,lower:S.lower,initialStock:S.stock0,T:G.T,total:G.n,measurements:G.M,...rest});
       if(i<2){const dt=l?100+l*(i===0?qPer:1):0,a=(base+(i===0?l:0))*dt;t+=dt;linkCycles+=dt;area+=a;reserved+=a;allocated+=a;advance(t)}
     }
-    const A=bankStats(p,banks.A),B0=bankStats(p,banks.B);ck(A.used+B0.used===T,"live magic");
+    const A=bankStats(p,banks.A,capture),B0=bankStats(p,banks.B,capture);ck(A.used+B0.used===T,"live magic");
     const bankReserved=2*p.capacity*t,bankOccupied=A.area+B0.area;ck(t===localDepth+linkCycles&&area<=reserved&&reserved<=allocated&&bankOccupied<=bankReserved,"live area");
     const z={cycles:t,localDepth,linkCycles,lower,edges,T,meas,total,peakAlice:peakA,peakBob:peakB,oldPeakAlice:oldA,oldPeakBob:oldB,activeArea:area+bankOccupied,reservedArea:reserved+bankReserved,allocatedArea:allocated+bankReserved,lifetimeArea:area+bankReserved,bankReserved,bankOccupied,banks:{A,B:B0},stages:rows};
     if(emit)z.mapped=mapped;return z;
   }
   const gcd=(a,b)=>b===0n?(a<0n?-a:a):gcd(b,a%b);
   function rational(n,d){const g=gcd(n,d);return{num:String(n/g),den:String(d/g),decimal:Number(n/g)/Number(d/g)}}
-  function assess(M,p,policy,qPer,emit=false){
-    const pre=prep(M,p,policy),L=live(M,p,qPer,policy,emit),P=M.P,f=D.retry(P,2).fidelity,n=BigInt(f.num),d=BigInt(f.den),U=10000000000n,T=pre.T+L.T,meas=pre.meas+L.meas,total=pre.total+L.total;
+  function assess(M,p,policy,qPer,emit=false,capture=false){
+    const pre=prep(M,p,policy,2,capture),L=live(M,p,qPer,policy,emit,capture),P=M.P,f=D.retry(P,2).fidelity,n=BigInt(f.num),d=BigInt(f.den),U=10000000000n,T=pre.T+L.T,meas=pre.meas+L.meas,total=pre.total+L.total;
     // Same stipulated CCG-10 error rates. Use reserved (not just
     // occupied) bank slots and full colored scratch width per stage.
     const area=pre.area+L.reservedArea+1000*P.N;
@@ -290,8 +290,13 @@ function CCG14(B,D,E,J,K){
     const P=K.compile(r,N,w,{lanes:r,recordCap:r*Math.floor(E.helpers.geometry(N,w,true).ops.length/2),policy:"suffix",fanBudget:r*N,fanMax:4,kind:"stream"}),z=assess(model(P),p,"critical",2,true),{mapped,...L}=z.live;
     return{profile:p,program:{...P,stages:mapped},receipt:{...z,live:L}};
   }
-  return{runAll,runTests,runSize,emit,bankTests,reuseTests};
+  function trace(r,N,w,qPer,label,profile,policy){
+    const p=profiles.find(x=>x.name===profile),P=registry(r,N,w).find(x=>x[0]===label);
+    ck(p&&P,"trace registry");
+    return{r,N,w,label,profile:p,...assess(model(P[1]),p,policy,qPer,false,true)};
+  }
+  return{runAll,runTests,runSize,emit,bankTests,reuseTests,trace};
 }
 const B=require("./compiler08.js")(),C=require("./compiler09.js")(B),D=require("./compiler10.js")(B,C),E=require("./compiler11.js")(B,D),J=require("./compiler12.js")(B,D,E),K=require("./compiler13.js")(B,D,E,J),api=CCG14(B,D,E,J,K);
-if(require.main===module){const a=process.argv.slice(2),v=a[0]==="--tests"?api.runTests(a[1]||"all",a[2]===undefined?null:Number(a[2])):a[0]==="--case"?api.runTests("large",null,Number(a[1])):a[0]==="--reuse"?api.reuseTests():a[0]==="--size"?api.runSize(...a.slice(1,5).map(Number),a[5]||"all"):a[0]==="--emit"?api.emit(...a.slice(1,4).map(Number),a[4]||"batch4-buffered"):api.runAll();console.log(JSON.stringify(v,(_,x)=>typeof x==="bigint"?String(x):x,2));}
+if(require.main===module){const a=process.argv.slice(2),v=a[0]==="--tests"?api.runTests(a[1]||"all",a[2]===undefined?null:Number(a[2])):a[0]==="--trace"?api.trace(...a.slice(1,5).map(Number),...a.slice(5,8)):a[0]==="--case"?api.runTests("large",null,Number(a[1])):a[0]==="--reuse"?api.reuseTests():a[0]==="--size"?api.runSize(...a.slice(1,5).map(Number),a[5]||"all"):a[0]==="--emit"?api.emit(...a.slice(1,4).map(Number),a[4]||"batch4-buffered"):api.runAll();console.log(JSON.stringify(v,(_,x)=>typeof x==="bigint"?String(x):x,2));}
 module.exports=CCG14;
