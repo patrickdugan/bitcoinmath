@@ -5161,6 +5161,62 @@
       "r": 8,
       "N": 8,
       "w": 6,
+      "factory": 1,
+      "kind": "bitonic10",
+      "packet": 56,
+      "saved": 8,
+      "ideal": {
+        "num": "8083733",
+        "den": "8388608",
+        "decimal": 0.9636560678482056
+      },
+      "packetLive": 6127,
+      "directLive": 283,
+      "packetT": 6096,
+      "directT": 256,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "405082585",
+            "den": "524288",
+            "decimal": 772.6337146759033
+          },
+          "minQ": "773",
+          "maxPacketQ": "-24709",
+          "maxDirectQ": "7796",
+          "interval": null
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "6521",
+            "den": "8",
+            "decimal": 815.125
+          },
+          "minQ": "816",
+          "maxPacketQ": "-24709",
+          "maxDirectQ": "7796",
+          "interval": null
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "1459",
+            "den": "2",
+            "decimal": 729.5
+          },
+          "minQ": "730",
+          "maxPacketQ": "-24702",
+          "maxDirectQ": "7796",
+          "interval": null
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 8,
+      "w": 6,
       "factory": 4,
       "kind": "prefix",
       "packet": 56,
@@ -5264,6 +5320,62 @@
           },
           "minQ": "188",
           "maxPacketQ": "-24586",
+          "maxDirectQ": "7798",
+          "interval": null
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 8,
+      "w": 6,
+      "factory": 4,
+      "kind": "bitonic10",
+      "packet": 56,
+      "saved": 8,
+      "ideal": {
+        "num": "8083733",
+        "den": "8388608",
+        "decimal": 0.9636560678482056
+      },
+      "packetLive": 1567,
+      "directLive": 109,
+      "packetT": 6096,
+      "directT": 256,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "111264729",
+            "den": "524288",
+            "decimal": 212.22062873840332
+          },
+          "minQ": "213",
+          "maxPacketQ": "-24622",
+          "maxDirectQ": "7799",
+          "interval": null
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "1947",
+            "den": "8",
+            "decimal": 243.375
+          },
+          "minQ": "244",
+          "maxPacketQ": "-24622",
+          "maxDirectQ": "7799",
+          "interval": null
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "725",
+            "den": "4",
+            "decimal": 181.25
+          },
+          "minQ": "182",
+          "maxPacketQ": "-24617",
           "maxDirectQ": "7798",
           "interval": null
         }
@@ -5385,6 +5497,62 @@
       "r": 8,
       "N": 8,
       "w": 6,
+      "factory": 16,
+      "kind": "bitonic10",
+      "packet": 56,
+      "saved": 8,
+      "ideal": {
+        "num": "8083733",
+        "den": "8388608",
+        "decimal": 0.9636560678482056
+      },
+      "packetLive": 733,
+      "directLive": 64,
+      "packetT": 6096,
+      "directT": 256,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "59421145",
+            "den": "524288",
+            "decimal": 113.33683967590332
+          },
+          "minQ": "114",
+          "maxPacketQ": "-24607",
+          "maxDirectQ": "7800",
+          "interval": null
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "577",
+            "den": "4",
+            "decimal": 144.25
+          },
+          "minQ": "145",
+          "maxPacketQ": "-24607",
+          "maxDirectQ": "7800",
+          "interval": null
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "661",
+            "den": "8",
+            "decimal": 82.625
+          },
+          "minQ": "83",
+          "maxPacketQ": "-24602",
+          "maxDirectQ": "7799",
+          "interval": null
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 8,
+      "w": 6,
       "factory": 1000000,
       "kind": "prefix",
       "packet": 56,
@@ -5488,6 +5656,62 @@
           },
           "minQ": "165",
           "maxPacketQ": "-24580",
+          "maxDirectQ": "7799",
+          "interval": null
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 8,
+      "w": 6,
+      "factory": 1000000,
+      "kind": "bitonic10",
+      "packet": 56,
+      "saved": 8,
+      "ideal": {
+        "num": "8083733",
+        "den": "8388608",
+        "decimal": 0.9636560678482056
+      },
+      "packetLive": 732,
+      "directLive": 61,
+      "packetT": 6096,
+      "directT": 256,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "59552217",
+            "den": "524288",
+            "decimal": 113.58683967590332
+          },
+          "minQ": "114",
+          "maxPacketQ": "-24607",
+          "maxDirectQ": "7800",
+          "interval": null
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "289",
+            "den": "2",
+            "decimal": 144.5
+          },
+          "minQ": "145",
+          "maxPacketQ": "-24607",
+          "maxDirectQ": "7800",
+          "interval": null
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "663",
+            "den": "8",
+            "decimal": 82.875
+          },
+          "minQ": "83",
+          "maxPacketQ": "-24601",
           "maxDirectQ": "7799",
           "interval": null
         }
@@ -5624,6 +5848,62 @@
       "r": 8,
       "N": 16,
       "w": 13,
+      "factory": 1,
+      "kind": "bitonic10",
+      "packet": 120,
+      "saved": 8,
+      "ideal": {
+        "num": "140442669368021",
+        "den": "140737488355328",
+        "decimal": 0.9979051851020486
+      },
+      "packetLive": 19959,
+      "directLive": 539,
+      "packetT": 19928,
+      "directT": 512,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "86847279305689",
+            "den": "34359738368",
+            "decimal": 2527.58849254137
+          },
+          "minQ": "2528",
+          "maxPacketQ": "1425",
+          "maxDirectQ": "1942",
+          "interval": null
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "21045",
+            "den": "8",
+            "decimal": 2630.625
+          },
+          "minQ": "2631",
+          "maxPacketQ": "1425",
+          "maxDirectQ": "1942",
+          "interval": null
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "4853",
+            "den": "2",
+            "decimal": 2426.5
+          },
+          "minQ": "2427",
+          "maxPacketQ": "1434",
+          "maxDirectQ": "1942",
+          "interval": null
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 16,
+      "w": 13,
       "factory": 4,
       "kind": "prefix",
       "packet": 120,
@@ -5746,6 +6026,71 @@
           "interval": [
             "608",
             "1599"
+          ]
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 16,
+      "w": 13,
+      "factory": 4,
+      "kind": "bitonic10",
+      "packet": 120,
+      "saved": 8,
+      "ideal": {
+        "num": "140442669368021",
+        "den": "140737488355328",
+        "decimal": 0.9979051851020486
+      },
+      "packetLive": 5025,
+      "directLive": 168,
+      "packetT": 19928,
+      "directT": 512,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "22393022616537",
+            "den": "34359738368",
+            "decimal": 651.7227336454962
+          },
+          "minQ": "652",
+          "maxPacketQ": "1570",
+          "maxDirectQ": "1945",
+          "interval": [
+            "652",
+            "1570"
+          ]
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "1399",
+            "den": "2",
+            "decimal": 699.5
+          },
+          "minQ": "700",
+          "maxPacketQ": "1570",
+          "maxDirectQ": "1945",
+          "interval": [
+            "700",
+            "1570"
+          ]
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "4849",
+            "den": "8",
+            "decimal": 606.125
+          },
+          "minQ": "607",
+          "maxPacketQ": "1573",
+          "maxDirectQ": "1945",
+          "interval": [
+            "607",
+            "1573"
           ]
         }
       ]
@@ -5884,6 +6229,71 @@
       "r": 8,
       "N": 16,
       "w": 13,
+      "factory": 16,
+      "kind": "bitonic10",
+      "packet": 120,
+      "saved": 8,
+      "ideal": {
+        "num": "140442669368021",
+        "den": "140737488355328",
+        "decimal": 0.9979051851020486
+      },
+      "packetLive": 1367,
+      "directLive": 71,
+      "packetT": 19928,
+      "directT": 512,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "7034084889561",
+            "den": "34359738368",
+            "decimal": 204.71881404405576
+          },
+          "minQ": "205",
+          "maxPacketQ": "1603",
+          "maxDirectQ": "1946",
+          "interval": [
+            "205",
+            "1603"
+          ]
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "2005",
+            "den": "8",
+            "decimal": 250.625
+          },
+          "minQ": "251",
+          "maxPacketQ": "1603",
+          "maxDirectQ": "1946",
+          "interval": [
+            "251",
+            "1603"
+          ]
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "161",
+            "den": "1",
+            "decimal": 161
+          },
+          "minQ": "162",
+          "maxPacketQ": "1607",
+          "maxDirectQ": "1946",
+          "interval": [
+            "162",
+            "1607"
+          ]
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 16,
+      "w": 13,
       "factory": 1000000,
       "kind": "prefix",
       "packet": 120,
@@ -6011,6 +6421,71 @@
       ]
     },
     {
+      "r": 8,
+      "N": 16,
+      "w": 13,
+      "factory": 1000000,
+      "kind": "bitonic10",
+      "packet": 120,
+      "saved": 8,
+      "ideal": {
+        "num": "140442669368021",
+        "den": "140737488355328",
+        "decimal": 0.9979051851020486
+      },
+      "packetLive": 1152,
+      "directLive": 61,
+      "packetT": 19928,
+      "directT": 512,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "6153616593881",
+            "den": "34359738368",
+            "decimal": 179.09381404405576
+          },
+          "minQ": "180",
+          "maxPacketQ": "1605",
+          "maxDirectQ": "1946",
+          "interval": [
+            "180",
+            "1605"
+          ]
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "225",
+            "den": "1",
+            "decimal": 225
+          },
+          "minQ": "226",
+          "maxPacketQ": "1605",
+          "maxDirectQ": "1946",
+          "interval": [
+            "226",
+            "1605"
+          ]
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "1083",
+            "den": "8",
+            "decimal": 135.375
+          },
+          "minQ": "136",
+          "maxPacketQ": "1609",
+          "maxDirectQ": "1946",
+          "interval": [
+            "136",
+            "1609"
+          ]
+        }
+      ]
+    },
+    {
       "r": 16,
       "N": 16,
       "w": 13,
@@ -6117,6 +6592,62 @@
           },
           "minQ": "599",
           "maxPacketQ": "347",
+          "maxDirectQ": "490",
+          "interval": null
+        }
+      ]
+    },
+    {
+      "r": 16,
+      "N": 16,
+      "w": 13,
+      "factory": 1,
+      "kind": "bitonic10",
+      "packet": 224,
+      "saved": 32,
+      "ideal": {
+        "num": "140442669368021",
+        "den": "140737488355328",
+        "decimal": 0.9979051851020486
+      },
+      "packetLive": 36047,
+      "directLive": 1065,
+      "packetT": 36016,
+      "directT": 1024,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "153582481150937",
+            "den": "137438953472",
+            "decimal": 1117.4596231353426
+          },
+          "minQ": "1118",
+          "maxPacketQ": "271",
+          "maxDirectQ": "490",
+          "interval": null
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "36583",
+            "den": "32",
+            "decimal": 1143.21875
+          },
+          "minQ": "1144",
+          "maxPacketQ": "271",
+          "maxDirectQ": "490",
+          "interval": null
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "17475",
+            "den": "16",
+            "decimal": 1092.1875
+          },
+          "minQ": "1093",
+          "maxPacketQ": "276",
           "maxDirectQ": "490",
           "interval": null
         }
@@ -6256,6 +6787,71 @@
       "r": 16,
       "N": 16,
       "w": 13,
+      "factory": 4,
+      "kind": "bitonic10",
+      "packet": 224,
+      "saved": 32,
+      "ideal": {
+        "num": "140442669368021",
+        "den": "140737488355328",
+        "decimal": 0.9979051851020486
+      },
+      "packetLive": 9047,
+      "directLive": 324,
+      "packetT": 36016,
+      "directT": 1024,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "38894286967769",
+            "den": "137438953472",
+            "decimal": 282.99318341137405
+          },
+          "minQ": "283",
+          "maxPacketQ": "396",
+          "maxDirectQ": "493",
+          "interval": [
+            "283",
+            "396"
+          ]
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "4719",
+            "den": "16",
+            "decimal": 294.9375
+          },
+          "minQ": "295",
+          "maxPacketQ": "396",
+          "maxDirectQ": "493",
+          "interval": [
+            "295",
+            "396"
+          ]
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "8691",
+            "den": "32",
+            "decimal": 271.59375
+          },
+          "minQ": "272",
+          "maxPacketQ": "398",
+          "maxDirectQ": "493",
+          "interval": [
+            "272",
+            "398"
+          ]
+        }
+      ]
+    },
+    {
+      "r": 16,
+      "N": 16,
+      "w": 13,
       "factory": 16,
       "kind": "prefix",
       "packet": 224,
@@ -6378,6 +6974,71 @@
           "interval": [
             "139",
             "432"
+          ]
+        }
+      ]
+    },
+    {
+      "r": 16,
+      "N": 16,
+      "w": 13,
+      "factory": 16,
+      "kind": "bitonic10",
+      "packet": 224,
+      "saved": 32,
+      "ideal": {
+        "num": "140442669368021",
+        "den": "140737488355328",
+        "decimal": 0.9979051851020486
+      },
+      "packetLive": 2364,
+      "directLive": 130,
+      "packetT": 36016,
+      "directT": 1024,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "10959684998105",
+            "den": "137438953472",
+            "decimal": 79.74220351101394
+          },
+          "minQ": "80",
+          "maxPacketQ": "426",
+          "maxDirectQ": "494",
+          "interval": [
+            "80",
+            "426"
+          ]
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "2919",
+            "den": "32",
+            "decimal": 91.21875
+          },
+          "minQ": "92",
+          "maxPacketQ": "426",
+          "maxDirectQ": "494",
+          "interval": [
+            "92",
+            "426"
+          ]
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "1101",
+            "den": "16",
+            "decimal": 68.8125
+          },
+          "minQ": "69",
+          "maxPacketQ": "428",
+          "maxDirectQ": "494",
+          "interval": [
+            "69",
+            "428"
           ]
         }
       ]
@@ -6514,6 +7175,71 @@
     },
     {
       "r": 16,
+      "N": 16,
+      "w": 13,
+      "factory": 1000000,
+      "kind": "bitonic10",
+      "packet": 224,
+      "saved": 32,
+      "ideal": {
+        "num": "140442669368021",
+        "den": "140737488355328",
+        "decimal": 0.9979051851020486
+      },
+      "packetLive": 1256,
+      "directLive": 109,
+      "packetT": 36016,
+      "directT": 1024,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "6291055547353",
+            "den": "137438953472",
+            "decimal": 45.77345351101394
+          },
+          "minQ": "46",
+          "maxPacketQ": "431",
+          "maxDirectQ": "494",
+          "interval": [
+            "46",
+            "431"
+          ]
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "229",
+            "den": "4",
+            "decimal": 57.25
+          },
+          "minQ": "58",
+          "maxPacketQ": "431",
+          "maxDirectQ": "494",
+          "interval": [
+            "58",
+            "431"
+          ]
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "1115",
+            "den": "32",
+            "decimal": 34.84375
+          },
+          "minQ": "35",
+          "maxPacketQ": "433",
+          "maxDirectQ": "494",
+          "interval": [
+            "35",
+            "433"
+          ]
+        }
+      ]
+    },
+    {
+      "r": 16,
       "N": 32,
       "w": 24,
       "factory": 1,
@@ -6628,6 +7354,62 @@
       "r": 16,
       "N": 32,
       "w": 24,
+      "factory": 1,
+      "kind": "bitonic10",
+      "packet": 416,
+      "saved": 96,
+      "ideal": {
+        "num": "39572395175295163302763735565",
+        "den": "39614081257132168796771975168",
+        "decimal": 0.9989476953519022
+      },
+      "packetLive": 106399,
+      "directLive": 2089,
+      "packetT": 106368,
+      "directT": 2048,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "1955408164784432311056953",
+            "den": "1770887431076116955136",
+            "decimal": 1104.1967606016535
+          },
+          "minQ": "1105",
+          "maxPacketQ": "-158",
+          "maxDirectQ": "118",
+          "interval": null
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "107807",
+            "den": "96",
+            "decimal": 1122.9895833333333
+          },
+          "minQ": "1123",
+          "maxPacketQ": "-158",
+          "maxDirectQ": "118",
+          "interval": null
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "17369",
+            "den": "16",
+            "decimal": 1085.5625
+          },
+          "minQ": "1086",
+          "maxPacketQ": "-152",
+          "maxDirectQ": "118",
+          "interval": null
+        }
+      ]
+    },
+    {
+      "r": 16,
+      "N": 32,
+      "w": 24,
       "factory": 4,
       "kind": "prefix",
       "packet": 416,
@@ -6731,6 +7513,62 @@
           },
           "minQ": "210",
           "maxPacketQ": "78",
+          "maxDirectQ": "121",
+          "interval": null
+        }
+      ]
+    },
+    {
+      "r": 16,
+      "N": 32,
+      "w": 24,
+      "factory": 4,
+      "kind": "bitonic10",
+      "packet": 416,
+      "saved": 96,
+      "ideal": {
+        "num": "39572395175295163302763735565",
+        "den": "39614081257132168796771975168",
+        "decimal": 0.9989476953519022
+      },
+      "packetLive": 26635,
+      "directLive": 580,
+      "packetT": 106368,
+      "directT": 2048,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "489163327005721061112377",
+            "den": "1770887431076116955136",
+            "decimal": 276.22496970825
+          },
+          "minQ": "277",
+          "maxPacketQ": "52",
+          "maxDirectQ": "121",
+          "interval": null
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "13547",
+            "den": "48",
+            "decimal": 282.2291666666667
+          },
+          "minQ": "283",
+          "maxPacketQ": "52",
+          "maxDirectQ": "121",
+          "interval": null
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "8653",
+            "den": "32",
+            "decimal": 270.40625
+          },
+          "minQ": "271",
+          "maxPacketQ": "54",
           "maxDirectQ": "121",
           "interval": null
         }
@@ -6861,6 +7699,71 @@
       "r": 16,
       "N": 32,
       "w": 24,
+      "factory": 16,
+      "kind": "bitonic10",
+      "packet": 416,
+      "saved": 96,
+      "ideal": {
+        "num": "39572395175295163302763735565",
+        "den": "39614081257132168796771975168",
+        "decimal": 0.9989476953519022
+      },
+      "packetLive": 6715,
+      "directLive": 210,
+      "packetT": 106368,
+      "directT": 2048,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "42258399170222754414099",
+            "den": "590295810358705651712",
+            "decimal": 71.58851279080491
+          },
+          "minQ": "72",
+          "maxPacketQ": "103",
+          "maxDirectQ": "122",
+          "interval": [
+            "72",
+            "103"
+          ]
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "3677",
+            "den": "48",
+            "decimal": 76.60416666666667
+          },
+          "minQ": "77",
+          "maxPacketQ": "103",
+          "maxDirectQ": "122",
+          "interval": [
+            "77",
+            "103"
+          ]
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "6409",
+            "den": "96",
+            "decimal": 66.76041666666667
+          },
+          "minQ": "67",
+          "maxPacketQ": "105",
+          "maxDirectQ": "122",
+          "interval": [
+            "67",
+            "105"
+          ]
+        }
+      ]
+    },
+    {
+      "r": 16,
+      "N": 32,
+      "w": 24,
       "factory": 1000000,
       "kind": "prefix",
       "packet": 416,
@@ -6979,6 +7882,71 @@
       ]
     },
     {
+      "r": 16,
+      "N": 32,
+      "w": 24,
+      "factory": 1000000,
+      "kind": "bitonic10",
+      "packet": 416,
+      "saved": 96,
+      "ideal": {
+        "num": "39572395175295163302763735565",
+        "den": "39614081257132168796771975168",
+        "decimal": 0.9989476953519022
+      },
+      "packetLive": 1784,
+      "directLive": 109,
+      "packetT": 106368,
+      "directT": 2048,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "12546830454679982882323",
+            "den": "590295810358705651712",
+            "decimal": 21.2551575574552
+          },
+          "minQ": "22",
+          "maxPacketQ": "116",
+          "maxDirectQ": "122",
+          "interval": [
+            "22",
+            "116"
+          ]
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "105",
+            "den": "4",
+            "decimal": 26.25
+          },
+          "minQ": "27",
+          "maxPacketQ": "116",
+          "maxDirectQ": "122",
+          "interval": [
+            "27",
+            "116"
+          ]
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "1579",
+            "den": "96",
+            "decimal": 16.447916666666668
+          },
+          "minQ": "17",
+          "maxPacketQ": "118",
+          "maxDirectQ": "122",
+          "interval": [
+            "17",
+            "118"
+          ]
+        }
+      ]
+    },
+    {
       "r": 8,
       "N": 32,
       "w": 24,
@@ -7085,6 +8053,62 @@
           },
           "minQ": "1028",
           "maxPacketQ": "285",
+          "maxDirectQ": "480",
+          "interval": null
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 32,
+      "w": 24,
+      "factory": 1,
+      "kind": "bitonic10",
+      "packet": 224,
+      "saved": 32,
+      "ideal": {
+        "num": "39572395175295163302763735565",
+        "den": "39614081257132168796771975168",
+        "decimal": 0.9989476953519022
+      },
+      "packetLive": 58975,
+      "directLive": 1051,
+      "packetT": 58944,
+      "directT": 1024,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "1100918085802058461100601",
+            "den": "590295810358705651712",
+            "decimal": 1865.0277818049606
+          },
+          "minQ": "1866",
+          "maxPacketQ": "139",
+          "maxDirectQ": "480",
+          "interval": null
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "61485",
+            "den": "32",
+            "decimal": 1921.40625
+          },
+          "minQ": "1922",
+          "maxPacketQ": "139",
+          "maxDirectQ": "480",
+          "interval": null
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "14473",
+            "den": "8",
+            "decimal": 1809.125
+          },
+          "minQ": "1810",
+          "maxPacketQ": "149",
           "maxDirectQ": "480",
           "interval": null
         }
@@ -7206,6 +8230,62 @@
           },
           "minQ": "440",
           "maxPacketQ": "420",
+          "maxDirectQ": "483",
+          "interval": null
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 32,
+      "w": 24,
+      "factory": 4,
+      "kind": "bitonic10",
+      "packet": 224,
+      "saved": 32,
+      "ideal": {
+        "num": "39572395175295163302763735565",
+        "den": "39614081257132168796771975168",
+        "decimal": 0.9989476953519022
+      },
+      "packetLive": 14779,
+      "directLive": 297,
+      "packetT": 58944,
+      "directT": 1024,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "276859749461397831563833",
+            "den": "590295810358705651712",
+            "decimal": 469.01865912475
+          },
+          "minQ": "470",
+          "maxPacketQ": "389",
+          "maxDirectQ": "483",
+          "interval": null
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "15585",
+            "den": "32",
+            "decimal": 487.03125
+          },
+          "minQ": "488",
+          "maxPacketQ": "389",
+          "maxDirectQ": "483",
+          "interval": null
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "7225",
+            "den": "16",
+            "decimal": 451.5625
+          },
+          "minQ": "452",
+          "maxPacketQ": "392",
           "maxDirectQ": "483",
           "interval": null
         }
@@ -7345,6 +8425,71 @@
       "r": 8,
       "N": 32,
       "w": 24,
+      "factory": 16,
+      "kind": "bitonic10",
+      "packet": 224,
+      "saved": 32,
+      "ideal": {
+        "num": "39572395175295163302763735565",
+        "den": "39614081257132168796771975168",
+        "decimal": 0.9989476953519022
+      },
+      "packetLive": 3737,
+      "directLive": 112,
+      "packetT": 58944,
+      "directT": 1024,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "74829166199102165891641",
+            "den": "590295810358705651712",
+            "decimal": 126.76553837241475
+          },
+          "minQ": "127",
+          "maxPacketQ": "450",
+          "maxDirectQ": "484",
+          "interval": [
+            "127",
+            "450"
+          ]
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "2269",
+            "den": "16",
+            "decimal": 141.8125
+          },
+          "minQ": "142",
+          "maxPacketQ": "450",
+          "maxDirectQ": "484",
+          "interval": [
+            "142",
+            "450"
+          ]
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "3593",
+            "den": "32",
+            "decimal": 112.28125
+          },
+          "minQ": "113",
+          "maxPacketQ": "453",
+          "maxDirectQ": "484",
+          "interval": [
+            "113",
+            "453"
+          ]
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 32,
+      "w": 24,
       "factory": 1000000,
       "kind": "prefix",
       "packet": 224,
@@ -7473,6 +8618,71 @@
     },
     {
       "r": 8,
+      "N": 32,
+      "w": 24,
+      "factory": 1000000,
+      "kind": "bitonic10",
+      "packet": 224,
+      "saved": 32,
+      "ideal": {
+        "num": "39572395175295163302763735565",
+        "den": "39614081257132168796771975168",
+        "decimal": 0.9989476953519022
+      },
+      "packetLive": 1680,
+      "directLive": 61,
+      "packetT": 58944,
+      "directT": 1024,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "37788065316629625059897",
+            "den": "590295810358705651712",
+            "decimal": 64.01547267236559
+          },
+          "minQ": "65",
+          "maxPacketQ": "461",
+          "maxDirectQ": "484",
+          "interval": [
+            "65",
+            "461"
+          ]
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "79",
+            "den": "1",
+            "decimal": 79
+          },
+          "minQ": "80",
+          "maxPacketQ": "461",
+          "maxDirectQ": "484",
+          "interval": [
+            "80",
+            "461"
+          ]
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "1587",
+            "den": "32",
+            "decimal": 49.59375
+          },
+          "minQ": "50",
+          "maxPacketQ": "464",
+          "maxDirectQ": "484",
+          "interval": [
+            "50",
+            "464"
+          ]
+        }
+      ]
+    },
+    {
+      "r": 8,
       "N": 64,
       "w": 42,
       "factory": 1,
@@ -7578,6 +8788,62 @@
           },
           "minQ": "822",
           "maxPacketQ": "-264",
+          "maxDirectQ": "115",
+          "interval": null
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
+      "factory": 1,
+      "kind": "bitonic10",
+      "packet": 400,
+      "saved": 112,
+      "ideal": {
+        "num": "3125714268313985195517531826018937403158530420529044976123",
+        "den": "3138550867693340381917894711603833208051177722232017256448",
+        "decimal": 0.9959100234724603
+      },
+      "packetLive": 163663,
+      "directLive": 2075,
+      "packetT": 163632,
+      "directT": 2048,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "8034868759207811283848090153359606350742295",
+            "den": "5444517870735015415413993718908291383296",
+            "decimal": 1475.7723181323852
+          },
+          "minQ": "1476",
+          "maxPacketQ": "-513",
+          "maxDirectQ": "116",
+          "interval": null
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "24155",
+            "den": "16",
+            "decimal": 1509.6875
+          },
+          "minQ": "1510",
+          "maxPacketQ": "-513",
+          "maxDirectQ": "116",
+          "interval": null
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "5767",
+            "den": "4",
+            "decimal": 1441.75
+          },
+          "minQ": "1442",
+          "maxPacketQ": "-500",
           "maxDirectQ": "115",
           "interval": null
         }
@@ -7699,6 +8965,62 @@
       "r": 8,
       "N": 64,
       "w": 42,
+      "factory": 4,
+      "kind": "bitonic10",
+      "packet": 400,
+      "saved": 112,
+      "ideal": {
+        "num": "3125714268313985195517531826018937403158530420529044976123",
+        "den": "3138550867693340381917894711603833208051177722232017256448",
+        "decimal": 0.9959100234724603
+      },
+      "packetLive": 40951,
+      "directLive": 553,
+      "packetT": 163632,
+      "directT": 2048,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "14035264422754882904503605567797019828426145",
+            "den": "38111625095145107907897956032358039683072",
+            "decimal": 368.26727770637046
+          },
+          "minQ": "369",
+          "maxPacketQ": "-81",
+          "maxDirectQ": "118",
+          "interval": null
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "6031",
+            "den": "16",
+            "decimal": 376.9375
+          },
+          "minQ": "377",
+          "maxPacketQ": "-81",
+          "maxDirectQ": "118",
+          "interval": null
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "20143",
+            "den": "56",
+            "decimal": 359.69642857142856
+          },
+          "minQ": "360",
+          "maxPacketQ": "-78",
+          "maxDirectQ": "118",
+          "interval": null
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
       "factory": 16,
       "kind": "prefix",
       "packet": 400,
@@ -7802,6 +9124,62 @@
           },
           "minQ": "258",
           "maxPacketQ": "2",
+          "maxDirectQ": "119",
+          "interval": null
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
+      "factory": 16,
+      "kind": "bitonic10",
+      "packet": 400,
+      "saved": 112,
+      "ideal": {
+        "num": "3125714268313985195517531826018937403158530420529044976123",
+        "den": "3138550867693340381917894711603833208051177722232017256448",
+        "decimal": 0.9959100234724603
+      },
+      "packetLive": 10282,
+      "directLive": 170,
+      "packetT": 163632,
+      "directT": 2048,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "3604421990661534854196880459964732919125409",
+            "den": "38111625095145107907897956032358039683072",
+            "decimal": 94.57539482147898
+          },
+          "minQ": "95",
+          "maxPacketQ": "25",
+          "maxDirectQ": "119",
+          "interval": null
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "11199",
+            "den": "112",
+            "decimal": 99.99107142857143
+          },
+          "minQ": "100",
+          "maxPacketQ": "25",
+          "maxDirectQ": "119",
+          "interval": null
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "625",
+            "den": "7",
+            "decimal": 89.28571428571429
+          },
+          "minQ": "90",
+          "maxPacketQ": "27",
           "maxDirectQ": "119",
           "interval": null
         }
@@ -7916,6 +9294,71 @@
           "maxPacketQ": "6",
           "maxDirectQ": "119",
           "interval": null
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
+      "factory": 1000000,
+      "kind": "bitonic10",
+      "packet": 400,
+      "saved": 112,
+      "ideal": {
+        "num": "3125714268313985195517531826018937403158530420529044976123",
+        "den": "3138550867693340381917894711603833208051177722232017256448",
+        "decimal": 0.9959100234724603
+      },
+      "packetLive": 2316,
+      "directLive": 61,
+      "packetT": 163632,
+      "directT": 2048,
+      "intervals": [
+        {
+          "mode": "onlineExpected",
+          "threshold": {
+            "num": "925015069425091025236363793139412506383777",
+            "den": "38111625095145107907897956032358039683072",
+            "decimal": 24.27120510122055
+          },
+          "minQ": "25",
+          "maxPacketQ": "52",
+          "maxDirectQ": "119",
+          "interval": [
+            "25",
+            "52"
+          ]
+        },
+        {
+          "mode": "onlineWorst",
+          "threshold": {
+            "num": "827",
+            "den": "28",
+            "decimal": 29.535714285714285
+          },
+          "minQ": "30",
+          "maxPacketQ": "52",
+          "maxDirectQ": "119",
+          "interval": [
+            "30",
+            "52"
+          ]
+        },
+        {
+          "mode": "offlineLive",
+          "threshold": {
+            "num": "2143",
+            "den": "112",
+            "decimal": 19.133928571428573
+          },
+          "minQ": "20",
+          "maxPacketQ": "54",
+          "maxDirectQ": "119",
+          "interval": [
+            "20",
+            "54"
+          ]
         }
       ]
     }

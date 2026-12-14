@@ -377,9 +377,11 @@ function CCG11(B,D){
       for(const factory of [1,4,16,1000000]){
         const contract={factory,tCycle:1,cCycle:1,mCycle:5,feedback:3};
         const d=costs(Q,contract);
-        for(const candidate of [P,streamP]){
+        // Matched comparison: the original CCG-10 packet is scheduled
+        // under the same cap, against the same strengthened direct control.
+        for(const [kind,candidate] of [["prefix",P],["stream",streamP],["bitonic10",old]]){
           const p=costs(candidate,contract),z=frontier(candidate,Q,p,d,2,contract);
-          network.push({r,N,w,factory,kind:candidate.correctionKind,packet:candidate.codeLen,saved:r*N-candidate.codeLen,ideal:D.retry(candidate,2).fidelity,packetLive:p.liveDepth,directLive:d.liveDepth,packetT:p.liveT,directT:d.liveT,intervals:z});
+          network.push({r,N,w,factory,kind,packet:candidate.codeLen,saved:r*N-candidate.codeLen,ideal:D.retry(candidate,2).fidelity,packetLive:p.liveDepth,directLive:d.liveDepth,packetT:p.liveT,directT:d.liveT,intervals:z});
         }
       }
     }
