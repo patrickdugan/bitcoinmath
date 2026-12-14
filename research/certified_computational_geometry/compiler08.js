@@ -321,8 +321,8 @@ function CCG08(){
   const extract=(x,ids)=>ids.reduce((s,b,i)=>s+(has(x,b)?bi(i):0n),0n);
   const mask=ids=>ids.reduce((s,b)=>s|bi(b),0n);
   const norm=s=>[...s.values()].reduce((a,b)=>a+b*b,0);
-  function simulate(M,terms,exact=false,angleBits=null,lookup=false){
-    const {r,N,l}=M,codeLen=exact?r*N:l,stages=exact?direct(M):compress(M,lookup).stages;
+  function simulate(M,terms,exact=false,angleBits=null,lookup=false,override=null){
+    const {r,N,l}=M,codeLen=override?override.codeLen:exact?r*N:l,stages=override?override.stages:exact?direct(M):compress(M,lookup).stages;
     const A=alloc(),p=A.a("p",r*N),q=A.a("q",r*N),F=A.a("F",N),code=A.a("code",codeLen),ref=A.a("ref",3),keep=mask([...p,...q,...F,...ref]),codeMask=mask(code);
     const init=new Map(),target=new Map();
     let termMass=0,gSum=0;
@@ -397,7 +397,7 @@ function CCG08(){
     }
     check(branches.size===2**codeLen,"measurement outcomes");
     check(Math.abs(mass-1)<1e-10&&garbage<1e-10&&maxBranchDeviation<1e-10,"channel mass/garbage/erasure");
-    const expected=exact?1:gSum*gSum;
+    const expected=override?override.expected:exact?1:gSum*gSum;
     if(angleBits===null)check(Math.abs(fidelity-expected)<1e-10,"coherent fidelity");
     else check(Math.abs(fidelity-expected)<=rotationErrorBound+1e-10,"angle error contract");
     return{fidelity,expected,mass,garbage,maxBranchDeviation,branches:branches.size,peakTerms,rotationErrorBound,angleBits};
@@ -442,7 +442,10 @@ function CCG08(){
   return{runAll,emit,model,compress,direct,stats,totals,encTest,simulate};
 }
 // CLI
+module.exports=CCG08;
+if(require.main===module){
 const api=CCG08();
 const args=process.argv.slice(2);
 const result=args[0]==="--emit"||args[0]==="--emit-serial"?api.emit(...args.slice(1).map(Number),args[0]==="--emit"):api.runAll();
 console.log(JSON.stringify(result,(_,v)=>typeof v==="bigint"?String(v):v,2));
+}
