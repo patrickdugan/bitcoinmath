@@ -37,3 +37,20 @@ Cycle/EDF counts include fallback work. State hits include intra-query recursion
 ## Disposition
 
 The full scalar-prefix kernel, normalized suffix reuse and independent-window selection are exact for the stated generic integer contract. Full joint search retains exponential task dependence; the unbounded cache is a potential memory tradeoff. The experiments are synthetic. No full-size inherited correction run, physical calibration, hardware, coherent execution, Lean formalization or independent human review was performed. CCG-14 coherent status remains 28/33. Consolidate the lane and explicitly register the remaining gaps rather than adding unbounded heuristic variants.
+
+
+## Exploratory integrated timing
+
+The separate [timing samples](joint18k_timing.json) contain three warmed full-grid repetitions of summed search-call millisecond times. Reference oracle and bounded reruns are excluded, but search assertion/replay work is included. The mode order is fixed; CPU details, V8 version and host load were unavailable. The medians in milliseconds are:
+
+| Mode | Median ms |
+|---|---:|
+| eager_cycle | 909 |
+| eager_local | 1052 |
+| eager_shared | 802 |
+| lazy_cycle | 895 |
+| lazy_local | 1017 |
+| lazy_shared | 855 |
+| lazy_prefix_shared | 830 |
+
+The shared backend reduces resource-lazy main block transitions from 111159 to 44294 relative to local blocks, and the measured median from 1017 to 855 ms. The original resource-lazy cycle median is 895 ms; the shared eager median is lowest on this small grid (802 ms). Local blocks alone are slower than cycle DP in this integrated workload despite kernel gains at larger periods. These are exploratory observations, not a universal speedup claim or a memory measurement.

@@ -117,3 +117,25 @@ CCG-14 completes 224 registered schedule rows; 28 of 33 planned coherent fixture
 [Fixed magic-order scheduling and correction-stage retiming](CCG17.md)
 
 `retime17.js` derives earliest gate schedules for prescribed magic orders, then checks matched correction-phase changes with the inherited finite-bank, clean-scratch and exact disposal solvers. All previously blocked positive phases are feasible with individual retiming and unchanged original-order completion times. The finite timing registry is distinct from unrestricted joint cost optimization. See `handoff17.json` and the two full retiming receipts. No hardware or new coherent verification is claimed.
+
+
+## CCG-18: generic joint calendar scheduling (closed)
+
+The CCG-18 sequence is complete at the generic deterministic synthetic-calendar level. The earlier concrete correction registry is unchanged. For the scope, negative results and open gates, read [CCG-18L closeout and repository audit](CCG18L.md).
+
+| Stage | Research result |
+|---|---|
+| [CCG-18A](CCG18A.md) | Exact calendar state and deliberate-wait counterexamples |
+| [CCG-18B](CCG18B.md) | Certified surplus and progress dominance |
+| [CCG-18C](CCG18C.md) | Window-envelope certified best-first search |
+| [CCG-18D](CCG18D.md) | Exact Hall/EDF independent-window relaxation |
+| [CCG-18E](CCG18E.md) | Port-aware redundancy and selective relaxation |
+| [CCG-18F](CCG18F.md) | Lazy lower-bound refinement |
+| [CCG-18G](CCG18G.md) | Linear-time resource feasibility and holding lower bound |
+| [CCG-18H](CCG18H.md) | Exact activation budgets and priced production |
+| [CCG-18I](CCG18I.md) | Production-opportunity compression |
+| [CCG-18J](CCG18J.md) | Exact full-cost block operator and stock prefix minima |
+| [CCG-18K](CCG18K.md) | Integrated full-cost backend and shared normalized suffixes |
+| [CCG-18L](CCG18L.md) | Closeout and repository audit |
+
+Run `node verify18.js` to replay the eleven deterministic A–K receipts from the [pinned manifest](ccg18_manifest.json), or `node verify18.js --hash-only --static` for blob and static checks. The closeout's remote V8 replay is 11/11; standalone Node on an actual checkout remains unverified. The CCG manuscripts are research proofs, not kernel-verified Lean exports. The CCG-14 coherent regression remains 28/33, and unrestricted inherited joint scheduling and physical validation remain open.

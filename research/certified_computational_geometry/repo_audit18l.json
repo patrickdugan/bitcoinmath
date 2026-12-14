@@ -1,0 +1,93 @@
+{
+  "status": "CCG18L_CLOSED_GENERIC_RESEARCH_WITH_EXPLICIT_OPEN_GATES",
+  "auditedHead": "5af0307b5f3400dd87b4bd74a2002a724609c0bc",
+  "baseMain": "e66a17a019afe5dfe59047da033f276005e73301",
+  "treeAudit": {
+    "headComplete": true,
+    "baseComplete": true,
+    "headFiles": 2008,
+    "baseFiles": 1852,
+    "headBytes": 448070648,
+    "baseBytes": 442014326,
+    "delta": 156,
+    "added": 156,
+    "modified": 0,
+    "deleted": 0,
+    "outsideCCG": 0,
+    "prListAgrees": true,
+    "laneFiles": 156,
+    "laneBytes": 6056322,
+    "laneExt": {
+      "md": 30,
+      "js": 37,
+      "json": 89
+    },
+    "leanFiles": 967,
+    "leanToolchains": 15,
+    "lakeFiles": 15,
+    "workflowFiles": 0,
+    "agentsFiles": 0
+  },
+  "staticAudit": {
+    "laneJavaScriptSyntaxV8": {
+      "checked": 37,
+      "failed": 0
+    },
+    "literalRelativeRequireReferences": {
+      "checked": 52,
+      "missing": 0
+    },
+    "markdown": {
+      "documents": 34,
+      "relativeLinkOccurrences": 127,
+      "missing": 0,
+      "scope": "four root control docs plus all 30 CCG docs; path existence only, not anchors or external links"
+    },
+    "json": "11 deterministic CCG18 receipts parsed/replayed plus four earlier handoff records read; other archived JSON not comprehensively parsed"
+  },
+  "reproduction": {
+    "subletters": "A-K",
+    "remoteReceiptByteIdentical": 11,
+    "manifestCommit": "5af0307b5f3400dd87b4bd74a2002a724609c0bc",
+    "localNode": "v22.16.0",
+    "localVerifierBlob": "dc6ebe3048d9c7fa758a0a708e3927090701c466",
+    "localVerifierMock": {
+      "positive": true,
+      "hashOnly": true,
+      "static": true,
+      "tamperRejected": true
+    },
+    "standaloneRepositoryNode": "BLOCKED: git ls-remote failed Could not resolve host: github.com (exit 128)",
+    "lean": "lean and lake not installed; no build or kernel replay",
+    "ci": "no .github/workflows in audited tree; no successful CI claim"
+  },
+  "coherent": {
+    "completed": 28,
+    "planned": 33,
+    "outstandingCases": [
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "newTests": 0,
+    "source": "handoff14.json; archived prior execution limit"
+  },
+  "qualification": {
+    "genericSyntheticScheduling": "PASS",
+    "unrestrictedInheritedCorrectionOptimum": "OPEN",
+    "physicalHardware": "UNTESTED",
+    "leanFormalization": "OPEN",
+    "independentHumanReview": "OPEN",
+    "productionReadiness": "UNQUALIFIED"
+  },
+  "limitations": [
+    "tree/metadata and lane-level static/replay audit, not exhaustive audit of every repository source, proof, secret, license or dependency",
+    "historical receipt replay is not independent theorem formalization",
+    "cache memory unbounded; JS Number and bitwise masks constrain inputs",
+    "no live queue serialization or nonzero finite-gap validation",
+    "timing host and model scope limited"
+  ],
+  "disposition": "freeze CCG-18 research sequence after integration; preserve draft PR and explicit gates; no merge"
+}
