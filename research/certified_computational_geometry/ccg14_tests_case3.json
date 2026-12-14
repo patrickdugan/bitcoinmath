@@ -1,0 +1,38 @@
+{
+  "status": "CCG14_TESTS_PASS",
+  "group": "large",
+  "caseIndex": 3,
+  "banks": {
+    "cases": 3456,
+    "colorCases": 81
+  },
+  "channels": [
+    {
+      "r": 2,
+      "N": 3,
+      "w": 2,
+      "measured": true,
+      "kind": "prefix",
+      "pattern": 1,
+      "fallback": false,
+      "branches": 128,
+      "fidelity": 0.8750000000000001,
+      "expected": 0.875,
+      "mass": 0.9999999999999999,
+      "garbage": 0,
+      "branchError": 1.734723475976807e-18,
+      "local": 520,
+      "measureErr": 1.4210854715202004e-14,
+      "policy": "critical",
+      "originalWidth": 42,
+      "reusedWidth": 42,
+      "bankAudited": true
+    }
+  ],
+  "counts": {
+    "channels": 1,
+    "localOutcomes": 520,
+    "bankChecks": 3456,
+    "intervalChecks": 81
+  }
+}

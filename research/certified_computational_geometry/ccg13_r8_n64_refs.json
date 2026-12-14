@@ -1,0 +1,529 @@
+{
+  "status": "CCG13_RESOURCE_PASS",
+  "r": 8,
+  "N": 64,
+  "w": 42,
+  "part": "refs",
+  "rows": [
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
+      "packet": 400,
+      "label": "ccg11-prefix",
+      "spec": null,
+      "metrics": null,
+      "records": 0,
+      "resources": [
+        {
+          "contract": "four",
+          "order": "critical-tail",
+          "originalDepth": 21517,
+          "depth": 21046,
+          "T": 80632,
+          "total": 263460,
+          "measurements": 2446,
+          "A": 1686,
+          "B": 5909,
+          "slots": 61297267,
+          "directDepth": 531,
+          "directOriginalDepth": 553,
+          "intervals": [
+            {
+              "mode": "onlineExpected",
+              "threshold": {
+                "num": "7269430121265863435461328248231172480046497",
+                "den": "38111625095145107907897956032358039683072",
+                "decimal": 190.7404919920848
+              },
+              "minQ": "191",
+              "maxPacketQ": "-29",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "onlineWorst",
+              "threshold": {
+                "num": "11167",
+                "den": "56",
+                "decimal": 199.41071428571428
+              },
+              "minQ": "200",
+              "maxPacketQ": "-29",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "offlineLive",
+              "threshold": {
+                "num": "20403",
+                "den": "112",
+                "decimal": 182.16964285714286
+              },
+              "minQ": "183",
+              "maxPacketQ": "-26",
+              "maxDirectQ": "118",
+              "interval": null
+            }
+          ]
+        },
+        {
+          "contract": "sixteen",
+          "order": "critical-tail",
+          "originalDepth": 9868,
+          "depth": 8939,
+          "T": 80632,
+          "total": 263460,
+          "measurements": 2446,
+          "A": 1686,
+          "B": 5909,
+          "slots": 27986387,
+          "directDepth": 147,
+          "directOriginalDepth": 170,
+          "intervals": [
+            {
+              "mode": "onlineExpected",
+              "threshold": {
+                "num": "3155249266325896082425225978154798880003489",
+                "den": "38111625095145107907897956032358039683072",
+                "decimal": 82.78968053576469
+              },
+              "minQ": "83",
+              "maxPacketQ": "29",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "onlineWorst",
+              "threshold": {
+                "num": "9879",
+                "den": "112",
+                "decimal": 88.20535714285714
+              },
+              "minQ": "89",
+              "maxPacketQ": "29",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "offlineLive",
+              "threshold": {
+                "num": "155",
+                "den": "2",
+                "decimal": 77.5
+              },
+              "minQ": "78",
+              "maxPacketQ": "31",
+              "maxDirectQ": "119",
+              "interval": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
+      "packet": 400,
+      "label": "ccg11-stream",
+      "spec": null,
+      "metrics": null,
+      "records": 0,
+      "resources": [
+        {
+          "contract": "four",
+          "order": "critical-tail",
+          "originalDepth": 39589,
+          "depth": 39210,
+          "T": 83500,
+          "total": 268634,
+          "measurements": 3163,
+          "A": 1686,
+          "B": 2009,
+          "slots": 68684263,
+          "directDepth": 531,
+          "directOriginalDepth": 553,
+          "intervals": [
+            {
+              "mode": "onlineExpected",
+              "threshold": {
+                "num": "13450319034017789685810064617621810272933281",
+                "den": "38111625095145107907897956032358039683072",
+                "decimal": 352.9190634206562
+              },
+              "minQ": "353",
+              "maxPacketQ": "-42",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "onlineWorst",
+              "threshold": {
+                "num": "20249",
+                "den": "56",
+                "decimal": 361.5892857142857
+              },
+              "minQ": "362",
+              "maxPacketQ": "-42",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "offlineLive",
+              "threshold": {
+                "num": "38567",
+                "den": "112",
+                "decimal": 344.3482142857143
+              },
+              "minQ": "345",
+              "maxPacketQ": "-39",
+              "maxDirectQ": "118",
+              "interval": null
+            }
+          ]
+        },
+        {
+          "contract": "sixteen",
+          "order": "critical-tail",
+          "originalDepth": 29100,
+          "depth": 28171,
+          "T": 83500,
+          "total": 268634,
+          "measurements": 3163,
+          "A": 1686,
+          "B": 2009,
+          "slots": 42231011,
+          "directDepth": 147,
+          "directOriginalDepth": 170,
+          "intervals": [
+            {
+              "mode": "onlineExpected",
+              "threshold": {
+                "num": "9699559746949384611752846428282565122725281",
+                "den": "38111625095145107907897956032358039683072",
+                "decimal": 254.50396625005038
+              },
+              "minQ": "255",
+              "maxPacketQ": "4",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "onlineWorst",
+              "threshold": {
+                "num": "29111",
+                "den": "112",
+                "decimal": 259.91964285714283
+              },
+              "minQ": "260",
+              "maxPacketQ": "4",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "offlineLive",
+              "threshold": {
+                "num": "3489",
+                "den": "14",
+                "decimal": 249.21428571428572
+              },
+              "minQ": "250",
+              "maxPacketQ": "6",
+              "maxDirectQ": "119",
+              "interval": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
+      "packet": 400,
+      "label": "ccg12-half",
+      "spec": null,
+      "metrics": [
+        {
+          "party": "B",
+          "variableWordSwaps": 543,
+          "recordedWords": 271,
+          "recordedBitSwaps": 2168,
+          "unrecordedBitSwaps": 2176,
+          "constantBitSwaps": 0,
+          "logSlots": 2168,
+          "maskNodes": 1033,
+          "maskAnds": 350,
+          "localMeasurements": 2518
+        },
+        {
+          "party": "A",
+          "variableWordSwaps": 543,
+          "recordedWords": 271,
+          "recordedBitSwaps": 2168,
+          "unrecordedBitSwaps": 2176,
+          "constantBitSwaps": 0,
+          "logSlots": 2168,
+          "maskNodes": 774,
+          "maskAnds": 270,
+          "localMeasurements": 2438
+        }
+      ],
+      "records": 4336,
+      "resources": [
+        {
+          "contract": "four",
+          "order": "critical-tail",
+          "originalDepth": 17751,
+          "depth": 16892,
+          "T": 63288,
+          "total": 259124,
+          "measurements": 6782,
+          "A": 3854,
+          "B": 5909,
+          "slots": 82103010,
+          "directDepth": 531,
+          "directOriginalDepth": 553,
+          "intervals": [
+            {
+              "mode": "onlineExpected",
+              "threshold": {
+                "num": "5855897169076285058234470128959607329658273",
+                "den": "38111625095145107907897956032358039683072",
+                "decimal": 153.65120627779908
+              },
+              "minQ": "154",
+              "maxPacketQ": "-62",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "onlineWorst",
+              "threshold": {
+                "num": "4545",
+                "den": "28",
+                "decimal": 162.32142857142858
+              },
+              "minQ": "163",
+              "maxPacketQ": "-62",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "offlineLive",
+              "threshold": {
+                "num": "16249",
+                "den": "112",
+                "decimal": 145.08035714285714
+              },
+              "minQ": "146",
+              "maxPacketQ": "-59",
+              "maxDirectQ": "118",
+              "interval": null
+            }
+          ]
+        },
+        {
+          "contract": "sixteen",
+          "order": "critical-tail",
+          "originalDepth": 9907,
+          "depth": 8939,
+          "T": 63288,
+          "total": 259124,
+          "measurements": 6782,
+          "A": 3854,
+          "B": 5909,
+          "slots": 43810619,
+          "directDepth": 147,
+          "directOriginalDepth": 170,
+          "intervals": [
+            {
+              "mode": "onlineExpected",
+              "threshold": {
+                "num": "3155249266325896082425225978154798880003489",
+                "den": "38111625095145107907897956032358039683072",
+                "decimal": 82.78968053576469
+              },
+              "minQ": "83",
+              "maxPacketQ": "4",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "onlineWorst",
+              "threshold": {
+                "num": "9879",
+                "den": "112",
+                "decimal": 88.20535714285714
+              },
+              "minQ": "89",
+              "maxPacketQ": "4",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "offlineLive",
+              "threshold": {
+                "num": "155",
+                "den": "2",
+                "decimal": 77.5
+              },
+              "minQ": "78",
+              "maxPacketQ": "6",
+              "maxDirectQ": "119",
+              "interval": null
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
+      "packet": 400,
+      "label": "ccg12-full",
+      "spec": null,
+      "metrics": [
+        {
+          "party": "B",
+          "variableWordSwaps": 543,
+          "recordedWords": 543,
+          "recordedBitSwaps": 4344,
+          "unrecordedBitSwaps": 0,
+          "constantBitSwaps": 0,
+          "logSlots": 4344,
+          "maskNodes": 1033,
+          "maskAnds": 350,
+          "localMeasurements": 4694
+        },
+        {
+          "party": "A",
+          "variableWordSwaps": 543,
+          "recordedWords": 543,
+          "recordedBitSwaps": 4344,
+          "unrecordedBitSwaps": 0,
+          "constantBitSwaps": 0,
+          "logSlots": 4344,
+          "maskNodes": 774,
+          "maskAnds": 270,
+          "localMeasurements": 4614
+        }
+      ],
+      "records": 8688,
+      "resources": [
+        {
+          "contract": "four",
+          "order": "critical-tail",
+          "originalDepth": 17703,
+          "depth": 16821,
+          "T": 45880,
+          "total": 254772,
+          "measurements": 11134,
+          "A": 6030,
+          "B": 6353,
+          "slots": 112471950,
+          "directDepth": 531,
+          "directOriginalDepth": 553,
+          "intervals": [
+            {
+              "mode": "onlineExpected",
+              "threshold": {
+                "num": "5831737121024898427328570531831951786644897",
+                "den": "38111625095145107907897956032358039683072",
+                "decimal": 153.01727770637052
+              },
+              "minQ": "154",
+              "maxPacketQ": "-111",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "onlineWorst",
+              "threshold": {
+                "num": "2587",
+                "den": "16",
+                "decimal": 161.6875
+              },
+              "minQ": "162",
+              "maxPacketQ": "-111",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "offlineLive",
+              "threshold": {
+                "num": "8089",
+                "den": "56",
+                "decimal": 144.44642857142858
+              },
+              "minQ": "145",
+              "maxPacketQ": "-108",
+              "maxDirectQ": "118",
+              "interval": null
+            }
+          ]
+        },
+        {
+          "contract": "sixteen",
+          "order": "critical-tail",
+          "originalDepth": 11572,
+          "depth": 10619,
+          "T": 45880,
+          "total": 254772,
+          "measurements": 11134,
+          "A": 6030,
+          "B": 6353,
+          "slots": 71008883,
+          "directDepth": 147,
+          "directOriginalDepth": 170,
+          "intervals": [
+            {
+              "mode": "onlineExpected",
+              "threshold": {
+                "num": "3726923642753072701043695318640169475249569",
+                "den": "38111625095145107907897956032358039683072",
+                "decimal": 97.78968053576469
+              },
+              "minQ": "98",
+              "maxPacketQ": "-40",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "onlineWorst",
+              "threshold": {
+                "num": "11559",
+                "den": "112",
+                "decimal": 103.20535714285714
+              },
+              "minQ": "104",
+              "maxPacketQ": "-40",
+              "maxDirectQ": "119",
+              "interval": null
+            },
+            {
+              "mode": "offlineLive",
+              "threshold": {
+                "num": "185",
+                "den": "2",
+                "decimal": 92.5
+              },
+              "minQ": "93",
+              "maxPacketQ": "-38",
+              "maxDirectQ": "119",
+              "interval": null
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "selected": [],
+  "counts": {
+    "resourceRows": 4,
+    "intervals": 24,
+    "widthSelections": 0
+  }
+}

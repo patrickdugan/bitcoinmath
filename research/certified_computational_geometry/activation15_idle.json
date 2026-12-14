@@ -1,0 +1,60 @@
+[
+  {
+    "label": "fan-quarter13",
+    "policy": "fifo",
+    "cycles": 74665,
+    "cost": 1091883,
+    "occupied": 582461,
+    "banks": {
+      "A": {
+        "area": 4909,
+        "largestDemandGap": [
+          0,
+          70456
+        ],
+        "gapArea": 0,
+        "stockAtStart": 0,
+        "stockAtEnd": 0
+      },
+      "B": {
+        "area": 571744,
+        "largestDemandGap": [
+          3152,
+          73700
+        ],
+        "gapArea": 564384,
+        "stockAtStart": 8,
+        "stockAtEnd": 8
+      }
+    }
+  },
+  {
+    "label": "fan-quarter13",
+    "policy": "critical",
+    "cycles": 74409,
+    "cost": 499827,
+    "occupied": 6999,
+    "banks": {
+      "A": {
+        "area": 481,
+        "largestDemandGap": [
+          0,
+          70340
+        ],
+        "gapArea": 0,
+        "stockAtStart": 0,
+        "stockAtEnd": 0
+      },
+      "B": {
+        "area": 1052,
+        "largestDemandGap": [
+          3036,
+          73456
+        ],
+        "gapArea": 0,
+        "stockAtStart": 0,
+        "stockAtEnd": 0
+      }
+    }
+  }
+]

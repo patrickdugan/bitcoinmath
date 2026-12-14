@@ -1,0 +1,170 @@
+{
+  "status": "CCG10_EXACT_NETWORK_INTERVALS_PASS",
+  "errorUnit": "1/10000000000",
+  "target": "99/100",
+  "assumption": "conditional additive trace-distance bound, four magic states per cycle, capped two-attempt independent preparation",
+  "out": [
+    {
+      "r": 8,
+      "N": 16,
+      "w": 13,
+      "packet": 120,
+      "saved": 8,
+      "idealFidelity": {
+        "num": "140442669368021",
+        "den": "140737488355328",
+        "decimal": 0.9979051851020486
+      },
+      "crossChecks": 6,
+      "cases": [
+        {
+          "mode": "onlineExpected",
+          "strictLatencyThreshold": {
+            "num": "21929166148569",
+            "den": "34359738368",
+            "decimal": 638.2227336454962
+          },
+          "minPositiveFaster": "639",
+          "maxPacket99": "1570",
+          "maxDirect99": "1944",
+          "commonTargetInterval": [
+            "639",
+            "1570"
+          ]
+        },
+        {
+          "mode": "onlineWorst",
+          "strictLatencyThreshold": {
+            "num": "686",
+            "den": "1",
+            "decimal": 686
+          },
+          "minPositiveFaster": "687",
+          "maxPacket99": "1570",
+          "maxDirect99": "1944",
+          "commonTargetInterval": [
+            "687",
+            "1570"
+          ]
+        },
+        {
+          "mode": "offlineLive",
+          "strictLatencyThreshold": {
+            "num": "4741",
+            "den": "8",
+            "decimal": 592.625
+          },
+          "minPositiveFaster": "593",
+          "maxPacket99": "1573",
+          "maxDirect99": "1943",
+          "commonTargetInterval": [
+            "593",
+            "1573"
+          ]
+        }
+      ]
+    },
+    {
+      "r": 16,
+      "N": 32,
+      "w": 24,
+      "packet": 416,
+      "saved": 96,
+      "idealFidelity": {
+        "num": "39572395175295163302763735565",
+        "den": "39614081257132168796771975168",
+        "decimal": 0.9989476953519022
+      },
+      "crossChecks": 6,
+      "cases": [
+        {
+          "mode": "onlineExpected",
+          "strictLatencyThreshold": {
+            "num": "481507928215131597191737",
+            "den": "1770887431076116955136",
+            "decimal": 271.9020530415833
+          },
+          "minPositiveFaster": "272",
+          "maxPacket99": "52",
+          "maxDirect99": "120",
+          "commonTargetInterval": null
+        },
+        {
+          "mode": "onlineWorst",
+          "strictLatencyThreshold": {
+            "num": "8893",
+            "den": "32",
+            "decimal": 277.90625
+          },
+          "minPositiveFaster": "278",
+          "maxPacket99": "52",
+          "maxDirect99": "120",
+          "commonTargetInterval": null
+        },
+        {
+          "mode": "offlineLive",
+          "strictLatencyThreshold": {
+            "num": "3193",
+            "den": "12",
+            "decimal": 266.0833333333333
+          },
+          "minPositiveFaster": "267",
+          "maxPacket99": "54",
+          "maxDirect99": "120",
+          "commonTargetInterval": null
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
+      "packet": 400,
+      "saved": 112,
+      "idealFidelity": {
+        "num": "3125714268313985195517531826018937403158530420529044976123",
+        "den": "3138550867693340381917894711603833208051177722232017256448",
+        "decimal": 0.9959100234724603
+      },
+      "crossChecks": 6,
+      "cases": [
+        {
+          "mode": "onlineExpected",
+          "strictLatencyThreshold": {
+            "num": "13901533452554954088362499347076334921323937",
+            "den": "38111625095145107907897956032358039683072",
+            "decimal": 364.7583491349419
+          },
+          "minPositiveFaster": "365",
+          "maxPacket99": "-81",
+          "maxDirect99": "118",
+          "commonTargetInterval": null
+        },
+        {
+          "mode": "onlineWorst",
+          "strictLatencyThreshold": {
+            "num": "2614",
+            "den": "7",
+            "decimal": 373.42857142857144
+          },
+          "minPositiveFaster": "374",
+          "maxPacket99": "-81",
+          "maxDirect99": "118",
+          "commonTargetInterval": null
+        },
+        {
+          "mode": "offlineLive",
+          "strictLatencyThreshold": {
+            "num": "5699",
+            "den": "16",
+            "decimal": 356.1875
+          },
+          "minPositiveFaster": "357",
+          "maxPacket99": "-78",
+          "maxDirect99": "117",
+          "commonTargetInterval": null
+        }
+      ]
+    }
+  ]
+}

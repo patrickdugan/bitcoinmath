@@ -1,0 +1,2761 @@
+{
+  "status": "CCG14_RESOURCE_SWEEP_PASS_COHERENT_PARTIAL",
+  "counts": {
+    "resourceRows": 224,
+    "bankAudits": 672,
+    "stageAudits": 1472,
+    "selections": 60,
+    "qualifiedSelections": 21,
+    "exactFidelityRechecks": 224,
+    "coherentChannels": 27,
+    "localOutcomeChecks": 2120,
+    "bankFixtures": 3456,
+    "intervalFixtures": 81,
+    "reuseWitnessCases": 6
+  },
+  "memory": {
+    "strictPeakSavingsRows": 81,
+    "maxPeakSlotsSaved": 36,
+    "maxStageSlotsSaved": 36,
+    "maxStageWidthReductionPercent": 1.4227642276422814,
+    "maxReservedAreaReductionPercent": 0.14044102765924382,
+    "maxLifetimeAreaReductionPercent": 13.318196736617837
+  },
+  "reuse": {
+    "status": "CCG14_REUSE_WITNESS_PASS",
+    "cases": 6,
+    "maxError": 1.1102230246251565e-16,
+    "originalWidth": 7,
+    "greedyWidth": 7,
+    "serializedWidth": 6,
+    "serializedDepth": 46,
+    "greedyDepth": 40,
+    "serializedScratchPeak": 1
+  },
+  "maximumFidelityDiscrepancy": 1.1102230246251565e-16,
+  "maximumLocalMeasurementDiscrepancy": 2.020605904817785e-14,
+  "zeroGarbage": true,
+  "uncompleted": [
+    "compiler14.js --tests large 1 (tool timeout)",
+    "compiler14.js --tests large 2 (not run)"
+  ],
+  "best": [
+    {
+      "r": 8,
+      "N": 16,
+      "w": 13,
+      "qPer": 700,
+      "profile": "stream4",
+      "packet": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 86496,
+        "localDepth": 2176,
+        "peak": 1103,
+        "T": 5388,
+        "fidelity": 0.9941712314020487,
+        "slots": 36059613,
+        "oldPeak": 1105
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 90078,
+        "localDepth": 150,
+        "peak": 276,
+        "T": 512,
+        "fidelity": 0.996305838,
+        "slots": 36721152,
+        "oldPeak": 276
+      },
+      "qualified": true,
+      "unusedSupplyFraction": 0.9922019515353311
+    },
+    {
+      "r": 8,
+      "N": 16,
+      "w": 13,
+      "qPer": 700,
+      "profile": "batch4-small",
+      "packet": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 86505,
+        "localDepth": 2185,
+        "peak": 1115,
+        "T": 5388,
+        "fidelity": 0.9939621760020487,
+        "slots": 38139136,
+        "oldPeak": 1117
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 90075,
+        "localDepth": 147,
+        "peak": 288,
+        "T": 512,
+        "fidelity": 0.9960897792,
+        "slots": 38881728,
+        "oldPeak": 288
+      },
+      "qualified": true,
+      "unusedSupplyFraction": 0.9921679922315731
+    },
+    {
+      "r": 8,
+      "N": 16,
+      "w": 13,
+      "qPer": 700,
+      "profile": "batch4-buffered",
+      "packet": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 86486,
+        "localDepth": 2166,
+        "peak": 1163,
+        "T": 5388,
+        "fidelity": 0.9931303915020487,
+        "slots": 46423249,
+        "oldPeak": 1165
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 90075,
+        "localDepth": 147,
+        "peak": 336,
+        "T": 512,
+        "fidelity": 0.9952250544,
+        "slots": 47528928,
+        "oldPeak": 336
+      },
+      "qualified": true,
+      "unusedSupplyFraction": 0.9920274270385273
+    },
+    {
+      "r": 8,
+      "N": 16,
+      "w": 13,
+      "qPer": 700,
+      "profile": "batch16-buffered",
+      "packet": {
+        "label": "fan-quarter13",
+        "policy": "fifo",
+        "cycles": 85879,
+        "localDepth": 1559,
+        "peak": 845,
+        "T": 8460,
+        "fidelity": 0.9921279016020487,
+        "slots": 56180508,
+        "oldPeak": 845
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 89996,
+        "localDepth": 68,
+        "peak": 400,
+        "T": 512,
+        "fidelity": 0.9940772704,
+        "slots": 59006704,
+        "oldPeak": 400
+      },
+      "qualified": true,
+      "unusedSupplyFraction": 0.9968282756532675
+    },
+    {
+      "r": 8,
+      "N": 32,
+      "w": 24,
+      "qPer": 300,
+      "profile": "stream4",
+      "packet": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 73450,
+        "localDepth": 5826,
+        "peak": 2766,
+        "T": 16008,
+        "fidelity": 0.9917323762519022,
+        "slots": 68638879,
+        "oldPeak": 2766
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77534,
+        "localDepth": 278,
+        "peak": 548,
+        "T": 1024,
+        "fidelity": 0.9937005708,
+        "slots": 62553360,
+        "oldPeak": 548
+      },
+      "qualified": true,
+      "unusedSupplyFraction": 0.9727433628318584
+    },
+    {
+      "r": 8,
+      "N": 32,
+      "w": 24,
+      "qPer": 300,
+      "profile": "batch4-small",
+      "packet": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 73465,
+        "localDepth": 5841,
+        "peak": 2778,
+        "T": 16008,
+        "fidelity": 0.9915486929519022,
+        "slots": 70420760,
+        "oldPeak": 2778
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77531,
+        "localDepth": 275,
+        "peak": 560,
+        "T": 1024,
+        "fidelity": 0.9935147376,
+        "slots": 64411680,
+        "oldPeak": 560
+      },
+      "qualified": true,
+      "unusedSupplyFraction": 0.9727077207884134
+    },
+    {
+      "r": 8,
+      "N": 32,
+      "w": 24,
+      "qPer": 300,
+      "profile": "batch4-buffered",
+      "packet": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 73440,
+        "localDepth": 5816,
+        "peak": 2826,
+        "T": 16008,
+        "fidelity": 0.9908447123519021,
+        "slots": 77410870,
+        "oldPeak": 2826
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77531,
+        "localDepth": 275,
+        "peak": 608,
+        "T": 1024,
+        "fidelity": 0.9927704352,
+        "slots": 71854656,
+        "oldPeak": 608
+      },
+      "qualified": true,
+      "unusedSupplyFraction": 0.9725354030501089
+    },
+    {
+      "r": 8,
+      "N": 32,
+      "w": 24,
+      "qPer": 300,
+      "profile": "batch16-buffered",
+      "packet": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 71417,
+        "localDepth": 3793,
+        "peak": 1794,
+        "T": 25224,
+        "fidelity": 0.9908148501519022,
+        "slots": 77038388,
+        "oldPeak": 1812
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77341,
+        "localDepth": 85,
+        "peak": 672,
+        "T": 1024,
+        "fidelity": 0.991798096,
+        "slots": 81577984,
+        "oldPeak": 672
+      },
+      "qualified": true,
+      "unusedSupplyFraction": 0.9888505376946343
+    },
+    {
+      "r": 16,
+      "N": 32,
+      "w": 24,
+      "qPer": 80,
+      "profile": "stream4",
+      "packet": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 42876,
+        "localDepth": 8980,
+        "peak": 4804,
+        "T": 29000,
+        "fidelity": 0.9889240673519021,
+        "slots": 94390176,
+        "oldPeak": 4804
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 42214,
+        "localDepth": 542,
+        "peak": 1060,
+        "T": 2048,
+        "fidelity": 0.9932945996,
+        "slots": 66205776,
+        "oldPeak": 1060
+      },
+      "qualified": false,
+      "unusedSupplyFraction": 0.91543054389402
+    },
+    {
+      "r": 16,
+      "N": 32,
+      "w": 24,
+      "qPer": 80,
+      "profile": "batch4-small",
+      "packet": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 42881,
+        "localDepth": 8985,
+        "peak": 4816,
+        "T": 29000,
+        "fidelity": 0.9888177167519022,
+        "slots": 95398730,
+        "oldPeak": 4816
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 42211,
+        "localDepth": 539,
+        "peak": 1072,
+        "T": 2048,
+        "fidelity": 0.9931937648,
+        "slots": 67214112,
+        "oldPeak": 1072
+      },
+      "qualified": false,
+      "unusedSupplyFraction": 0.9153684701492537
+    },
+    {
+      "r": 16,
+      "N": 32,
+      "w": 24,
+      "qPer": 80,
+      "profile": "batch4-buffered",
+      "packet": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 42856,
+        "localDepth": 8960,
+        "peak": 4864,
+        "T": 29000,
+        "fidelity": 0.9884107622519022,
+        "slots": 99418579,
+        "oldPeak": 4864
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 42211,
+        "localDepth": 539,
+        "peak": 1120,
+        "T": 2048,
+        "fidelity": 0.9927885344,
+        "slots": 71266368,
+        "oldPeak": 1120
+      },
+      "qualified": false,
+      "unusedSupplyFraction": 0.9150410677618069
+    },
+    {
+      "r": 16,
+      "N": 32,
+      "w": 24,
+      "qPer": 80,
+      "profile": "batch16-buffered",
+      "packet": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 38265,
+        "localDepth": 4369,
+        "peak": 2624,
+        "T": 47432,
+        "fidelity": 0.9910325177519022,
+        "slots": 71861760,
+        "oldPeak": 2624
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 41829,
+        "localDepth": 157,
+        "peak": 1184,
+        "T": 2048,
+        "fidelity": 0.992317904,
+        "slots": 75972608,
+        "oldPeak": 1184
+      },
+      "qualified": true,
+      "unusedSupplyFraction": 0.9610534706251307
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
+      "qPer": 100,
+      "profile": "stream4",
+      "packet": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 56396,
+        "localDepth": 15796,
+        "peak": 6869,
+        "T": 45880,
+        "fidelity": 0.9776475160724604,
+        "slots": 172899752,
+        "oldPeak": 6869
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52446,
+        "localDepth": 534,
+        "peak": 1092,
+        "T": 2048,
+        "fidelity": 0.9915104268,
+        "slots": 84013872,
+        "oldPeak": 1092
+      },
+      "qualified": false,
+      "unusedSupplyFraction": 0.8982906589119796
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
+      "qPer": 100,
+      "profile": "batch4-small",
+      "packet": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 56414,
+        "localDepth": 15814,
+        "peak": 6881,
+        "T": 45880,
+        "fidelity": 0.9775000476724603,
+        "slots": 174321313,
+        "oldPeak": 6881
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52443,
+        "localDepth": 531,
+        "peak": 1104,
+        "T": 2048,
+        "fidelity": 0.9913850448,
+        "slots": 85267680,
+        "oldPeak": 1104
+      },
+      "qualified": false,
+      "unusedSupplyFraction": 0.8982663263135503
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
+      "qPer": 100,
+      "profile": "batch4-buffered",
+      "packet": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 56390,
+        "localDepth": 15790,
+        "peak": 6929,
+        "T": 45880,
+        "fidelity": 0.9769669968724604,
+        "slots": 179571865,
+        "oldPeak": 6929
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52443,
+        "localDepth": 531,
+        "peak": 1152,
+        "T": 2048,
+        "fidelity": 0.9908815872,
+        "slots": 90302208,
+        "oldPeak": 1152
+      },
+      "qualified": false,
+      "unusedSupplyFraction": 0.8980102149393488
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "w": 42,
+      "qPer": 100,
+      "profile": "batch16-buffered",
+      "packet": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 49726,
+        "localDepth": 9126,
+        "peak": 6001,
+        "T": 71992,
+        "fidelity": 0.9834295525724603,
+        "slots": 113320655,
+        "oldPeak": 6037
+      },
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52059,
+        "localDepth": 147,
+        "peak": 1216,
+        "T": 2048,
+        "fidelity": 0.9902815808,
+        "slots": 96302208,
+        "oldPeak": 1216
+      },
+      "qualified": false,
+      "unusedSupplyFraction": 0.9545943608720135
+    }
+  ],
+  "selected": [
+    {
+      "profile": "stream4",
+      "limit": 469,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 90078,
+        "localDepth": 150,
+        "peak": 276,
+        "T": 512,
+        "fidelity": 0.996305838,
+        "slots": 36721152,
+        "oldPeak": 276
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "stream4",
+      "limit": 492,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 90078,
+        "localDepth": 150,
+        "peak": 276,
+        "T": 512,
+        "fidelity": 0.996305838,
+        "slots": 36721152,
+        "oldPeak": 276
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 86965,
+        "localDepth": 2645,
+        "peak": 489,
+        "T": 9420,
+        "fidelity": 0.9942274960020487,
+        "slots": 35209767,
+        "oldPeak": 496
+      },
+      "best": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 86965,
+        "localDepth": 2645,
+        "peak": 489,
+        "T": 9420,
+        "fidelity": 0.9942274960020487,
+        "slots": 35209767,
+        "oldPeak": 496
+      },
+      "qualified": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 86965,
+        "localDepth": 2645,
+        "peak": 489,
+        "T": 9420,
+        "fidelity": 0.9942274960020487,
+        "slots": 35209767,
+        "oldPeak": 496
+      },
+      "pool": 4
+    },
+    {
+      "profile": "stream4",
+      "limit": 717,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 90078,
+        "localDepth": 150,
+        "peak": 276,
+        "T": 512,
+        "fidelity": 0.996305838,
+        "slots": 36721152,
+        "oldPeak": 276
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 86965,
+        "localDepth": 2645,
+        "peak": 489,
+        "T": 9420,
+        "fidelity": 0.9942274960020487,
+        "slots": 35209767,
+        "oldPeak": 496
+      },
+      "best": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 86965,
+        "localDepth": 2645,
+        "peak": 489,
+        "T": 9420,
+        "fidelity": 0.9942274960020487,
+        "slots": 35209767,
+        "oldPeak": 496
+      },
+      "qualified": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 86965,
+        "localDepth": 2645,
+        "peak": 489,
+        "T": 9420,
+        "fidelity": 0.9942274960020487,
+        "slots": 35209767,
+        "oldPeak": 496
+      },
+      "pool": 4
+    },
+    {
+      "profile": "stream4",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 90078,
+        "localDepth": 150,
+        "peak": 276,
+        "T": 512,
+        "fidelity": 0.996305838,
+        "slots": 36721152,
+        "oldPeak": 276
+      },
+      "earlier": {
+        "label": "half12",
+        "policy": "critical",
+        "cycles": 86670,
+        "localDepth": 2350,
+        "peak": 719,
+        "T": 7436,
+        "fidelity": 0.9942100562020487,
+        "slots": 35523045,
+        "oldPeak": 721
+      },
+      "best": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 86496,
+        "localDepth": 2176,
+        "peak": 1103,
+        "T": 5388,
+        "fidelity": 0.9941712314020487,
+        "slots": 36059613,
+        "oldPeak": 1105
+      },
+      "qualified": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 86496,
+        "localDepth": 2176,
+        "peak": 1103,
+        "T": 5388,
+        "fidelity": 0.9941712314020487,
+        "slots": 36059613,
+        "oldPeak": 1105
+      },
+      "pool": 12
+    },
+    {
+      "profile": "batch4-small",
+      "limit": 469,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 90075,
+        "localDepth": 147,
+        "peak": 288,
+        "T": 512,
+        "fidelity": 0.9960897792,
+        "slots": 38881728,
+        "oldPeak": 288
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "batch4-small",
+      "limit": 492,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 90075,
+        "localDepth": 147,
+        "peak": 288,
+        "T": 512,
+        "fidelity": 0.9960897792,
+        "slots": 38881728,
+        "oldPeak": 288
+      },
+      "earlier": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 89286,
+        "localDepth": 4966,
+        "peak": 484,
+        "T": 9804,
+        "fidelity": 0.9939460795020487,
+        "slots": 37957221,
+        "oldPeak": 485
+      },
+      "best": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 89286,
+        "localDepth": 4966,
+        "peak": 484,
+        "T": 9804,
+        "fidelity": 0.9939460795020487,
+        "slots": 37957221,
+        "oldPeak": 485
+      },
+      "qualified": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 89286,
+        "localDepth": 4966,
+        "peak": 484,
+        "T": 9804,
+        "fidelity": 0.9939460795020487,
+        "slots": 37957221,
+        "oldPeak": 485
+      },
+      "pool": 2
+    },
+    {
+      "profile": "batch4-small",
+      "limit": 717,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 90075,
+        "localDepth": 147,
+        "peak": 288,
+        "T": 512,
+        "fidelity": 0.9960897792,
+        "slots": 38881728,
+        "oldPeak": 288
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 86974,
+        "localDepth": 2654,
+        "peak": 501,
+        "T": 9420,
+        "fidelity": 0.9940170805020487,
+        "slots": 37302891,
+        "oldPeak": 508
+      },
+      "best": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 86974,
+        "localDepth": 2654,
+        "peak": 501,
+        "T": 9420,
+        "fidelity": 0.9940170805020487,
+        "slots": 37302891,
+        "oldPeak": 508
+      },
+      "qualified": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 86974,
+        "localDepth": 2654,
+        "peak": 501,
+        "T": 9420,
+        "fidelity": 0.9940170805020487,
+        "slots": 37302891,
+        "oldPeak": 508
+      },
+      "pool": 4
+    },
+    {
+      "profile": "batch4-small",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 90075,
+        "localDepth": 147,
+        "peak": 288,
+        "T": 512,
+        "fidelity": 0.9960897792,
+        "slots": 38881728,
+        "oldPeak": 288
+      },
+      "earlier": {
+        "label": "half12",
+        "policy": "critical",
+        "cycles": 86726,
+        "localDepth": 2406,
+        "peak": 731,
+        "T": 7436,
+        "fidelity": 0.9939964291020487,
+        "slots": 37648285,
+        "oldPeak": 733
+      },
+      "best": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 86505,
+        "localDepth": 2185,
+        "peak": 1115,
+        "T": 5388,
+        "fidelity": 0.9939621760020487,
+        "slots": 38139136,
+        "oldPeak": 1117
+      },
+      "qualified": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 86505,
+        "localDepth": 2185,
+        "peak": 1115,
+        "T": 5388,
+        "fidelity": 0.9939621760020487,
+        "slots": 38139136,
+        "oldPeak": 1117
+      },
+      "pool": 12
+    },
+    {
+      "profile": "batch4-buffered",
+      "limit": 469,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 90075,
+        "localDepth": 147,
+        "peak": 336,
+        "T": 512,
+        "fidelity": 0.9952250544,
+        "slots": 47528928,
+        "oldPeak": 336
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "batch4-buffered",
+      "limit": 492,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 90075,
+        "localDepth": 147,
+        "peak": 336,
+        "T": 512,
+        "fidelity": 0.9952250544,
+        "slots": 47528928,
+        "oldPeak": 336
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "batch4-buffered",
+      "limit": 717,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 90075,
+        "localDepth": 147,
+        "peak": 336,
+        "T": 512,
+        "fidelity": 0.9952250544,
+        "slots": 47528928,
+        "oldPeak": 336
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 86955,
+        "localDepth": 2635,
+        "peak": 549,
+        "T": 9420,
+        "fidelity": 0.9931800352020487,
+        "slots": 45639612,
+        "oldPeak": 556
+      },
+      "best": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 86955,
+        "localDepth": 2635,
+        "peak": 549,
+        "T": 9420,
+        "fidelity": 0.9931800352020487,
+        "slots": 45639612,
+        "oldPeak": 556
+      },
+      "qualified": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 86955,
+        "localDepth": 2635,
+        "peak": 549,
+        "T": 9420,
+        "fidelity": 0.9931800352020487,
+        "slots": 45639612,
+        "oldPeak": 556
+      },
+      "pool": 4
+    },
+    {
+      "profile": "batch4-buffered",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 90075,
+        "localDepth": 147,
+        "peak": 336,
+        "T": 512,
+        "fidelity": 0.9952250544,
+        "slots": 47528928,
+        "oldPeak": 336
+      },
+      "earlier": {
+        "label": "half12",
+        "policy": "critical",
+        "cycles": 86682,
+        "localDepth": 2362,
+        "peak": 779,
+        "T": 7436,
+        "fidelity": 0.9931643957020487,
+        "slots": 45934887,
+        "oldPeak": 781
+      },
+      "best": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 86486,
+        "localDepth": 2166,
+        "peak": 1163,
+        "T": 5388,
+        "fidelity": 0.9931303915020487,
+        "slots": 46423249,
+        "oldPeak": 1165
+      },
+      "qualified": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 86486,
+        "localDepth": 2166,
+        "peak": 1163,
+        "T": 5388,
+        "fidelity": 0.9931303915020487,
+        "slots": 46423249,
+        "oldPeak": 1165
+      },
+      "pool": 12
+    },
+    {
+      "profile": "batch16-buffered",
+      "limit": 469,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 89996,
+        "localDepth": 68,
+        "peak": 400,
+        "T": 512,
+        "fidelity": 0.9940772704,
+        "slots": 59006704,
+        "oldPeak": 400
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "batch16-buffered",
+      "limit": 492,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 89996,
+        "localDepth": 68,
+        "peak": 400,
+        "T": 512,
+        "fidelity": 0.9940772704,
+        "slots": 59006704,
+        "oldPeak": 400
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "batch16-buffered",
+      "limit": 717,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 89996,
+        "localDepth": 68,
+        "peak": 400,
+        "T": 512,
+        "fidelity": 0.9940772704,
+        "slots": 59006704,
+        "oldPeak": 400
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "fifo",
+        "cycles": 85947,
+        "localDepth": 1627,
+        "peak": 613,
+        "T": 9420,
+        "fidelity": 0.9921443728020487,
+        "slots": 55951316,
+        "oldPeak": 620
+      },
+      "best": {
+        "label": "prefix11",
+        "policy": "fifo",
+        "cycles": 85947,
+        "localDepth": 1627,
+        "peak": 613,
+        "T": 9420,
+        "fidelity": 0.9921443728020487,
+        "slots": 55951316,
+        "oldPeak": 620
+      },
+      "qualified": {
+        "label": "prefix11",
+        "policy": "fifo",
+        "cycles": 85947,
+        "localDepth": 1627,
+        "peak": 613,
+        "T": 9420,
+        "fidelity": 0.9921443728020487,
+        "slots": 55951316,
+        "oldPeak": 620
+      },
+      "pool": 4
+    },
+    {
+      "profile": "batch16-buffered",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 89996,
+        "localDepth": 68,
+        "peak": 400,
+        "T": 512,
+        "fidelity": 0.9940772704,
+        "slots": 59006704,
+        "oldPeak": 400
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "fifo",
+        "cycles": 85947,
+        "localDepth": 1627,
+        "peak": 613,
+        "T": 9420,
+        "fidelity": 0.9921443728020487,
+        "slots": 55951316,
+        "oldPeak": 620
+      },
+      "best": {
+        "label": "fan-quarter13",
+        "policy": "fifo",
+        "cycles": 85879,
+        "localDepth": 1559,
+        "peak": 845,
+        "T": 8460,
+        "fidelity": 0.9921279016020487,
+        "slots": 56180508,
+        "oldPeak": 845
+      },
+      "qualified": {
+        "label": "fan-quarter13",
+        "policy": "fifo",
+        "cycles": 85879,
+        "localDepth": 1559,
+        "peak": 845,
+        "T": 8460,
+        "fidelity": 0.9921279016020487,
+        "slots": 56180508,
+        "oldPeak": 845
+      },
+      "pool": 12
+    },
+    {
+      "profile": "stream4",
+      "limit": 978,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77534,
+        "localDepth": 278,
+        "peak": 548,
+        "T": 1024,
+        "fidelity": 0.9937005708,
+        "slots": 62553360,
+        "oldPeak": 548
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "stream4",
+      "limit": 1684,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77534,
+        "localDepth": 278,
+        "peak": 548,
+        "T": 1024,
+        "fidelity": 0.9937005708,
+        "slots": 62553360,
+        "oldPeak": 548
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "fifo",
+        "cycles": 75348,
+        "localDepth": 7724,
+        "peak": 1673,
+        "T": 28232,
+        "fidelity": 0.9922890934519022,
+        "slots": 62169387,
+        "oldPeak": 1688
+      },
+      "best": {
+        "label": "fan-quarter13",
+        "policy": "fifo",
+        "cycles": 74648,
+        "localDepth": 7024,
+        "peak": 1673,
+        "T": 25224,
+        "fidelity": 0.9920102614519022,
+        "slots": 65165547,
+        "oldPeak": 1688
+      },
+      "qualified": {
+        "label": "fan-quarter13",
+        "policy": "fifo",
+        "cycles": 74648,
+        "localDepth": 7024,
+        "peak": 1673,
+        "T": 25224,
+        "fidelity": 0.9920102614519022,
+        "slots": 65165547,
+        "oldPeak": 1688
+      },
+      "pool": 4
+    },
+    {
+      "profile": "stream4",
+      "limit": 1738,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77534,
+        "localDepth": 278,
+        "peak": 548,
+        "T": 1024,
+        "fidelity": 0.9937005708,
+        "slots": 62553360,
+        "oldPeak": 548
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 75143,
+        "localDepth": 7519,
+        "peak": 1685,
+        "T": 28232,
+        "fidelity": 0.9923177336519022,
+        "slots": 61909305,
+        "oldPeak": 1688
+      },
+      "best": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 74394,
+        "localDepth": 6770,
+        "peak": 1685,
+        "T": 25224,
+        "fidelity": 0.9920576478519021,
+        "slots": 64718003,
+        "oldPeak": 1688
+      },
+      "qualified": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 74394,
+        "localDepth": 6770,
+        "peak": 1685,
+        "T": 25224,
+        "fidelity": 0.9920576478519021,
+        "slots": 64718003,
+        "oldPeak": 1688
+      },
+      "pool": 6
+    },
+    {
+      "profile": "stream4",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77534,
+        "localDepth": 278,
+        "peak": 548,
+        "T": 1024,
+        "fidelity": 0.9937005708,
+        "slots": 62553360,
+        "oldPeak": 548
+      },
+      "earlier": {
+        "label": "half12",
+        "policy": "critical",
+        "cycles": 73910,
+        "localDepth": 6286,
+        "peak": 1742,
+        "T": 22152,
+        "fidelity": 0.9920983726519021,
+        "slots": 64528515,
+        "oldPeak": 1742
+      },
+      "best": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 73450,
+        "localDepth": 5826,
+        "peak": 2766,
+        "T": 16008,
+        "fidelity": 0.9917323762519022,
+        "slots": 68638879,
+        "oldPeak": 2766
+      },
+      "qualified": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 73450,
+        "localDepth": 5826,
+        "peak": 2766,
+        "T": 16008,
+        "fidelity": 0.9917323762519022,
+        "slots": 68638879,
+        "oldPeak": 2766
+      },
+      "pool": 12
+    },
+    {
+      "profile": "batch4-small",
+      "limit": 978,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77531,
+        "localDepth": 275,
+        "peak": 560,
+        "T": 1024,
+        "fidelity": 0.9935147376,
+        "slots": 64411680,
+        "oldPeak": 560
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "batch4-small",
+      "limit": 1684,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77531,
+        "localDepth": 275,
+        "peak": 560,
+        "T": 1024,
+        "fidelity": 0.9935147376,
+        "slots": 64411680,
+        "oldPeak": 560
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 75149,
+        "localDepth": 7525,
+        "peak": 1682,
+        "T": 28232,
+        "fidelity": 0.9921317621519022,
+        "slots": 63714068,
+        "oldPeak": 1700
+      },
+      "best": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 74405,
+        "localDepth": 6781,
+        "peak": 1682,
+        "T": 25224,
+        "fidelity": 0.9918728565519022,
+        "slots": 66510964,
+        "oldPeak": 1700
+      },
+      "qualified": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 74405,
+        "localDepth": 6781,
+        "peak": 1682,
+        "T": 25224,
+        "fidelity": 0.9918728565519022,
+        "slots": 66510964,
+        "oldPeak": 1700
+      },
+      "pool": 6
+    },
+    {
+      "profile": "batch4-small",
+      "limit": 1738,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77531,
+        "localDepth": 275,
+        "peak": 560,
+        "T": 1024,
+        "fidelity": 0.9935147376,
+        "slots": 64411680,
+        "oldPeak": 560
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 75149,
+        "localDepth": 7525,
+        "peak": 1682,
+        "T": 28232,
+        "fidelity": 0.9921317621519022,
+        "slots": 63714068,
+        "oldPeak": 1700
+      },
+      "best": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 74405,
+        "localDepth": 6781,
+        "peak": 1682,
+        "T": 25224,
+        "fidelity": 0.9918728565519022,
+        "slots": 66510964,
+        "oldPeak": 1700
+      },
+      "qualified": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 74405,
+        "localDepth": 6781,
+        "peak": 1682,
+        "T": 25224,
+        "fidelity": 0.9918728565519022,
+        "slots": 66510964,
+        "oldPeak": 1700
+      },
+      "pool": 6
+    },
+    {
+      "profile": "batch4-small",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77531,
+        "localDepth": 275,
+        "peak": 560,
+        "T": 1024,
+        "fidelity": 0.9935147376,
+        "slots": 64411680,
+        "oldPeak": 560
+      },
+      "earlier": {
+        "label": "half12",
+        "policy": "critical",
+        "cycles": 74017,
+        "localDepth": 6393,
+        "peak": 1754,
+        "T": 22152,
+        "fidelity": 0.9918957925519022,
+        "slots": 66499364,
+        "oldPeak": 1754
+      },
+      "best": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 73465,
+        "localDepth": 5841,
+        "peak": 2778,
+        "T": 16008,
+        "fidelity": 0.9915486929519022,
+        "slots": 70420760,
+        "oldPeak": 2778
+      },
+      "qualified": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 73465,
+        "localDepth": 5841,
+        "peak": 2778,
+        "T": 16008,
+        "fidelity": 0.9915486929519022,
+        "slots": 70420760,
+        "oldPeak": 2778
+      },
+      "pool": 12
+    },
+    {
+      "profile": "batch4-buffered",
+      "limit": 978,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77531,
+        "localDepth": 275,
+        "peak": 608,
+        "T": 1024,
+        "fidelity": 0.9927704352,
+        "slots": 71854656,
+        "oldPeak": 608
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "batch4-buffered",
+      "limit": 1684,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77531,
+        "localDepth": 275,
+        "peak": 608,
+        "T": 1024,
+        "fidelity": 0.9927704352,
+        "slots": 71854656,
+        "oldPeak": 608
+      },
+      "earlier": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 81856,
+        "localDepth": 14232,
+        "peak": 1042,
+        "T": 29280,
+        "fidelity": 0.9910285396519022,
+        "slots": 74551817,
+        "oldPeak": 1042
+      },
+      "best": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 81856,
+        "localDepth": 14232,
+        "peak": 1042,
+        "T": 29280,
+        "fidelity": 0.9910285396519022,
+        "slots": 74551817,
+        "oldPeak": 1042
+      },
+      "qualified": null,
+      "pool": 2
+    },
+    {
+      "profile": "batch4-buffered",
+      "limit": 1738,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77531,
+        "localDepth": 275,
+        "peak": 608,
+        "T": 1024,
+        "fidelity": 0.9927704352,
+        "slots": 71854656,
+        "oldPeak": 608
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 75124,
+        "localDepth": 7500,
+        "peak": 1730,
+        "T": 28232,
+        "fidelity": 0.9914094743519021,
+        "slots": 70887250,
+        "oldPeak": 1748
+      },
+      "best": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 74372,
+        "localDepth": 6748,
+        "peak": 1730,
+        "T": 25224,
+        "fidelity": 0.9911600023519022,
+        "slots": 73589810,
+        "oldPeak": 1748
+      },
+      "qualified": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 74372,
+        "localDepth": 6748,
+        "peak": 1730,
+        "T": 25224,
+        "fidelity": 0.9911600023519022,
+        "slots": 73589810,
+        "oldPeak": 1748
+      },
+      "pool": 6
+    },
+    {
+      "profile": "batch4-buffered",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77531,
+        "localDepth": 275,
+        "peak": 608,
+        "T": 1024,
+        "fidelity": 0.9927704352,
+        "slots": 71854656,
+        "oldPeak": 608
+      },
+      "earlier": {
+        "label": "half12",
+        "policy": "critical",
+        "cycles": 73940,
+        "localDepth": 6316,
+        "peak": 1802,
+        "T": 22152,
+        "fidelity": 0.9911959295519022,
+        "slots": 73448298,
+        "oldPeak": 1802
+      },
+      "best": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 73440,
+        "localDepth": 5816,
+        "peak": 2826,
+        "T": 16008,
+        "fidelity": 0.9908447123519021,
+        "slots": 77410870,
+        "oldPeak": 2826
+      },
+      "qualified": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 73440,
+        "localDepth": 5816,
+        "peak": 2826,
+        "T": 16008,
+        "fidelity": 0.9908447123519021,
+        "slots": 77410870,
+        "oldPeak": 2826
+      },
+      "pool": 12
+    },
+    {
+      "profile": "batch16-buffered",
+      "limit": 978,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77341,
+        "localDepth": 85,
+        "peak": 672,
+        "T": 1024,
+        "fidelity": 0.991798096,
+        "slots": 81577984,
+        "oldPeak": 672
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "batch16-buffered",
+      "limit": 1684,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77341,
+        "localDepth": 85,
+        "peak": 672,
+        "T": 1024,
+        "fidelity": 0.991798096,
+        "slots": 81577984,
+        "oldPeak": 672
+      },
+      "earlier": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 78418,
+        "localDepth": 10794,
+        "peak": 1106,
+        "T": 29280,
+        "fidelity": 0.9904676188519022,
+        "slots": 80158081,
+        "oldPeak": 1106
+      },
+      "best": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 78418,
+        "localDepth": 10794,
+        "peak": 1106,
+        "T": 29280,
+        "fidelity": 0.9904676188519022,
+        "slots": 80158081,
+        "oldPeak": 1106
+      },
+      "qualified": null,
+      "pool": 2
+    },
+    {
+      "profile": "batch16-buffered",
+      "limit": 1738,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77341,
+        "localDepth": 85,
+        "peak": 672,
+        "T": 1024,
+        "fidelity": 0.991798096,
+        "slots": 81577984,
+        "oldPeak": 672
+      },
+      "earlier": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 78418,
+        "localDepth": 10794,
+        "peak": 1106,
+        "T": 29280,
+        "fidelity": 0.9904676188519022,
+        "slots": 80158081,
+        "oldPeak": 1106
+      },
+      "best": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 78418,
+        "localDepth": 10794,
+        "peak": 1106,
+        "T": 29280,
+        "fidelity": 0.9904676188519022,
+        "slots": 80158081,
+        "oldPeak": 1106
+      },
+      "qualified": null,
+      "pool": 2
+    },
+    {
+      "profile": "batch16-buffered",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 77341,
+        "localDepth": 85,
+        "peak": 672,
+        "T": 1024,
+        "fidelity": 0.991798096,
+        "slots": 81577984,
+        "oldPeak": 672
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 71581,
+        "localDepth": 3957,
+        "peak": 1794,
+        "T": 28232,
+        "fidelity": 0.9909575921519022,
+        "slots": 75403128,
+        "oldPeak": 1812
+      },
+      "best": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 71417,
+        "localDepth": 3793,
+        "peak": 1794,
+        "T": 25224,
+        "fidelity": 0.9908148501519022,
+        "slots": 77038388,
+        "oldPeak": 1812
+      },
+      "qualified": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 71417,
+        "localDepth": 3793,
+        "peak": 1794,
+        "T": 25224,
+        "fidelity": 0.9908148501519022,
+        "slots": 77038388,
+        "oldPeak": 1812
+      },
+      "pool": 12
+    },
+    {
+      "profile": "stream4",
+      "limit": 1426,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 42214,
+        "localDepth": 542,
+        "peak": 1060,
+        "T": 2048,
+        "fidelity": 0.9932945996,
+        "slots": 66205776,
+        "oldPeak": 1060
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "stream4",
+      "limit": 1940,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 42214,
+        "localDepth": 542,
+        "peak": 1060,
+        "T": 2048,
+        "fidelity": 0.9932945996,
+        "slots": 66205776,
+        "oldPeak": 1060
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "fifo",
+        "cycles": 47784,
+        "localDepth": 13888,
+        "peak": 1931,
+        "T": 53448,
+        "fidelity": 0.9905340760519022,
+        "slots": 76504009,
+        "oldPeak": 1944
+      },
+      "best": {
+        "label": "prefix11",
+        "policy": "fifo",
+        "cycles": 47784,
+        "localDepth": 13888,
+        "peak": 1931,
+        "T": 53448,
+        "fidelity": 0.9905340760519022,
+        "slots": 76504009,
+        "oldPeak": 1944
+      },
+      "qualified": null,
+      "pool": 3
+    },
+    {
+      "profile": "stream4",
+      "limit": 2946,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 42214,
+        "localDepth": 542,
+        "peak": 1060,
+        "T": 2048,
+        "fidelity": 0.9932945996,
+        "slots": 66205776,
+        "oldPeak": 1060
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 47727,
+        "localDepth": 13831,
+        "peak": 1944,
+        "T": 53448,
+        "fidelity": 0.9905488907519022,
+        "slots": 76382182,
+        "oldPeak": 1944
+      },
+      "best": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 46223,
+        "localDepth": 12327,
+        "peak": 2500,
+        "T": 47432,
+        "fidelity": 0.9896552709519022,
+        "slots": 85741820,
+        "oldPeak": 2500
+      },
+      "qualified": null,
+      "pool": 6
+    },
+    {
+      "profile": "stream4",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 42214,
+        "localDepth": 542,
+        "peak": 1060,
+        "T": 2048,
+        "fidelity": 0.9932945996,
+        "slots": 66205776,
+        "oldPeak": 1060
+      },
+      "earlier": {
+        "label": "half12",
+        "policy": "critical",
+        "cycles": 44870,
+        "localDepth": 10974,
+        "peak": 2950,
+        "T": 41288,
+        "fidelity": 0.9896454305519022,
+        "slots": 86267984,
+        "oldPeak": 2950
+      },
+      "best": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 42876,
+        "localDepth": 8980,
+        "peak": 4804,
+        "T": 29000,
+        "fidelity": 0.9889240673519021,
+        "slots": 94390176,
+        "oldPeak": 4804
+      },
+      "qualified": null,
+      "pool": 12
+    },
+    {
+      "profile": "batch4-small",
+      "limit": 1426,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 42211,
+        "localDepth": 539,
+        "peak": 1072,
+        "T": 2048,
+        "fidelity": 0.9931937648,
+        "slots": 67214112,
+        "oldPeak": 1072
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "batch4-small",
+      "limit": 1940,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 42211,
+        "localDepth": 539,
+        "peak": 1072,
+        "T": 2048,
+        "fidelity": 0.9931937648,
+        "slots": 67214112,
+        "oldPeak": 1072
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 47733,
+        "localDepth": 13837,
+        "peak": 1939,
+        "T": 53448,
+        "fidelity": 0.9904287075519022,
+        "slots": 77529062,
+        "oldPeak": 1956
+      },
+      "best": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 47733,
+        "localDepth": 13837,
+        "peak": 1939,
+        "T": 53448,
+        "fidelity": 0.9904287075519022,
+        "slots": 77529062,
+        "oldPeak": 1956
+      },
+      "qualified": null,
+      "pool": 3
+    },
+    {
+      "profile": "batch4-small",
+      "limit": 2946,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 42211,
+        "localDepth": 539,
+        "peak": 1072,
+        "T": 2048,
+        "fidelity": 0.9931937648,
+        "slots": 67214112,
+        "oldPeak": 1072
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 47733,
+        "localDepth": 13837,
+        "peak": 1939,
+        "T": 53448,
+        "fidelity": 0.9904287075519022,
+        "slots": 77529062,
+        "oldPeak": 1956
+      },
+      "best": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 46229,
+        "localDepth": 12333,
+        "peak": 2512,
+        "T": 47432,
+        "fidelity": 0.9895392323519021,
+        "slots": 86847254,
+        "oldPeak": 2512
+      },
+      "qualified": null,
+      "pool": 6
+    },
+    {
+      "profile": "batch4-small",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 42211,
+        "localDepth": 539,
+        "peak": 1072,
+        "T": 2048,
+        "fidelity": 0.9931937648,
+        "slots": 67214112,
+        "oldPeak": 1072
+      },
+      "earlier": {
+        "label": "half12",
+        "policy": "critical",
+        "cycles": 44969,
+        "localDepth": 11073,
+        "peak": 2962,
+        "T": 41288,
+        "fidelity": 0.9895004383519022,
+        "slots": 87662954,
+        "oldPeak": 2962
+      },
+      "best": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 42881,
+        "localDepth": 8985,
+        "peak": 4816,
+        "T": 29000,
+        "fidelity": 0.9888177167519022,
+        "slots": 95398730,
+        "oldPeak": 4816
+      },
+      "qualified": null,
+      "pool": 12
+    },
+    {
+      "profile": "batch4-buffered",
+      "limit": 1426,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 42211,
+        "localDepth": 539,
+        "peak": 1120,
+        "T": 2048,
+        "fidelity": 0.9927885344,
+        "slots": 71266368,
+        "oldPeak": 1120
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "batch4-buffered",
+      "limit": 1940,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 42211,
+        "localDepth": 539,
+        "peak": 1120,
+        "T": 2048,
+        "fidelity": 0.9927885344,
+        "slots": 71266368,
+        "oldPeak": 1120
+      },
+      "earlier": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 54688,
+        "localDepth": 20792,
+        "peak": 1490,
+        "T": 54496,
+        "fidelity": 0.9892158868519021,
+        "slots": 89462793,
+        "oldPeak": 1490
+      },
+      "best": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 54688,
+        "localDepth": 20792,
+        "peak": 1490,
+        "T": 54496,
+        "fidelity": 0.9892158868519021,
+        "slots": 89462793,
+        "oldPeak": 1490
+      },
+      "qualified": null,
+      "pool": 2
+    },
+    {
+      "profile": "batch4-buffered",
+      "limit": 2946,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 42211,
+        "localDepth": 539,
+        "peak": 1120,
+        "T": 2048,
+        "fidelity": 0.9927885344,
+        "slots": 71266368,
+        "oldPeak": 1120
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 47708,
+        "localDepth": 13812,
+        "peak": 1987,
+        "T": 53448,
+        "fidelity": 0.9899711250519022,
+        "slots": 82055191,
+        "oldPeak": 2004
+      },
+      "best": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 46204,
+        "localDepth": 12308,
+        "peak": 2560,
+        "T": 47432,
+        "fidelity": 0.9890973722519022,
+        "slots": 91216159,
+        "oldPeak": 2560
+      },
+      "qualified": null,
+      "pool": 6
+    },
+    {
+      "profile": "batch4-buffered",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 42211,
+        "localDepth": 539,
+        "peak": 1120,
+        "T": 2048,
+        "fidelity": 0.9927885344,
+        "slots": 71266368,
+        "oldPeak": 1120
+      },
+      "earlier": {
+        "label": "half12",
+        "policy": "critical",
+        "cycles": 44944,
+        "localDepth": 11048,
+        "peak": 3010,
+        "T": 41288,
+        "fidelity": 0.9890712142519023,
+        "slots": 91905499,
+        "oldPeak": 3010
+      },
+      "best": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 42856,
+        "localDepth": 8960,
+        "peak": 4864,
+        "T": 29000,
+        "fidelity": 0.9884107622519022,
+        "slots": 99418579,
+        "oldPeak": 4864
+      },
+      "qualified": null,
+      "pool": 12
+    },
+    {
+      "profile": "batch16-buffered",
+      "limit": 1426,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 41829,
+        "localDepth": 157,
+        "peak": 1184,
+        "T": 2048,
+        "fidelity": 0.992317904,
+        "slots": 75972608,
+        "oldPeak": 1184
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "batch16-buffered",
+      "limit": 1940,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 41829,
+        "localDepth": 157,
+        "peak": 1184,
+        "T": 2048,
+        "fidelity": 0.992317904,
+        "slots": 75972608,
+        "oldPeak": 1184
+      },
+      "earlier": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 46359,
+        "localDepth": 12463,
+        "peak": 1554,
+        "T": 54496,
+        "fidelity": 0.9902808962519022,
+        "slots": 78809755,
+        "oldPeak": 1554
+      },
+      "best": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 46359,
+        "localDepth": 12463,
+        "peak": 1554,
+        "T": 54496,
+        "fidelity": 0.9902808962519022,
+        "slots": 78809755,
+        "oldPeak": 1554
+      },
+      "qualified": null,
+      "pool": 2
+    },
+    {
+      "profile": "batch16-buffered",
+      "limit": 2946,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 41829,
+        "localDepth": 157,
+        "peak": 1184,
+        "T": 2048,
+        "fidelity": 0.992317904,
+        "slots": 75972608,
+        "oldPeak": 1184
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 39273,
+        "localDepth": 5377,
+        "peak": 2051,
+        "T": 53448,
+        "fidelity": 0.9911540030519022,
+        "slots": 70223467,
+        "oldPeak": 2068
+      },
+      "best": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 38265,
+        "localDepth": 4369,
+        "peak": 2624,
+        "T": 47432,
+        "fidelity": 0.9910325177519022,
+        "slots": 71861760,
+        "oldPeak": 2624
+      },
+      "qualified": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 38265,
+        "localDepth": 4369,
+        "peak": 2624,
+        "T": 47432,
+        "fidelity": 0.9910325177519022,
+        "slots": 71861760,
+        "oldPeak": 2624
+      },
+      "pool": 6
+    },
+    {
+      "profile": "batch16-buffered",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 41829,
+        "localDepth": 157,
+        "peak": 1184,
+        "T": 2048,
+        "fidelity": 0.992317904,
+        "slots": 75972608,
+        "oldPeak": 1184
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 39273,
+        "localDepth": 5377,
+        "peak": 2051,
+        "T": 53448,
+        "fidelity": 0.9911540030519022,
+        "slots": 70223467,
+        "oldPeak": 2068
+      },
+      "best": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 38265,
+        "localDepth": 4369,
+        "peak": 2624,
+        "T": 47432,
+        "fidelity": 0.9910325177519022,
+        "slots": 71861760,
+        "oldPeak": 2624
+      },
+      "qualified": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 38265,
+        "localDepth": 4369,
+        "peak": 2624,
+        "T": 47432,
+        "fidelity": 0.9910325177519022,
+        "slots": 71861760,
+        "oldPeak": 2624
+      },
+      "pool": 12
+    },
+    {
+      "profile": "stream4",
+      "limit": 2009,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52446,
+        "localDepth": 534,
+        "peak": 1092,
+        "T": 2048,
+        "fidelity": 0.9915104268,
+        "slots": 84013872,
+        "oldPeak": 1092
+      },
+      "earlier": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 79813,
+        "localDepth": 39213,
+        "peak": 2009,
+        "T": 83500,
+        "fidelity": 0.9816999967724603,
+        "slots": 129501515,
+        "oldPeak": 2013
+      },
+      "best": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 79813,
+        "localDepth": 39213,
+        "peak": 2009,
+        "T": 83500,
+        "fidelity": 0.9816999967724603,
+        "slots": 129501515,
+        "oldPeak": 2013
+      },
+      "qualified": null,
+      "pool": 1
+    },
+    {
+      "profile": "stream4",
+      "limit": 5909,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52446,
+        "localDepth": 534,
+        "peak": 1092,
+        "T": 2048,
+        "fidelity": 0.9915104268,
+        "slots": 84013872,
+        "oldPeak": 1092
+      },
+      "earlier": {
+        "label": "half12",
+        "policy": "critical",
+        "cycles": 57495,
+        "localDepth": 16895,
+        "peak": 5904,
+        "T": 63288,
+        "fidelity": 0.9805414936724604,
+        "slots": 142675016,
+        "oldPeak": 5913
+      },
+      "best": {
+        "label": "suffix13",
+        "policy": "critical",
+        "cycles": 57313,
+        "localDepth": 16713,
+        "peak": 5904,
+        "T": 63288,
+        "fidelity": 0.9806321418724604,
+        "slots": 141811894,
+        "oldPeak": 5913
+      },
+      "qualified": null,
+      "pool": 10
+    },
+    {
+      "profile": "stream4",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52446,
+        "localDepth": 534,
+        "peak": 1092,
+        "T": 2048,
+        "fidelity": 0.9915104268,
+        "slots": 84013872,
+        "oldPeak": 1092
+      },
+      "earlier": {
+        "label": "half12",
+        "policy": "critical",
+        "cycles": 57495,
+        "localDepth": 16895,
+        "peak": 5904,
+        "T": 63288,
+        "fidelity": 0.9805414936724604,
+        "slots": 142675016,
+        "oldPeak": 5913
+      },
+      "best": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 56396,
+        "localDepth": 15796,
+        "peak": 6869,
+        "T": 45880,
+        "fidelity": 0.9776475160724604,
+        "slots": 172899752,
+        "oldPeak": 6869
+      },
+      "qualified": null,
+      "pool": 12
+    },
+    {
+      "profile": "batch4-small",
+      "limit": 2009,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52443,
+        "localDepth": 531,
+        "peak": 1104,
+        "T": 2048,
+        "fidelity": 0.9913850448,
+        "slots": 85267680,
+        "oldPeak": 1104
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "batch4-small",
+      "limit": 5909,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52443,
+        "localDepth": 531,
+        "peak": 1104,
+        "T": 2048,
+        "fidelity": 0.9913850448,
+        "slots": 85267680,
+        "oldPeak": 1104
+      },
+      "earlier": {
+        "label": "half12",
+        "policy": "critical",
+        "cycles": 57766,
+        "localDepth": 17166,
+        "peak": 5896,
+        "T": 63288,
+        "fidelity": 0.9802767095724604,
+        "slots": 145269734,
+        "oldPeak": 5925
+      },
+      "best": {
+        "label": "suffix13",
+        "policy": "critical",
+        "cycles": 57322,
+        "localDepth": 16722,
+        "peak": 5896,
+        "T": 63288,
+        "fidelity": 0.9804885445724604,
+        "slots": 143194744,
+        "oldPeak": 5925
+      },
+      "qualified": null,
+      "pool": 10
+    },
+    {
+      "profile": "batch4-small",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52443,
+        "localDepth": 531,
+        "peak": 1104,
+        "T": 2048,
+        "fidelity": 0.9913850448,
+        "slots": 85267680,
+        "oldPeak": 1104
+      },
+      "earlier": {
+        "label": "half12",
+        "policy": "critical",
+        "cycles": 57766,
+        "localDepth": 17166,
+        "peak": 5896,
+        "T": 63288,
+        "fidelity": 0.9802767095724604,
+        "slots": 145269734,
+        "oldPeak": 5925
+      },
+      "best": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 56414,
+        "localDepth": 15814,
+        "peak": 6881,
+        "T": 45880,
+        "fidelity": 0.9775000476724603,
+        "slots": 174321313,
+        "oldPeak": 6881
+      },
+      "qualified": null,
+      "pool": 12
+    },
+    {
+      "profile": "batch4-buffered",
+      "limit": 2009,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52443,
+        "localDepth": 531,
+        "peak": 1152,
+        "T": 2048,
+        "fidelity": 0.9908815872,
+        "slots": 90302208,
+        "oldPeak": 1152
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "batch4-buffered",
+      "limit": 5909,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52443,
+        "localDepth": 531,
+        "peak": 1152,
+        "T": 2048,
+        "fidelity": 0.9908815872,
+        "slots": 90302208,
+        "oldPeak": 1152
+      },
+      "earlier": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 79799,
+        "localDepth": 39199,
+        "peak": 2069,
+        "T": 83500,
+        "fidelity": 0.9807323043724604,
+        "slots": 139045360,
+        "oldPeak": 2073
+      },
+      "best": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 79799,
+        "localDepth": 39199,
+        "peak": 2069,
+        "T": 83500,
+        "fidelity": 0.9807323043724604,
+        "slots": 139045360,
+        "oldPeak": 2073
+      },
+      "qualified": null,
+      "pool": 2
+    },
+    {
+      "profile": "batch4-buffered",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52443,
+        "localDepth": 531,
+        "peak": 1152,
+        "T": 2048,
+        "fidelity": 0.9908815872,
+        "slots": 90302208,
+        "oldPeak": 1152
+      },
+      "earlier": {
+        "label": "half12",
+        "policy": "critical",
+        "cycles": 57654,
+        "localDepth": 17054,
+        "peak": 5944,
+        "T": 63288,
+        "fidelity": 0.9797688517724603,
+        "slots": 150268356,
+        "oldPeak": 5973
+      },
+      "best": {
+        "label": "fan-full13",
+        "policy": "critical",
+        "cycles": 56390,
+        "localDepth": 15790,
+        "peak": 6929,
+        "T": 45880,
+        "fidelity": 0.9769669968724604,
+        "slots": 179571865,
+        "oldPeak": 6929
+      },
+      "qualified": null,
+      "pool": 12
+    },
+    {
+      "profile": "batch16-buffered",
+      "limit": 2009,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52059,
+        "localDepth": 147,
+        "peak": 1216,
+        "T": 2048,
+        "fidelity": 0.9902815808,
+        "slots": 96302208,
+        "oldPeak": 1216
+      },
+      "earlier": null,
+      "best": null,
+      "qualified": null,
+      "pool": 0
+    },
+    {
+      "profile": "batch16-buffered",
+      "limit": 5909,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52059,
+        "localDepth": 147,
+        "peak": 1216,
+        "T": 2048,
+        "fidelity": 0.9902815808,
+        "slots": 96302208,
+        "oldPeak": 1216
+      },
+      "earlier": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 69294,
+        "localDepth": 28694,
+        "peak": 2137,
+        "T": 83500,
+        "fidelity": 0.9825199284724602,
+        "slots": 121436586,
+        "oldPeak": 2137
+      },
+      "best": {
+        "label": "stream11",
+        "policy": "critical",
+        "cycles": 69294,
+        "localDepth": 28694,
+        "peak": 2137,
+        "T": 83500,
+        "fidelity": 0.9825199284724602,
+        "slots": 121436586,
+        "oldPeak": 2137
+      },
+      "qualified": null,
+      "pool": 2
+    },
+    {
+      "profile": "batch16-buffered",
+      "limit": null,
+      "direct": {
+        "label": "direct",
+        "policy": "critical",
+        "cycles": 52059,
+        "localDepth": 147,
+        "peak": 1216,
+        "T": 2048,
+        "fidelity": 0.9902815808,
+        "slots": 96302208,
+        "oldPeak": 1216
+      },
+      "earlier": {
+        "label": "prefix11",
+        "policy": "critical",
+        "cycles": 50098,
+        "localDepth": 9498,
+        "peak": 6001,
+        "T": 80632,
+        "fidelity": 0.9844561654724603,
+        "slots": 102448606,
+        "oldPeak": 6037
+      },
+      "best": {
+        "label": "fan-quarter13",
+        "policy": "critical",
+        "cycles": 49726,
+        "localDepth": 9126,
+        "peak": 6001,
+        "T": 71992,
+        "fidelity": 0.9834295525724603,
+        "slots": 113320655,
+        "oldPeak": 6037
+      },
+      "qualified": null,
+      "pool": 12
+    }
+  ],
+  "resourceShards": [
+    "ccg14_r8_n16.json",
+    "ccg14_r8_n32.json",
+    "ccg14_r16_n32.json",
+    "ccg14_r8_n64_stream4.json",
+    "ccg14_r8_n64_batch4-small.json",
+    "ccg14_r8_n64_batch4-buffered.json",
+    "ccg14_r8_n64_batch16-buffered.json"
+  ]
+}

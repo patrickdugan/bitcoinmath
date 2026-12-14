@@ -1,0 +1,149 @@
+{
+  "commit": "5af0307b5f3400dd87b4bd74a2002a724609c0bc",
+  "scope": "Deterministic CCG-18A through K source and receipts; timings excluded",
+  "stages": [
+    {
+      "letter": "a",
+      "source": {
+        "blob": "42d3da4c2b42cbf9bbf844e37f3f6b3dc7a7e611",
+        "bytes": 8859
+      },
+      "receipt": {
+        "blob": "b0a5751cf9d1d8c8d195a09e8f84a42af41d47ad",
+        "bytes": 2942
+      },
+      "status": "CCG18A_BOUNDED_GENERIC_JOINT_ORACLE_PASS",
+      "remoteV8Replay": "byte_identical"
+    },
+    {
+      "letter": "b",
+      "source": {
+        "blob": "0542f63b364bddf0fe8b3dbb356b6bc920403376",
+        "bytes": 11214
+      },
+      "receipt": {
+        "blob": "c143a0ce1778bc06d1d19423725b5d68cd27a4f7",
+        "bytes": 3681
+      },
+      "status": "CCG18B_GENERIC_DOMINANCE_PASS",
+      "remoteV8Replay": "byte_identical"
+    },
+    {
+      "letter": "c",
+      "source": {
+        "blob": "da50ec2797a215a6dfd117762d29f51a155f339e",
+        "bytes": 15922
+      },
+      "receipt": {
+        "blob": "08c25f21b08e8f7c6f97df06d4fecde5d16f0910",
+        "bytes": 14961
+      },
+      "status": "CCG18C_GENERIC_CERTIFIED_SEARCH_PASS",
+      "remoteV8Replay": "byte_identical"
+    },
+    {
+      "letter": "d",
+      "source": {
+        "blob": "0ce78c22cae06103e0b3247f73fe2802df027b5f",
+        "bytes": 24178
+      },
+      "receipt": {
+        "blob": "120d0e6c3991dbb5e2ddeb5647e1b9e5ce4e0497",
+        "bytes": 16599
+      },
+      "status": "CCG18D_GENERIC_HALL_EDF_PASS",
+      "remoteV8Replay": "byte_identical"
+    },
+    {
+      "letter": "e",
+      "source": {
+        "blob": "58d985cb4ce77d4dfa7f5262d4dbed16d7624c6f",
+        "bytes": 28915
+      },
+      "receipt": {
+        "blob": "b172caf6935e48613533b7d46efaa40f15ae06e1",
+        "bytes": 30483
+      },
+      "status": "CCG18E_GENERIC_REDUNDANCY_PASS",
+      "remoteV8Replay": "byte_identical"
+    },
+    {
+      "letter": "f",
+      "source": {
+        "blob": "de2f126880b2d8fb259e4234b713c0f8733f8323",
+        "bytes": 26654
+      },
+      "receipt": {
+        "blob": "d2fb7081644eef1640386c26c8c931673fc972d1",
+        "bytes": 45551
+      },
+      "status": "CCG18F_GENERIC_LAZY_REFINEMENT_PASS",
+      "remoteV8Replay": "byte_identical"
+    },
+    {
+      "letter": "g",
+      "source": {
+        "blob": "ab676fc38b0c18dbd61046a80b196527a94cbc7a",
+        "bytes": 35297
+      },
+      "receipt": {
+        "blob": "145592c40815c9a437a6c2e4d3b8c5737c3c1726",
+        "bytes": 64117
+      },
+      "status": "CCG18G_GENERIC_RESOURCE_PASS",
+      "remoteV8Replay": "byte_identical"
+    },
+    {
+      "letter": "h",
+      "source": {
+        "blob": "825bee3e57059fb46c68aaa87268f65da8a4b736",
+        "bytes": 39457
+      },
+      "receipt": {
+        "blob": "fd671fe35e209b7b2dba1dc064a30b84e9b560df",
+        "bytes": 75536
+      },
+      "status": "CCG18H_GENERIC_BUDGET_PASS",
+      "remoteV8Replay": "byte_identical"
+    },
+    {
+      "letter": "i",
+      "source": {
+        "blob": "2757dcb2d7b71924518a518bb9e947fdc207cfb0",
+        "bytes": 49181
+      },
+      "receipt": {
+        "blob": "3f6f71ba0392acd5d90c95379fc76e6df099debc",
+        "bytes": 102619
+      },
+      "status": "CCG18I_GENERIC_BLOCK_PASS",
+      "remoteV8Replay": "byte_identical"
+    },
+    {
+      "letter": "j",
+      "source": {
+        "blob": "08848501c26d20fc8d35b03048be7a0051ae4e0d",
+        "bytes": 15277
+      },
+      "receipt": {
+        "blob": "d06310052b53c72ea7c2530895a6f9ce280c3f88",
+        "bytes": 9089
+      },
+      "status": "CCG18J_GENERIC_FULL_BANK_BLOCK_PASS",
+      "remoteV8Replay": "byte_identical"
+    },
+    {
+      "letter": "k",
+      "source": {
+        "blob": "f1e9de9c11a9c5cfa431f8f25f3e8aae451dbbf9",
+        "bytes": 47156
+      },
+      "receipt": {
+        "blob": "faf039b0c790ad9dbec520bf0a47c2ec9f5b347c",
+        "bytes": 92485
+      },
+      "status": "CCG18K_GENERIC_SHARED_SUFFIX_PASS",
+      "remoteV8Replay": "byte_identical"
+    }
+  ]
+}

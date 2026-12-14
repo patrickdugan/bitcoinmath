@@ -1,0 +1,285 @@
+{
+  "status": "CCG04_CLEAN_EXACT_CERTIFICATES_PASS",
+  "certifiedPoints": 18,
+  "analyticPoints": 7,
+  "scalarChecks": 510,
+  "results": [
+    {
+      "name": "full1",
+      "n": 1,
+      "rows": [
+        1,
+        2
+      ],
+      "K": 4,
+      "distinctSliceSupports": 4,
+      "maxSliceRank": 1,
+      "values": [
+        {
+          "budget": 0,
+          "L": 1,
+          "clean": "1/2",
+          "xor": "1/4",
+          "primalConstraints": 4,
+          "dualNonzero": 1
+        },
+        {
+          "budget": 1,
+          "L": 2,
+          "clean": "2/3",
+          "xor": "1/2",
+          "primalConstraints": 4,
+          "dualNonzero": 3
+        },
+        {
+          "budget": 2,
+          "L": 4,
+          "clean": "1",
+          "xor": "1",
+          "analytic": "full support"
+        }
+      ]
+    },
+    {
+      "name": "full2",
+      "n": 2,
+      "rows": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "K": 256,
+      "distinctSliceSupports": 234,
+      "maxSliceRank": 4,
+      "values": [
+        {
+          "budget": 0,
+          "L": 1,
+          "clean": "1/16",
+          "xor": "1/256",
+          "analytic": "zero budget"
+        },
+        {
+          "budget": 1,
+          "L": 2,
+          "clean": "3/44",
+          "xor": "1/128",
+          "primalConstraints": 234,
+          "dualNonzero": 33
+        },
+        {
+          "budget": 2,
+          "L": 4,
+          "clean": "7/88",
+          "xor": "1/64",
+          "primalConstraints": 234,
+          "dualNonzero": 11
+        },
+        {
+          "budget": 3,
+          "L": 8,
+          "clean": "9/88",
+          "xor": "1/32",
+          "primalConstraints": 234,
+          "dualNonzero": 43
+        },
+        {
+          "budget": 8,
+          "L": 256,
+          "clean": "1",
+          "xor": "1",
+          "analytic": "full support"
+        }
+      ]
+    },
+    {
+      "name": "hyperplane2",
+      "n": 2,
+      "rows": [
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "K": 128,
+      "distinctSliceSupports": 100,
+      "maxSliceRank": 4,
+      "values": [
+        {
+          "budget": 0,
+          "L": 1,
+          "clean": "1/16",
+          "xor": "1/128",
+          "analytic": "zero budget"
+        },
+        {
+          "budget": 1,
+          "L": 2,
+          "clean": "3/32",
+          "xor": "1/64",
+          "primalConstraints": 100,
+          "dualNonzero": 4
+        },
+        {
+          "budget": 2,
+          "L": 4,
+          "clean": "3/20",
+          "xor": "1/32",
+          "primalConstraints": 100,
+          "dualNonzero": 6
+        },
+        {
+          "budget": 3,
+          "L": 8,
+          "clean": "1/4",
+          "xor": "1/16",
+          "primalConstraints": 100,
+          "dualNonzero": 6
+        },
+        {
+          "budget": 7,
+          "L": 128,
+          "clean": "1",
+          "xor": "1",
+          "analytic": "full support"
+        }
+      ]
+    },
+    {
+      "name": "outer2_c1",
+      "n": 2,
+      "rows": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        64
+      ],
+      "K": 40,
+      "distinctSliceSupports": 53,
+      "maxSliceRank": 2,
+      "values": [
+        {
+          "budget": 0,
+          "L": 1,
+          "clean": "1/4",
+          "xor": "1/40",
+          "primalConstraints": 53,
+          "dualNonzero": 1
+        },
+        {
+          "budget": 1,
+          "L": 2,
+          "clean": "7/26",
+          "xor": "1/20",
+          "primalConstraints": 53,
+          "dualNonzero": 13
+        },
+        {
+          "budget": 2,
+          "L": 4,
+          "clean": "4/13",
+          "xor": "1/10",
+          "primalConstraints": 53,
+          "dualNonzero": 13
+        },
+        {
+          "budget": 3,
+          "L": 8,
+          "clean": "5/13",
+          "xor": "1/5",
+          "primalConstraints": 53,
+          "dualNonzero": 13
+        },
+        {
+          "budget": 4,
+          "L": 16,
+          "clean": "7/13",
+          "xor": "2/5",
+          "primalConstraints": 53,
+          "dualNonzero": 13
+        },
+        {
+          "budget": 5,
+          "L": 32,
+          "clean": "11/13",
+          "xor": "4/5",
+          "primalConstraints": 53,
+          "dualNonzero": 13
+        },
+        {
+          "budget": 6,
+          "L": 40,
+          "clean": "1",
+          "xor": "1",
+          "analytic": "full support"
+        }
+      ]
+    },
+    {
+      "name": "inner2_c1",
+      "n": 2,
+      "rows": [
+        2,
+        8,
+        16,
+        32,
+        64,
+        128
+      ],
+      "K": 16,
+      "distinctSliceSupports": 12,
+      "maxSliceRank": 3,
+      "values": [
+        {
+          "budget": 0,
+          "L": 1,
+          "clean": "1/8",
+          "xor": "1/16",
+          "primalConstraints": 12,
+          "dualNonzero": 1
+        },
+        {
+          "budget": 1,
+          "L": 2,
+          "clean": "7/36",
+          "xor": "1/8",
+          "primalConstraints": 12,
+          "dualNonzero": 9
+        },
+        {
+          "budget": 2,
+          "L": 4,
+          "clean": "7/22",
+          "xor": "1/4",
+          "primalConstraints": 12,
+          "dualNonzero": 11
+        },
+        {
+          "budget": 3,
+          "L": 8,
+          "clean": "6/11",
+          "xor": "1/2",
+          "primalConstraints": 12,
+          "dualNonzero": 11
+        },
+        {
+          "budget": 4,
+          "L": 16,
+          "clean": "1",
+          "xor": "1",
+          "analytic": "full support"
+        }
+      ]
+    }
+  ]
+}

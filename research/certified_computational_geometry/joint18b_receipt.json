@@ -1,0 +1,212 @@
+{
+  "status": "CCG18B_GENERIC_DOMINANCE_PASS",
+  "checks": {
+    "bankFixtures": 8748,
+    "orderedPairs": 332424,
+    "feasibleLowPairs": 103200,
+    "infeasibleLowPairs": 229224,
+    "strictRichCostIncreases": 22030,
+    "strictRichCostDecreases": 11821,
+    "upperBoundEqualities": 68427,
+    "positiveWarmBounds": 14384,
+    "maxBoundSlack": 28,
+    "gridCases": 1024,
+    "gridFeasible": 732,
+    "gridInfeasible": 292,
+    "replayedWitnesses": 2928,
+    "independentSchedules": 53440,
+    "independentLegalSchedules": 41428,
+    "independentDemandTraces": 6674
+  },
+  "metrics": {
+    "none": {
+      "expanded": 92366,
+      "transitions": 482868,
+      "pruned": 0,
+      "comparisons": 0,
+      "peak": 252,
+      "rawPeak": 252
+    },
+    "inventory": {
+      "expanded": 92366,
+      "transitions": 482868,
+      "pruned": 2772,
+      "comparisons": 98321,
+      "peak": 240,
+      "rawPeak": 252
+    },
+    "inventory_warm": {
+      "expanded": 78086,
+      "transitions": 407417,
+      "pruned": 26205,
+      "comparisons": 195609,
+      "peak": 150,
+      "rawPeak": 240
+    },
+    "progress": {
+      "expanded": 69509,
+      "transitions": 370904,
+      "pruned": 35236,
+      "comparisons": 290556,
+      "peak": 126,
+      "rawPeak": 192
+    }
+  },
+  "witnesses": [
+    {
+      "name": "surplus_cost_tight_no_opportunity",
+      "m": {
+        "T": 3,
+        "P": 4,
+        "H": 2,
+        "W": 1,
+        "B": 1,
+        "J": 1,
+        "O": 0,
+        "S": 0,
+        "M": 3,
+        "V": 0,
+        "D": 0
+      },
+      "t": 0,
+      "d": [
+        0,
+        0,
+        0
+      ],
+      "lo": [
+        0,
+        0
+      ],
+      "hi": [
+        1,
+        0
+      ],
+      "loCost": 0,
+      "hiCost": 9,
+      "upper": 9,
+      "k": [
+        9,
+        6,
+        3,
+        0
+      ]
+    },
+    {
+      "name": "reverse_feasibility_cliff",
+      "m": {
+        "T": 1,
+        "P": 2,
+        "H": 1,
+        "W": 1,
+        "B": 1,
+        "J": 1,
+        "O": 0,
+        "S": 0,
+        "M": 0,
+        "V": 0,
+        "D": 0
+      },
+      "t": 0,
+      "d": [
+        1
+      ],
+      "lo": [
+        0,
+        0
+      ],
+      "hi": [
+        1,
+        0
+      ],
+      "loCost": "infeasible",
+      "hiCost": 0,
+      "upper": 0,
+      "k": [
+        0,
+        0
+      ]
+    },
+    {
+      "name": "reverse_cost_unbounded_family_sample",
+      "m": {
+        "T": 2,
+        "P": 1,
+        "H": 1,
+        "W": 1,
+        "B": 1,
+        "J": 1,
+        "O": 1000000,
+        "S": 0,
+        "M": 0,
+        "V": 0,
+        "D": 0
+      },
+      "t": 1,
+      "d": [
+        0,
+        1
+      ],
+      "lo": [
+        0,
+        0
+      ],
+      "hi": [
+        1,
+        0
+      ],
+      "loCost": 1000000,
+      "hiCost": 0,
+      "upper": 0,
+      "k": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "name": "warm_age_can_hurt",
+      "m": {
+        "T": 3,
+        "P": 1,
+        "H": 1,
+        "W": 2,
+        "B": 1,
+        "J": 1,
+        "O": 0,
+        "S": 0,
+        "M": 1,
+        "V": 2,
+        "D": 2
+      },
+      "t": 1,
+      "d": [
+        0,
+        0,
+        1
+      ],
+      "lo": [
+        0,
+        0
+      ],
+      "hi": [
+        0,
+        1
+      ],
+      "loCost": 0,
+      "hiCost": 1,
+      "upper": 2,
+      "k": [
+        3,
+        2,
+        2,
+        0
+      ]
+    }
+  ],
+  "scope": "Generic deterministic fixed-horizon task scheduling; independent fixed-demand and absolute-start exhaustive oracles.",
+  "limitations": [
+    "Upper one-sided surplus bound, not an exact marginal value.",
+    "No scalable full-size experiment, hardware, coherent simulation, or Lean proof."
+  ]
+}

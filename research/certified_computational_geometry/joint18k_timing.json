@@ -1,0 +1,42 @@
+{
+  "method": "V8 Date.now summed search call milliseconds; one untimed warmup, three full grid repetitions; fixed mode order; oracle and bounded reruns excluded; includes validation assertions",
+  "samples": [
+    {
+      "eager_cycle": 879,
+      "eager_local": 1042,
+      "eager_shared": 750,
+      "lazy_cycle": 845,
+      "lazy_local": 980,
+      "lazy_shared": 819,
+      "lazy_prefix_shared": 796
+    },
+    {
+      "eager_cycle": 912,
+      "eager_local": 1052,
+      "eager_shared": 802,
+      "lazy_cycle": 895,
+      "lazy_local": 1017,
+      "lazy_shared": 855,
+      "lazy_prefix_shared": 844
+    },
+    {
+      "eager_cycle": 909,
+      "eager_local": 1100,
+      "eager_shared": 807,
+      "lazy_cycle": 899,
+      "lazy_local": 1036,
+      "lazy_shared": 864,
+      "lazy_prefix_shared": 830
+    }
+  ],
+  "median": {
+    "eager_cycle": 909,
+    "eager_local": 1052,
+    "eager_shared": 802,
+    "lazy_cycle": 895,
+    "lazy_local": 1017,
+    "lazy_shared": 855,
+    "lazy_prefix_shared": 830
+  },
+  "limitations": "CPU, host load and V8 version unavailable; per-search millisecond rounding; fixed mode order; no memory measurement"
+}

@@ -1,0 +1,578 @@
+{
+  "status": "CCG02_EXACT_STRUCTURED_AND_SAMPLED_PASS",
+  "seed": "0x9e3779b9",
+  "records": [
+    {
+      "n": 1,
+      "MRD": [
+        {
+          "maxExcludedRank": 0,
+          "dimension": 1,
+          "nonzero": 1,
+          "minRank": 1
+        }
+      ],
+      "matrixRankCounts": [
+        1,
+        1
+      ],
+      "structured": [
+        {
+          "c": 0,
+          "h": 1,
+          "outerSlice": 0,
+          "innerSlice": 0,
+          "outerQuotient": 0,
+          "innerQuotient": 0,
+          "outerSupport": 1,
+          "observedOuter": 1,
+          "observedInner": 1,
+          "outerCoherentLower": 0,
+          "innerCoherentExact": 0
+        },
+        {
+          "c": 1,
+          "h": 0,
+          "outerSlice": 1,
+          "innerSlice": 1,
+          "outerQuotient": 2,
+          "innerQuotient": 2,
+          "outerSupport": 4,
+          "observedOuter": 4,
+          "observedInner": 4,
+          "outerCoherentLower": 2,
+          "innerCoherentExact": 2
+        }
+      ],
+      "sampled": 24,
+      "projectionChecks": 24,
+      "fullRank": 8,
+      "frequencyChecks": 24,
+      "sampleByH": [
+        {
+          "h": 0,
+          "worstConstructedSlice": 1
+        },
+        {
+          "h": 1,
+          "worstConstructedSlice": 0
+        },
+        {
+          "h": 2,
+          "worstConstructedSlice": 0
+        }
+      ]
+    },
+    {
+      "n": 2,
+      "MRD": [
+        {
+          "maxExcludedRank": 0,
+          "dimension": 4,
+          "nonzero": 15,
+          "minRank": 1
+        },
+        {
+          "maxExcludedRank": 1,
+          "dimension": 2,
+          "nonzero": 3,
+          "minRank": 2
+        }
+      ],
+      "matrixRankCounts": [
+        1,
+        9,
+        6
+      ],
+      "structured": [
+        {
+          "c": 0,
+          "h": 4,
+          "outerSlice": 0,
+          "innerSlice": 0,
+          "outerQuotient": 0,
+          "innerQuotient": 0,
+          "outerSupport": 1,
+          "observedOuter": 1,
+          "observedInner": 1,
+          "outerCoherentLower": 0,
+          "innerCoherentExact": 0
+        },
+        {
+          "c": 1,
+          "h": 2,
+          "outerSlice": 2,
+          "innerSlice": 3,
+          "outerQuotient": 6,
+          "innerQuotient": 4,
+          "outerSupport": 40,
+          "observedOuter": 40,
+          "observedInner": 16,
+          "outerCoherentLower": 6,
+          "innerCoherentExact": 4
+        },
+        {
+          "c": 2,
+          "h": 0,
+          "outerSlice": 4,
+          "innerSlice": 4,
+          "outerQuotient": 8,
+          "innerQuotient": 8,
+          "outerSupport": 256,
+          "observedOuter": 256,
+          "observedInner": 256,
+          "outerCoherentLower": 8,
+          "innerCoherentExact": 8
+        }
+      ],
+      "sampled": 72,
+      "projectionChecks": 72,
+      "fullRank": 16,
+      "frequencyChecks": 72,
+      "sampleByH": [
+        {
+          "h": 0,
+          "worstConstructedSlice": 4
+        },
+        {
+          "h": 1,
+          "worstConstructedSlice": 4
+        },
+        {
+          "h": 2,
+          "worstConstructedSlice": 3
+        },
+        {
+          "h": 3,
+          "worstConstructedSlice": 2
+        },
+        {
+          "h": 4,
+          "worstConstructedSlice": 2
+        },
+        {
+          "h": 5,
+          "worstConstructedSlice": 1
+        },
+        {
+          "h": 6,
+          "worstConstructedSlice": 1
+        },
+        {
+          "h": 7,
+          "worstConstructedSlice": 0
+        },
+        {
+          "h": 8,
+          "worstConstructedSlice": 0
+        }
+      ]
+    },
+    {
+      "n": 3,
+      "MRD": [
+        {
+          "maxExcludedRank": 0,
+          "dimension": 9,
+          "nonzero": 511,
+          "minRank": 1
+        },
+        {
+          "maxExcludedRank": 1,
+          "dimension": 6,
+          "nonzero": 63,
+          "minRank": 2
+        },
+        {
+          "maxExcludedRank": 2,
+          "dimension": 3,
+          "nonzero": 7,
+          "minRank": 3
+        }
+      ],
+      "matrixRankCounts": [
+        1,
+        49,
+        294,
+        168
+      ],
+      "structured": [
+        {
+          "c": 0,
+          "h": 9,
+          "outerSlice": 0,
+          "innerSlice": 0,
+          "outerQuotient": 0,
+          "innerQuotient": 0,
+          "outerSupport": 1,
+          "observedOuter": 1,
+          "observedInner": 1,
+          "outerCoherentLower": 0,
+          "innerCoherentExact": 0
+        },
+        {
+          "c": 1,
+          "h": 6,
+          "outerSlice": 3,
+          "innerSlice": 5,
+          "outerQuotient": 12,
+          "innerQuotient": 6,
+          "outerSupport": 400,
+          "observedOuter": 400,
+          "observedInner": 64,
+          "outerCoherentLower": 9,
+          "innerCoherentExact": 6
+        },
+        {
+          "c": 2,
+          "h": 3,
+          "outerSlice": 6,
+          "innerSlice": 8,
+          "outerQuotient": 15,
+          "innerQuotient": 12,
+          "outerSupport": 22016,
+          "observedOuter": 22016,
+          "observedInner": 4096,
+          "outerCoherentLower": 15,
+          "innerCoherentExact": 12
+        },
+        {
+          "c": 3,
+          "h": 0,
+          "outerSlice": 9,
+          "innerSlice": 9,
+          "outerQuotient": 18,
+          "innerQuotient": 18,
+          "outerSupport": 262144,
+          "observedOuter": 262144,
+          "observedInner": 262144,
+          "outerCoherentLower": 18,
+          "innerCoherentExact": 18
+        }
+      ],
+      "sampled": 152,
+      "projectionChecks": 152,
+      "fullRank": 16,
+      "frequencyChecks": 0,
+      "sampleByH": [
+        {
+          "h": 0,
+          "worstConstructedSlice": 9
+        },
+        {
+          "h": 1,
+          "worstConstructedSlice": 9
+        },
+        {
+          "h": 2,
+          "worstConstructedSlice": 9
+        },
+        {
+          "h": 3,
+          "worstConstructedSlice": 9
+        },
+        {
+          "h": 4,
+          "worstConstructedSlice": 9
+        },
+        {
+          "h": 5,
+          "worstConstructedSlice": 8
+        },
+        {
+          "h": 6,
+          "worstConstructedSlice": 8
+        },
+        {
+          "h": 7,
+          "worstConstructedSlice": 8
+        },
+        {
+          "h": 8,
+          "worstConstructedSlice": 8
+        },
+        {
+          "h": 9,
+          "worstConstructedSlice": 7
+        },
+        {
+          "h": 10,
+          "worstConstructedSlice": 6
+        },
+        {
+          "h": 11,
+          "worstConstructedSlice": 5
+        },
+        {
+          "h": 12,
+          "worstConstructedSlice": 5
+        },
+        {
+          "h": 13,
+          "worstConstructedSlice": 4
+        },
+        {
+          "h": 14,
+          "worstConstructedSlice": 3
+        },
+        {
+          "h": 15,
+          "worstConstructedSlice": 2
+        },
+        {
+          "h": 16,
+          "worstConstructedSlice": 1
+        },
+        {
+          "h": 17,
+          "worstConstructedSlice": 0
+        },
+        {
+          "h": 18,
+          "worstConstructedSlice": 0
+        }
+      ]
+    },
+    {
+      "n": 4,
+      "MRD": [
+        {
+          "maxExcludedRank": 0,
+          "dimension": 16,
+          "nonzero": 65535,
+          "minRank": 1
+        },
+        {
+          "maxExcludedRank": 1,
+          "dimension": 12,
+          "nonzero": 4095,
+          "minRank": 2
+        },
+        {
+          "maxExcludedRank": 2,
+          "dimension": 8,
+          "nonzero": 255,
+          "minRank": 3
+        },
+        {
+          "maxExcludedRank": 3,
+          "dimension": 4,
+          "nonzero": 15,
+          "minRank": 4
+        }
+      ],
+      "matrixRankCounts": [
+        1,
+        225,
+        7350,
+        37800,
+        20160
+      ],
+      "structured": [
+        {
+          "c": 0,
+          "h": 16,
+          "outerSlice": 0,
+          "innerSlice": 0,
+          "outerQuotient": 0,
+          "innerQuotient": 0,
+          "outerSupport": 1,
+          "observedOuter": null,
+          "observedInner": null,
+          "outerCoherentLower": 0,
+          "innerCoherentExact": 0
+        },
+        {
+          "c": 1,
+          "h": 12,
+          "outerSlice": 4,
+          "innerSlice": 7,
+          "outerQuotient": 20,
+          "innerQuotient": 8,
+          "outerSupport": 3616,
+          "observedOuter": null,
+          "observedInner": null,
+          "outerCoherentLower": 12,
+          "innerCoherentExact": 8
+        },
+        {
+          "c": 2,
+          "h": 8,
+          "outerSlice": 8,
+          "innerSlice": 12,
+          "outerQuotient": 24,
+          "innerQuotient": 16,
+          "outerSupport": 1939456,
+          "observedOuter": null,
+          "observedInner": null,
+          "outerCoherentLower": 21,
+          "innerCoherentExact": 16
+        },
+        {
+          "c": 3,
+          "h": 4,
+          "outerSlice": 12,
+          "innerSlice": 15,
+          "outerQuotient": 28,
+          "innerQuotient": 24,
+          "outerSupport": 185860096,
+          "observedOuter": null,
+          "observedInner": null,
+          "outerCoherentLower": 28,
+          "innerCoherentExact": 24
+        },
+        {
+          "c": 4,
+          "h": 0,
+          "outerSlice": 16,
+          "innerSlice": 16,
+          "outerQuotient": 32,
+          "innerQuotient": 32,
+          "outerSupport": 4294967296,
+          "observedOuter": null,
+          "observedInner": null,
+          "outerCoherentLower": 32,
+          "innerCoherentExact": 32
+        }
+      ],
+      "sampled": 264,
+      "projectionChecks": 264,
+      "fullRank": 24,
+      "frequencyChecks": 0,
+      "sampleByH": [
+        {
+          "h": 0,
+          "worstConstructedSlice": 16
+        },
+        {
+          "h": 1,
+          "worstConstructedSlice": 16
+        },
+        {
+          "h": 2,
+          "worstConstructedSlice": 16
+        },
+        {
+          "h": 3,
+          "worstConstructedSlice": 16
+        },
+        {
+          "h": 4,
+          "worstConstructedSlice": 16
+        },
+        {
+          "h": 5,
+          "worstConstructedSlice": 16
+        },
+        {
+          "h": 6,
+          "worstConstructedSlice": 16
+        },
+        {
+          "h": 7,
+          "worstConstructedSlice": 16
+        },
+        {
+          "h": 8,
+          "worstConstructedSlice": 16
+        },
+        {
+          "h": 9,
+          "worstConstructedSlice": 16
+        },
+        {
+          "h": 10,
+          "worstConstructedSlice": 16
+        },
+        {
+          "h": 11,
+          "worstConstructedSlice": 15
+        },
+        {
+          "h": 12,
+          "worstConstructedSlice": 16
+        },
+        {
+          "h": 13,
+          "worstConstructedSlice": 15
+        },
+        {
+          "h": 14,
+          "worstConstructedSlice": 15
+        },
+        {
+          "h": 15,
+          "worstConstructedSlice": 14
+        },
+        {
+          "h": 16,
+          "worstConstructedSlice": 13
+        },
+        {
+          "h": 17,
+          "worstConstructedSlice": 13
+        },
+        {
+          "h": 18,
+          "worstConstructedSlice": 12
+        },
+        {
+          "h": 19,
+          "worstConstructedSlice": 12
+        },
+        {
+          "h": 20,
+          "worstConstructedSlice": 10
+        },
+        {
+          "h": 21,
+          "worstConstructedSlice": 10
+        },
+        {
+          "h": 22,
+          "worstConstructedSlice": 9
+        },
+        {
+          "h": 23,
+          "worstConstructedSlice": 8
+        },
+        {
+          "h": 24,
+          "worstConstructedSlice": 7
+        },
+        {
+          "h": 25,
+          "worstConstructedSlice": 6
+        },
+        {
+          "h": 26,
+          "worstConstructedSlice": 5
+        },
+        {
+          "h": 27,
+          "worstConstructedSlice": 4
+        },
+        {
+          "h": 28,
+          "worstConstructedSlice": 3
+        },
+        {
+          "h": 29,
+          "worstConstructedSlice": 2
+        },
+        {
+          "h": 30,
+          "worstConstructedSlice": 1
+        },
+        {
+          "h": 31,
+          "worstConstructedSlice": 0
+        },
+        {
+          "h": 32,
+          "worstConstructedSlice": 0
+        }
+      ]
+    }
+  ]
+}

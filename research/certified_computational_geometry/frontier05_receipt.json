@@ -1,0 +1,922 @@
+{
+  "status": "CCG05_PASS",
+  "seed": "0x21e70f15",
+  "geometryRecords": [
+    {
+      "n": 1,
+      "c": 1,
+      "j": 0,
+      "activeDimension": 2,
+      "spaces": 1,
+      "representatives": 4,
+      "exhaustive": true
+    },
+    {
+      "n": 2,
+      "c": 1,
+      "j": 0,
+      "activeDimension": 4,
+      "spaces": 1,
+      "representatives": 16,
+      "exhaustive": true
+    },
+    {
+      "n": 2,
+      "c": 1,
+      "j": 1,
+      "activeDimension": 3,
+      "spaces": 15,
+      "representatives": 240,
+      "exhaustive": true
+    },
+    {
+      "n": 2,
+      "c": 2,
+      "j": 0,
+      "activeDimension": 8,
+      "spaces": 1,
+      "representatives": 256,
+      "exhaustive": true
+    },
+    {
+      "n": 2,
+      "c": 2,
+      "j": 1,
+      "activeDimension": 7,
+      "spaces": 255,
+      "representatives": 65280,
+      "exhaustive": true
+    },
+    {
+      "n": 3,
+      "c": 1,
+      "j": 0,
+      "activeDimension": 6,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 3,
+      "c": 1,
+      "j": 1,
+      "activeDimension": 5,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 3,
+      "c": 1,
+      "j": 2,
+      "activeDimension": 4,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 3,
+      "c": 2,
+      "j": 0,
+      "activeDimension": 12,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 3,
+      "c": 2,
+      "j": 1,
+      "activeDimension": 11,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 3,
+      "c": 2,
+      "j": 2,
+      "activeDimension": 10,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 3,
+      "c": 3,
+      "j": 0,
+      "activeDimension": 18,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 3,
+      "c": 3,
+      "j": 1,
+      "activeDimension": 17,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 3,
+      "c": 3,
+      "j": 2,
+      "activeDimension": 16,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 1,
+      "j": 0,
+      "activeDimension": 8,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 1,
+      "j": 1,
+      "activeDimension": 7,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 1,
+      "j": 2,
+      "activeDimension": 6,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 1,
+      "j": 3,
+      "activeDimension": 5,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 2,
+      "j": 0,
+      "activeDimension": 16,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 2,
+      "j": 1,
+      "activeDimension": 15,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 2,
+      "j": 2,
+      "activeDimension": 14,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 2,
+      "j": 3,
+      "activeDimension": 13,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 3,
+      "j": 0,
+      "activeDimension": 24,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 3,
+      "j": 1,
+      "activeDimension": 23,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 3,
+      "j": 2,
+      "activeDimension": 22,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 3,
+      "j": 3,
+      "activeDimension": 21,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 4,
+      "j": 0,
+      "activeDimension": 32,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 4,
+      "j": 1,
+      "activeDimension": 31,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 4,
+      "j": 2,
+      "activeDimension": 30,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    },
+    {
+      "n": 4,
+      "c": 4,
+      "j": 3,
+      "activeDimension": 29,
+      "spaces": 16,
+      "representatives": 512,
+      "exhaustive": false
+    }
+  ],
+  "geometryChecks": 78596,
+  "exhaustiveChecks": 65796,
+  "directChecks": 218,
+  "primalChecks": 798,
+  "rates": [
+    {
+      "r": 1,
+      "N": 1,
+      "exactBits": 1,
+      "entropyRate": 1,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 1,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        },
+        {
+          "target": "99/100",
+          "bits": 1,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 1,
+      "N": 2,
+      "exactBits": 2,
+      "entropyRate": 1,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 2,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        },
+        {
+          "target": "99/100",
+          "bits": 2,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 1,
+      "N": 4,
+      "exactBits": 4,
+      "entropyRate": 1,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 4,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        },
+        {
+          "target": "99/100",
+          "bits": 4,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 1,
+      "N": 8,
+      "exactBits": 8,
+      "entropyRate": 1,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 8,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        },
+        {
+          "target": "99/100",
+          "bits": 8,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 1,
+      "N": 16,
+      "exactBits": 16,
+      "entropyRate": 1,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 16,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        },
+        {
+          "target": "99/100",
+          "bits": 16,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 1,
+      "N": 32,
+      "exactBits": 32,
+      "entropyRate": 1,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 32,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        },
+        {
+          "target": "99/100",
+          "bits": 32,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 1,
+      "N": 64,
+      "exactBits": 64,
+      "entropyRate": 1,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 64,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        },
+        {
+          "target": "99/100",
+          "bits": 64,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 1,
+      "N": 128,
+      "exactBits": 128,
+      "entropyRate": 1,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 128,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        },
+        {
+          "target": "99/100",
+          "bits": 128,
+          "rate": 1,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "N": 1,
+      "exactBits": 2,
+      "entropyRate": 1.792481250360578,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 2,
+          "rate": 2,
+          "fidelityFloor8": "1.00000000"
+        },
+        {
+          "target": "99/100",
+          "bits": 2,
+          "rate": 2,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "N": 2,
+      "exactBits": 4,
+      "entropyRate": 1.792481250360578,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 4,
+          "rate": 2,
+          "fidelityFloor8": "1.00000000"
+        },
+        {
+          "target": "99/100",
+          "bits": 4,
+          "rate": 2,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "N": 4,
+      "exactBits": 8,
+      "entropyRate": 1.792481250360578,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 8,
+          "rate": 2,
+          "fidelityFloor8": "1.00000000"
+        },
+        {
+          "target": "99/100",
+          "bits": 8,
+          "rate": 2,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "N": 8,
+      "exactBits": 16,
+      "entropyRate": 1.792481250360578,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 15,
+          "rate": 1.875,
+          "fidelityFloor8": "0.91816700"
+        },
+        {
+          "target": "99/100",
+          "bits": 16,
+          "rate": 2,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "N": 16,
+      "exactBits": 32,
+      "entropyRate": 1.792481250360578,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 30,
+          "rate": 1.875,
+          "fidelityFloor8": "0.91726818"
+        },
+        {
+          "target": "99/100",
+          "bits": 32,
+          "rate": 2,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "N": 32,
+      "exactBits": 64,
+      "entropyRate": 1.792481250360578,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 60,
+          "rate": 1.875,
+          "fidelityFloor8": "0.92282151"
+        },
+        {
+          "target": "99/100",
+          "bits": 63,
+          "rate": 1.96875,
+          "fidelityFloor8": "0.99792186"
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "N": 64,
+      "exactBits": 128,
+      "entropyRate": 1.792481250360578,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 119,
+          "rate": 1.859375,
+          "fidelityFloor8": "0.91584402"
+        },
+        {
+          "target": "99/100",
+          "bits": 123,
+          "rate": 1.921875,
+          "fidelityFloor8": "0.99028793"
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "N": 128,
+      "exactBits": 256,
+      "entropyRate": 1.792481250360578,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 237,
+          "rate": 1.8515625,
+          "fidelityFloor8": "0.91820012"
+        },
+        {
+          "target": "99/100",
+          "bits": 244,
+          "rate": 1.90625,
+          "fidelityFloor8": "0.99349587"
+        }
+      ]
+    },
+    {
+      "r": 4,
+      "N": 1,
+      "exactBits": 4,
+      "entropyRate": 2.9534452978042594,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 4,
+          "rate": 4,
+          "fidelityFloor8": "1.00000000"
+        },
+        {
+          "target": "99/100",
+          "bits": 4,
+          "rate": 4,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 4,
+      "N": 2,
+      "exactBits": 8,
+      "entropyRate": 2.9534452978042594,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 8,
+          "rate": 4,
+          "fidelityFloor8": "1.00000000"
+        },
+        {
+          "target": "99/100",
+          "bits": 8,
+          "rate": 4,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 4,
+      "N": 4,
+      "exactBits": 16,
+      "entropyRate": 2.9534452978042594,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 14,
+          "rate": 3.5,
+          "fidelityFloor8": "0.93931851"
+        },
+        {
+          "target": "99/100",
+          "bits": 16,
+          "rate": 4,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 4,
+      "N": 8,
+      "exactBits": 32,
+      "entropyRate": 2.9534452978042594,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 28,
+          "rate": 3.5,
+          "fidelityFloor8": "0.93165917"
+        },
+        {
+          "target": "99/100",
+          "bits": 31,
+          "rate": 3.875,
+          "fidelityFloor8": "0.99672689"
+        }
+      ]
+    },
+    {
+      "r": 4,
+      "N": 16,
+      "exactBits": 64,
+      "entropyRate": 2.9534452978042594,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 53,
+          "rate": 3.3125,
+          "fidelityFloor8": "0.90184879"
+        },
+        {
+          "target": "99/100",
+          "bits": 59,
+          "rate": 3.6875,
+          "fidelityFloor8": "0.99169670"
+        }
+      ]
+    },
+    {
+      "r": 4,
+      "N": 32,
+      "exactBits": 128,
+      "entropyRate": 2.9534452978042594,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 104,
+          "rate": 3.25,
+          "fidelityFloor8": "0.90061616"
+        },
+        {
+          "target": "99/100",
+          "bits": 113,
+          "rate": 3.53125,
+          "fidelityFloor8": "0.99097141"
+        }
+      ]
+    },
+    {
+      "r": 4,
+      "N": 64,
+      "exactBits": 256,
+      "entropyRate": 2.9534452978042594,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 204,
+          "rate": 3.1875,
+          "fidelityFloor8": "0.90791881"
+        },
+        {
+          "target": "99/100",
+          "bits": 218,
+          "rate": 3.40625,
+          "fidelityFloor8": "0.99189099"
+        }
+      ]
+    },
+    {
+      "r": 4,
+      "N": 128,
+      "exactBits": 512,
+      "entropyRate": 2.9534452978042594,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 401,
+          "rate": 3.1328125,
+          "fidelityFloor8": "0.90845397"
+        },
+        {
+          "target": "99/100",
+          "bits": 421,
+          "rate": 3.2890625,
+          "fidelityFloor8": "0.99047633"
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 1,
+      "exactBits": 8,
+      "entropyRate": 4.997176718429429,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 8,
+          "rate": 8,
+          "fidelityFloor8": "1.00000000"
+        },
+        {
+          "target": "99/100",
+          "bits": 8,
+          "rate": 8,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 2,
+      "exactBits": 16,
+      "entropyRate": 4.997176718429429,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 16,
+          "rate": 8,
+          "fidelityFloor8": "1.00000000"
+        },
+        {
+          "target": "99/100",
+          "bits": 16,
+          "rate": 8,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 4,
+      "exactBits": 32,
+      "entropyRate": 4.997176718429429,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 26,
+          "rate": 6.5,
+          "fidelityFloor8": "0.93750579"
+        },
+        {
+          "target": "99/100",
+          "bits": 32,
+          "rate": 8,
+          "fidelityFloor8": "1.00000000"
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 8,
+      "exactBits": 64,
+      "entropyRate": 4.997176718429429,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 52,
+          "rate": 6.5,
+          "fidelityFloor8": "0.91859176"
+        },
+        {
+          "target": "99/100",
+          "bits": 59,
+          "rate": 7.375,
+          "fidelityFloor8": "0.99609545"
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 16,
+      "exactBits": 128,
+      "entropyRate": 4.997176718429429,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 97,
+          "rate": 6.0625,
+          "fidelityFloor8": "0.90261755"
+        },
+        {
+          "target": "99/100",
+          "bits": 110,
+          "rate": 6.875,
+          "fidelityFloor8": "0.99028222"
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 32,
+      "exactBits": 256,
+      "entropyRate": 4.997176718429429,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 185,
+          "rate": 5.78125,
+          "fidelityFloor8": "0.90046617"
+        },
+        {
+          "target": "99/100",
+          "bits": 203,
+          "rate": 6.34375,
+          "fidelityFloor8": "0.99004339"
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "exactBits": 512,
+      "entropyRate": 4.997176718429429,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 355,
+          "rate": 5.546875,
+          "fidelityFloor8": "0.90566278"
+        },
+        {
+          "target": "99/100",
+          "bits": 385,
+          "rate": 6.015625,
+          "fidelityFloor8": "0.99157547"
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 128,
+      "exactBits": 1024,
+      "entropyRate": 4.997176718429429,
+      "values": [
+        {
+          "target": "9/10",
+          "bits": 691,
+          "rate": 5.3984375,
+          "fidelityFloor8": "0.90769093"
+        },
+        {
+          "target": "99/100",
+          "bits": 736,
+          "rate": 5.75,
+          "fidelityFloor8": "0.99166548"
+        }
+      ]
+    }
+  ]
+}

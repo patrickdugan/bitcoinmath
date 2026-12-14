@@ -1,0 +1,680 @@
+{
+  "status": "CCG07_IMPLEMENTATION_CHECKS_PASS",
+  "seed": "0x773cc021",
+  "exhaustiveRanks": 38874,
+  "exhaustiveCodes": 15538,
+  "jointPairs": 259657,
+  "weightRecurrences": 1887,
+  "uniformRanges": 2957,
+  "uniformDuals": 77,
+  "seededRanks": 512,
+  "seededCodes": 2048,
+  "fullShellBounds": 32,
+  "small": [
+    {
+      "r": 1,
+      "N": 1,
+      "capacities": 2
+    },
+    {
+      "r": 1,
+      "N": 2,
+      "capacities": 4
+    },
+    {
+      "r": 1,
+      "N": 3,
+      "capacities": 6
+    },
+    {
+      "r": 1,
+      "N": 4,
+      "capacities": 12
+    },
+    {
+      "r": 1,
+      "N": 5,
+      "capacities": 16
+    },
+    {
+      "r": 2,
+      "N": 1,
+      "capacities": 3
+    },
+    {
+      "r": 2,
+      "N": 2,
+      "capacities": 7
+    },
+    {
+      "r": 2,
+      "N": 3,
+      "capacities": 14
+    },
+    {
+      "r": 2,
+      "N": 4,
+      "capacities": 19
+    },
+    {
+      "r": 3,
+      "N": 1,
+      "capacities": 4
+    },
+    {
+      "r": 3,
+      "N": 2,
+      "capacities": 9
+    }
+  ],
+  "larger": [
+    {
+      "r": 2,
+      "N": 16,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 32,
+          "optimalBits": 30,
+          "optimalFidelity": "0.917268",
+          "boundaryWeight": 11,
+          "partial": true,
+          "offsetBits": 30,
+          "classicalNoEntanglement": 60,
+          "fullShellWeight": 11,
+          "fullShellBits": 31,
+          "fullShellFidelity": "0.961593",
+          "fullShellOverhead": 1,
+          "rotationTableEntries": 289,
+          "wordWidth": 33
+        },
+        {
+          "target": "99/100",
+          "exactBits": 32,
+          "optimalBits": 32,
+          "optimalFidelity": "1.000000",
+          "boundaryWeight": 16,
+          "partial": false,
+          "offsetBits": 0,
+          "classicalNoEntanglement": 32,
+          "fullShellWeight": 13,
+          "fullShellBits": 32,
+          "fullShellFidelity": "0.997909",
+          "fullShellOverhead": 0,
+          "rotationTableEntries": 289,
+          "wordWidth": 33
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "N": 64,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 128,
+          "optimalBits": 119,
+          "optimalFidelity": "0.915844",
+          "boundaryWeight": 38,
+          "partial": true,
+          "offsetBits": 120,
+          "classicalNoEntanglement": 239,
+          "fullShellWeight": 37,
+          "fullShellBits": 119,
+          "fullShellFidelity": "0.915678",
+          "fullShellOverhead": 0,
+          "rotationTableEntries": 4225,
+          "wordWidth": 129
+        },
+        {
+          "target": "99/100",
+          "exactBits": 128,
+          "optimalBits": 123,
+          "optimalFidelity": "0.990287",
+          "boundaryWeight": 41,
+          "partial": true,
+          "offsetBits": 123,
+          "classicalNoEntanglement": 246,
+          "fullShellWeight": 41,
+          "fullShellBits": 124,
+          "fullShellFidelity": "0.991570",
+          "fullShellOverhead": 1,
+          "rotationTableEntries": 4225,
+          "wordWidth": 129
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "N": 128,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 256,
+          "optimalBits": 237,
+          "optimalFidelity": "0.918200",
+          "boundaryWeight": 72,
+          "partial": true,
+          "offsetBits": 237,
+          "classicalNoEntanglement": 474,
+          "fullShellWeight": 71,
+          "fullShellBits": 237,
+          "fullShellFidelity": "0.907658",
+          "fullShellOverhead": 0,
+          "rotationTableEntries": 16641,
+          "wordWidth": 257
+        },
+        {
+          "target": "99/100",
+          "exactBits": 256,
+          "optimalBits": 244,
+          "optimalFidelity": "0.993495",
+          "boundaryWeight": 78,
+          "partial": true,
+          "offsetBits": 244,
+          "classicalNoEntanglement": 488,
+          "fullShellWeight": 77,
+          "fullShellBits": 244,
+          "fullShellFidelity": "0.991664",
+          "fullShellOverhead": 0,
+          "rotationTableEntries": 16641,
+          "wordWidth": 257
+        }
+      ]
+    },
+    {
+      "r": 2,
+      "N": 256,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 512,
+          "optimalBits": 470,
+          "optimalFidelity": "0.905632",
+          "boundaryWeight": 139,
+          "partial": true,
+          "offsetBits": 471,
+          "classicalNoEntanglement": 941,
+          "fullShellWeight": 138,
+          "fullShellBits": 470,
+          "fullShellFidelity": "0.905376",
+          "fullShellOverhead": 0,
+          "rotationTableEntries": 66049,
+          "wordWidth": 513
+        },
+        {
+          "target": "99/100",
+          "exactBits": 512,
+          "optimalBits": 481,
+          "optimalFidelity": "0.991314",
+          "boundaryWeight": 147,
+          "partial": true,
+          "offsetBits": 481,
+          "classicalNoEntanglement": 962,
+          "fullShellWeight": 147,
+          "fullShellBits": 482,
+          "fullShellFidelity": "0.992685",
+          "fullShellOverhead": 1,
+          "rotationTableEntries": 66049,
+          "wordWidth": 513
+        }
+      ]
+    },
+    {
+      "r": 4,
+      "N": 16,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 64,
+          "optimalBits": 53,
+          "optimalFidelity": "0.901848",
+          "boundaryWeight": 11,
+          "partial": true,
+          "offsetBits": 56,
+          "classicalNoEntanglement": 109,
+          "fullShellWeight": 11,
+          "fullShellBits": 56,
+          "fullShellFidelity": "0.961593",
+          "fullShellOverhead": 3,
+          "rotationTableEntries": 289,
+          "wordWidth": 65
+        },
+        {
+          "target": "99/100",
+          "exactBits": 64,
+          "optimalBits": 59,
+          "optimalFidelity": "0.991696",
+          "boundaryWeight": 13,
+          "partial": true,
+          "offsetBits": 60,
+          "classicalNoEntanglement": 119,
+          "fullShellWeight": 13,
+          "fullShellBits": 61,
+          "fullShellFidelity": "0.997909",
+          "fullShellOverhead": 2,
+          "rotationTableEntries": 289,
+          "wordWidth": 65
+        }
+      ]
+    },
+    {
+      "r": 4,
+      "N": 64,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 256,
+          "optimalBits": 204,
+          "optimalFidelity": "0.907918",
+          "boundaryWeight": 37,
+          "partial": true,
+          "offsetBits": 205,
+          "classicalNoEntanglement": 409,
+          "fullShellWeight": 37,
+          "fullShellBits": 205,
+          "fullShellFidelity": "0.915678",
+          "fullShellOverhead": 1,
+          "rotationTableEntries": 4225,
+          "wordWidth": 257
+        },
+        {
+          "target": "99/100",
+          "exactBits": 256,
+          "optimalBits": 218,
+          "optimalFidelity": "0.991890",
+          "boundaryWeight": 42,
+          "partial": true,
+          "offsetBits": 221,
+          "classicalNoEntanglement": 439,
+          "fullShellWeight": 41,
+          "fullShellBits": 218,
+          "fullShellFidelity": "0.991570",
+          "fullShellOverhead": 0,
+          "rotationTableEntries": 4225,
+          "wordWidth": 257
+        }
+      ]
+    },
+    {
+      "r": 4,
+      "N": 128,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 512,
+          "optimalBits": 401,
+          "optimalFidelity": "0.908453",
+          "boundaryWeight": 72,
+          "partial": true,
+          "offsetBits": 405,
+          "classicalNoEntanglement": 806,
+          "fullShellWeight": 71,
+          "fullShellBits": 401,
+          "fullShellFidelity": "0.907658",
+          "fullShellOverhead": 0,
+          "rotationTableEntries": 16641,
+          "wordWidth": 513
+        },
+        {
+          "target": "99/100",
+          "exactBits": 512,
+          "optimalBits": 421,
+          "optimalFidelity": "0.990476",
+          "boundaryWeight": 77,
+          "partial": true,
+          "offsetBits": 422,
+          "classicalNoEntanglement": 843,
+          "fullShellWeight": 77,
+          "fullShellBits": 422,
+          "fullShellFidelity": "0.991664",
+          "fullShellOverhead": 1,
+          "rotationTableEntries": 16641,
+          "wordWidth": 513
+        }
+      ]
+    },
+    {
+      "r": 4,
+      "N": 256,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 1024,
+          "optimalBits": 790,
+          "optimalFidelity": "0.905600",
+          "boundaryWeight": 139,
+          "partial": true,
+          "offsetBits": 794,
+          "classicalNoEntanglement": 1584,
+          "fullShellWeight": 138,
+          "fullShellBits": 790,
+          "fullShellFidelity": "0.905376",
+          "fullShellOverhead": 0,
+          "rotationTableEntries": 66049,
+          "wordWidth": 1025
+        },
+        {
+          "target": "99/100",
+          "exactBits": 1024,
+          "optimalBits": 820,
+          "optimalFidelity": "0.990211",
+          "boundaryWeight": 147,
+          "partial": true,
+          "offsetBits": 822,
+          "classicalNoEntanglement": 1642,
+          "fullShellWeight": 147,
+          "fullShellBits": 823,
+          "fullShellFidelity": "0.992685",
+          "fullShellOverhead": 3,
+          "rotationTableEntries": 66049,
+          "wordWidth": 1025
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 16,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 128,
+          "optimalBits": 97,
+          "optimalFidelity": "0.902617",
+          "boundaryWeight": 11,
+          "partial": true,
+          "offsetBits": 101,
+          "classicalNoEntanglement": 198,
+          "fullShellWeight": 11,
+          "fullShellBits": 101,
+          "fullShellFidelity": "0.961593",
+          "fullShellOverhead": 4,
+          "rotationTableEntries": 289,
+          "wordWidth": 129
+        },
+        {
+          "target": "99/100",
+          "exactBits": 128,
+          "optimalBits": 110,
+          "optimalFidelity": "0.990282",
+          "boundaryWeight": 13,
+          "partial": true,
+          "offsetBits": 114,
+          "classicalNoEntanglement": 224,
+          "fullShellWeight": 13,
+          "fullShellBits": 114,
+          "fullShellFidelity": "0.997909",
+          "fullShellOverhead": 4,
+          "rotationTableEntries": 289,
+          "wordWidth": 129
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 64,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 512,
+          "optimalBits": 355,
+          "optimalFidelity": "0.905662",
+          "boundaryWeight": 37,
+          "partial": true,
+          "offsetBits": 356,
+          "classicalNoEntanglement": 711,
+          "fullShellWeight": 37,
+          "fullShellBits": 356,
+          "fullShellFidelity": "0.915678",
+          "fullShellOverhead": 1,
+          "rotationTableEntries": 4225,
+          "wordWidth": 513
+        },
+        {
+          "target": "99/100",
+          "exactBits": 512,
+          "optimalBits": 385,
+          "optimalFidelity": "0.991575",
+          "boundaryWeight": 42,
+          "partial": true,
+          "offsetBits": 392,
+          "classicalNoEntanglement": 777,
+          "fullShellWeight": 41,
+          "fullShellBits": 385,
+          "fullShellFidelity": "0.991570",
+          "fullShellOverhead": 0,
+          "rotationTableEntries": 4225,
+          "wordWidth": 513
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 128,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 1024,
+          "optimalBits": 691,
+          "optimalFidelity": "0.907690",
+          "boundaryWeight": 72,
+          "partial": true,
+          "offsetBits": 699,
+          "classicalNoEntanglement": 1390,
+          "fullShellWeight": 71,
+          "fullShellBits": 691,
+          "fullShellFidelity": "0.907658",
+          "fullShellOverhead": 0,
+          "rotationTableEntries": 16641,
+          "wordWidth": 1025
+        },
+        {
+          "target": "99/100",
+          "exactBits": 1024,
+          "optimalBits": 736,
+          "optimalFidelity": "0.991665",
+          "boundaryWeight": 78,
+          "partial": true,
+          "offsetBits": 744,
+          "classicalNoEntanglement": 1480,
+          "fullShellWeight": 77,
+          "fullShellBits": 736,
+          "fullShellFidelity": "0.991664",
+          "fullShellOverhead": 0,
+          "rotationTableEntries": 16641,
+          "wordWidth": 1025
+        }
+      ]
+    },
+    {
+      "r": 8,
+      "N": 256,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 2048,
+          "optimalBits": 1354,
+          "optimalFidelity": "0.905391",
+          "boundaryWeight": 139,
+          "partial": true,
+          "offsetBits": 1362,
+          "classicalNoEntanglement": 2716,
+          "fullShellWeight": 138,
+          "fullShellBits": 1354,
+          "fullShellFidelity": "0.905376",
+          "fullShellOverhead": 0,
+          "rotationTableEntries": 66049,
+          "wordWidth": 2049
+        },
+        {
+          "target": "99/100",
+          "exactBits": 2048,
+          "optimalBits": 1420,
+          "optimalFidelity": "0.990133",
+          "boundaryWeight": 147,
+          "partial": true,
+          "offsetBits": 1423,
+          "classicalNoEntanglement": 2843,
+          "fullShellWeight": 147,
+          "fullShellBits": 1423,
+          "fullShellFidelity": "0.992685",
+          "fullShellOverhead": 3,
+          "rotationTableEntries": 66049,
+          "wordWidth": 2049
+        }
+      ]
+    },
+    {
+      "r": 16,
+      "N": 16,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 256,
+          "optimalBits": 185,
+          "optimalFidelity": "0.902755",
+          "boundaryWeight": 11,
+          "partial": true,
+          "offsetBits": 189,
+          "classicalNoEntanglement": 374,
+          "fullShellWeight": 11,
+          "fullShellBits": 189,
+          "fullShellFidelity": "0.961593",
+          "fullShellOverhead": 4,
+          "rotationTableEntries": 289,
+          "wordWidth": 257
+        },
+        {
+          "target": "99/100",
+          "exactBits": 256,
+          "optimalBits": 214,
+          "optimalFidelity": "0.990340",
+          "boundaryWeight": 13,
+          "partial": true,
+          "offsetBits": 218,
+          "classicalNoEntanglement": 432,
+          "fullShellWeight": 13,
+          "fullShellBits": 218,
+          "fullShellFidelity": "0.997909",
+          "fullShellOverhead": 4,
+          "rotationTableEntries": 289,
+          "wordWidth": 257
+        }
+      ]
+    },
+    {
+      "r": 16,
+      "N": 64,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 1024,
+          "optimalBits": 651,
+          "optimalFidelity": "0.901048",
+          "boundaryWeight": 37,
+          "partial": true,
+          "offsetBits": 652,
+          "classicalNoEntanglement": 1303,
+          "fullShellWeight": 37,
+          "fullShellBits": 652,
+          "fullShellFidelity": "0.915678",
+          "fullShellOverhead": 1,
+          "rotationTableEntries": 4225,
+          "wordWidth": 1025
+        },
+        {
+          "target": "99/100",
+          "exactBits": 1024,
+          "optimalBits": 713,
+          "optimalFidelity": "0.991434",
+          "boundaryWeight": 41,
+          "partial": true,
+          "offsetBits": 714,
+          "classicalNoEntanglement": 1427,
+          "fullShellWeight": 41,
+          "fullShellBits": 714,
+          "fullShellFidelity": "0.991570",
+          "fullShellOverhead": 1,
+          "rotationTableEntries": 4225,
+          "wordWidth": 1025
+        }
+      ]
+    },
+    {
+      "r": 16,
+      "N": 128,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 2048,
+          "optimalBits": 1259,
+          "optimalFidelity": "0.906063",
+          "boundaryWeight": 71,
+          "partial": true,
+          "offsetBits": 1260,
+          "classicalNoEntanglement": 2519,
+          "fullShellWeight": 71,
+          "fullShellBits": 1260,
+          "fullShellFidelity": "0.907658",
+          "fullShellOverhead": 1,
+          "rotationTableEntries": 16641,
+          "wordWidth": 2049
+        },
+        {
+          "target": "99/100",
+          "exactBits": 2048,
+          "optimalBits": 1352,
+          "optimalFidelity": "0.990543",
+          "boundaryWeight": 77,
+          "partial": true,
+          "offsetBits": 1353,
+          "classicalNoEntanglement": 2705,
+          "fullShellWeight": 77,
+          "fullShellBits": 1353,
+          "fullShellFidelity": "0.991664",
+          "fullShellOverhead": 1,
+          "rotationTableEntries": 16641,
+          "wordWidth": 2049
+        }
+      ]
+    },
+    {
+      "r": 16,
+      "N": 256,
+      "results": [
+        {
+          "target": "9/10",
+          "exactBits": 4096,
+          "optimalBits": 2459,
+          "optimalFidelity": "0.905376",
+          "boundaryWeight": 139,
+          "partial": true,
+          "offsetBits": 2475,
+          "classicalNoEntanglement": 4934,
+          "fullShellWeight": 138,
+          "fullShellBits": 2459,
+          "fullShellFidelity": "0.905376",
+          "fullShellOverhead": 0,
+          "rotationTableEntries": 66049,
+          "wordWidth": 4097
+        },
+        {
+          "target": "99/100",
+          "exactBits": 4096,
+          "optimalBits": 2597,
+          "optimalFidelity": "0.990204",
+          "boundaryWeight": 147,
+          "partial": true,
+          "offsetBits": 2600,
+          "classicalNoEntanglement": 5197,
+          "fullShellWeight": 147,
+          "fullShellBits": 2600,
+          "fullShellFidelity": "0.992685",
+          "fullShellOverhead": 3,
+          "rotationTableEntries": 66049,
+          "wordWidth": 4097
+        }
+      ]
+    }
+  ]
+}

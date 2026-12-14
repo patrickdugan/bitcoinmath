@@ -1,0 +1,350 @@
+{
+  "status": "CCG18J_GENERIC_FULL_BANK_BLOCK_PASS",
+  "bank": {
+    "count": {
+      "families": 1001,
+      "bankCases": 45045,
+      "feasible": 18012,
+      "infeasible": 27033,
+      "bankComparisons": 135135,
+      "witnessReplays": 36024,
+      "oracleNodes": 79893,
+      "oracleHistories": 38527,
+      "intervalChecks": 18156,
+      "intervalFeasible": 7732,
+      "intervalInfeasible": 10424,
+      "strictHoldingWitnesses": 4503
+    },
+    "work": {
+      "cycle": {
+        "blockCompileCycles": 0,
+        "blockCompiled": 0,
+        "blockStates": 0,
+        "blockDemandChoices": 0,
+        "blockTransitions": 0,
+        "blockStockMinSteps": 0,
+        "blockAreaMisses": 0,
+        "blockBinarySteps": 0,
+        "traceSteps": 72048,
+        "relaxStates": 557533,
+        "relaxTransitions": 1389728,
+        "queueTransitions": 0
+      },
+      "direct": {
+        "blockCompileCycles": 180180,
+        "blockCompiled": 138138,
+        "blockStates": 446603,
+        "blockDemandChoices": 675329,
+        "blockTransitions": 1235100,
+        "blockStockMinSteps": 0,
+        "blockAreaMisses": 173637,
+        "blockBinarySteps": 208557,
+        "traceSteps": 72048,
+        "relaxStates": 0,
+        "relaxTransitions": 0,
+        "queueTransitions": 0
+      },
+      "suffix": {
+        "blockCompileCycles": 180180,
+        "blockCompiled": 138138,
+        "blockStates": 446603,
+        "blockDemandChoices": 675329,
+        "blockTransitions": 675329,
+        "blockStockMinSteps": 445396,
+        "blockAreaMisses": 173637,
+        "blockBinarySteps": 208557,
+        "traceSteps": 72048,
+        "relaxStates": 0,
+        "relaxTransitions": 0,
+        "queueTransitions": 0
+      },
+      "interval": {
+        "blockCompileCycles": 10380,
+        "blockCompiled": 2900,
+        "blockStates": 0,
+        "blockDemandChoices": 0,
+        "blockTransitions": 0,
+        "blockStockMinSteps": 0,
+        "blockAreaMisses": 7732,
+        "blockBinarySteps": 25097,
+        "traceSteps": 0,
+        "relaxStates": 0,
+        "relaxTransitions": 0,
+        "queueTransitions": 0
+      }
+    },
+    "configs": 45,
+    "shapeWitness": {
+      "L": [
+        0,
+        0
+      ],
+      "U": [
+        1,
+        1
+      ],
+      "J": 1,
+      "q": 0,
+      "p": 1,
+      "minimum": 0,
+      "maximum": 1
+    },
+    "nontrivial": {
+      "windows": [
+        [
+          0,
+          0
+        ]
+      ],
+      "m": {
+        "P": 2,
+        "B": 1,
+        "H": 2,
+        "J": 2,
+        "W": 1,
+        "O": 2,
+        "S": 3,
+        "M": 1,
+        "V": 2,
+        "D": 1,
+        "T": 4
+      },
+      "t": 0,
+      "x": 2,
+      "a": 1,
+      "L": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "U": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "cost": 3,
+      "witness": {
+        "cost": 3,
+        "trace": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "word": [
+          null,
+          null,
+          [
+            0,
+            1
+          ],
+          null
+        ]
+      }
+    }
+  },
+  "scaling": {
+    "fixtures": 32,
+    "comparisons": 96,
+    "rows": [
+      {
+        "P": 1,
+        "fixtures": 8,
+        "checksum": 429,
+        "work": {
+          "cycle": {
+            "blockCompileCycles": 0,
+            "blockCompiled": 0,
+            "blockStates": 0,
+            "blockDemandChoices": 0,
+            "blockTransitions": 0,
+            "blockStockMinSteps": 0,
+            "blockAreaMisses": 0,
+            "blockBinarySteps": 0,
+            "traceSteps": 0,
+            "relaxStates": 3780,
+            "relaxTransitions": 52462,
+            "queueTransitions": 0
+          },
+          "direct": {
+            "blockCompileCycles": 120,
+            "blockCompiled": 120,
+            "blockStates": 3780,
+            "blockDemandChoices": 11228,
+            "blockTransitions": 52462,
+            "blockStockMinSteps": 0,
+            "blockAreaMisses": 364,
+            "blockBinarySteps": 364,
+            "traceSteps": 0,
+            "relaxStates": 0,
+            "relaxTransitions": 0,
+            "queueTransitions": 0
+          },
+          "suffix": {
+            "blockCompileCycles": 120,
+            "blockCompiled": 120,
+            "blockStates": 3780,
+            "blockDemandChoices": 11228,
+            "blockTransitions": 11228,
+            "blockStockMinSteps": 3896,
+            "blockAreaMisses": 364,
+            "blockBinarySteps": 364,
+            "traceSteps": 0,
+            "relaxStates": 0,
+            "relaxTransitions": 0,
+            "queueTransitions": 0
+          }
+        }
+      },
+      {
+        "P": 4,
+        "fixtures": 8,
+        "checksum": 890,
+        "work": {
+          "cycle": {
+            "blockCompileCycles": 0,
+            "blockCompiled": 0,
+            "blockStates": 0,
+            "blockDemandChoices": 0,
+            "blockTransitions": 0,
+            "blockStockMinSteps": 0,
+            "blockAreaMisses": 0,
+            "blockBinarySteps": 0,
+            "traceSteps": 0,
+            "relaxStates": 22569,
+            "relaxTransitions": 132923,
+            "queueTransitions": 0
+          },
+          "direct": {
+            "blockCompileCycles": 456,
+            "blockCompiled": 120,
+            "blockStates": 4600,
+            "blockDemandChoices": 31003,
+            "blockTransitions": 110304,
+            "blockStockMinSteps": 0,
+            "blockAreaMisses": 2815,
+            "blockBinarySteps": 9753,
+            "traceSteps": 0,
+            "relaxStates": 0,
+            "relaxTransitions": 0,
+            "queueTransitions": 0
+          },
+          "suffix": {
+            "blockCompileCycles": 456,
+            "blockCompiled": 120,
+            "blockStates": 4600,
+            "blockDemandChoices": 31003,
+            "blockTransitions": 31003,
+            "blockStockMinSteps": 4626,
+            "blockAreaMisses": 2815,
+            "blockBinarySteps": 9753,
+            "traceSteps": 0,
+            "relaxStates": 0,
+            "relaxTransitions": 0,
+            "queueTransitions": 0
+          }
+        }
+      },
+      {
+        "P": 16,
+        "fixtures": 8,
+        "checksum": 1058,
+        "work": {
+          "cycle": {
+            "blockCompileCycles": 0,
+            "blockCompiled": 0,
+            "blockStates": 0,
+            "blockDemandChoices": 0,
+            "blockTransitions": 0,
+            "blockStockMinSteps": 0,
+            "blockAreaMisses": 0,
+            "blockBinarySteps": 0,
+            "traceSteps": 0,
+            "relaxStates": 40386,
+            "relaxTransitions": 103264,
+            "queueTransitions": 0
+          },
+          "direct": {
+            "blockCompileCycles": 1800,
+            "blockCompiled": 120,
+            "blockStates": 1472,
+            "blockDemandChoices": 5634,
+            "blockTransitions": 15519,
+            "blockStockMinSteps": 0,
+            "blockAreaMisses": 1478,
+            "blockBinarySteps": 8213,
+            "traceSteps": 0,
+            "relaxStates": 0,
+            "relaxTransitions": 0,
+            "queueTransitions": 0
+          },
+          "suffix": {
+            "blockCompileCycles": 1800,
+            "blockCompiled": 120,
+            "blockStates": 1472,
+            "blockDemandChoices": 5634,
+            "blockTransitions": 5634,
+            "blockStockMinSteps": 1471,
+            "blockAreaMisses": 1478,
+            "blockBinarySteps": 8213,
+            "traceSteps": 0,
+            "relaxStates": 0,
+            "relaxTransitions": 0,
+            "queueTransitions": 0
+          }
+        }
+      },
+      {
+        "P": 64,
+        "fixtures": 8,
+        "checksum": 2261,
+        "work": {
+          "cycle": {
+            "blockCompileCycles": 0,
+            "blockCompiled": 0,
+            "blockStates": 0,
+            "blockDemandChoices": 0,
+            "blockTransitions": 0,
+            "blockStockMinSteps": 0,
+            "blockAreaMisses": 0,
+            "blockBinarySteps": 0,
+            "traceSteps": 0,
+            "relaxStates": 222179,
+            "relaxTransitions": 533759,
+            "queueTransitions": 0
+          },
+          "direct": {
+            "blockCompileCycles": 7176,
+            "blockCompiled": 120,
+            "blockStates": 2409,
+            "blockDemandChoices": 14414,
+            "blockTransitions": 51087,
+            "blockStockMinSteps": 0,
+            "blockAreaMisses": 1913,
+            "blockBinarySteps": 15332,
+            "traceSteps": 0,
+            "relaxStates": 0,
+            "relaxTransitions": 0,
+            "queueTransitions": 0
+          },
+          "suffix": {
+            "blockCompileCycles": 7176,
+            "blockCompiled": 120,
+            "blockStates": 2409,
+            "blockDemandChoices": 14414,
+            "blockTransitions": 14414,
+            "blockStockMinSteps": 2423,
+            "blockAreaMisses": 1913,
+            "blockBinarySteps": 15332,
+            "traceSteps": 0,
+            "relaxStates": 0,
+            "relaxTransitions": 0,
+            "queueTransitions": 0
+          }
+        }
+      }
+    ]
+  }
+}

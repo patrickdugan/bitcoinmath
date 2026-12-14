@@ -1,0 +1,9 @@
+{
+  "status": "INVENTORY14_OPTIMA_PASS",
+  "cases": 20000,
+  "feasible": 4738,
+  "partialOptimal": 4738,
+  "fullOptimal": 4738,
+  "fullWithSpill": 2430,
+  "boundary": 8
+}

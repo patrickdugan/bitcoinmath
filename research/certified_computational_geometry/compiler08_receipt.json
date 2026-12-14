@@ -1,0 +1,2556 @@
+{
+  "status": "CCG08_GATE_IR_PASS",
+  "encoding": [
+    {
+      "r": 1,
+      "N": 2,
+      "w": 0,
+      "lookup": false,
+      "valid": 1,
+      "invalid": 3
+    },
+    {
+      "r": 1,
+      "N": 2,
+      "w": 0,
+      "lookup": true,
+      "valid": 1,
+      "invalid": 3
+    },
+    {
+      "r": 1,
+      "N": 2,
+      "w": 1,
+      "lookup": false,
+      "valid": 3,
+      "invalid": 1
+    },
+    {
+      "r": 1,
+      "N": 2,
+      "w": 1,
+      "lookup": true,
+      "valid": 3,
+      "invalid": 1
+    },
+    {
+      "r": 1,
+      "N": 2,
+      "w": 2,
+      "lookup": false,
+      "valid": 4,
+      "invalid": 0
+    },
+    {
+      "r": 1,
+      "N": 2,
+      "w": 2,
+      "lookup": true,
+      "valid": 4,
+      "invalid": 0
+    },
+    {
+      "r": 1,
+      "N": 3,
+      "w": 0,
+      "lookup": false,
+      "valid": 1,
+      "invalid": 7
+    },
+    {
+      "r": 1,
+      "N": 3,
+      "w": 0,
+      "lookup": true,
+      "valid": 1,
+      "invalid": 7
+    },
+    {
+      "r": 1,
+      "N": 3,
+      "w": 1,
+      "lookup": false,
+      "valid": 4,
+      "invalid": 4
+    },
+    {
+      "r": 1,
+      "N": 3,
+      "w": 1,
+      "lookup": true,
+      "valid": 4,
+      "invalid": 4
+    },
+    {
+      "r": 1,
+      "N": 3,
+      "w": 2,
+      "lookup": false,
+      "valid": 7,
+      "invalid": 1
+    },
+    {
+      "r": 1,
+      "N": 3,
+      "w": 2,
+      "lookup": true,
+      "valid": 7,
+      "invalid": 1
+    },
+    {
+      "r": 1,
+      "N": 3,
+      "w": 3,
+      "lookup": false,
+      "valid": 8,
+      "invalid": 0
+    },
+    {
+      "r": 1,
+      "N": 3,
+      "w": 3,
+      "lookup": true,
+      "valid": 8,
+      "invalid": 0
+    },
+    {
+      "r": 2,
+      "N": 1,
+      "w": 0,
+      "lookup": false,
+      "valid": 1,
+      "invalid": 3
+    },
+    {
+      "r": 2,
+      "N": 1,
+      "w": 0,
+      "lookup": true,
+      "valid": 1,
+      "invalid": 3
+    },
+    {
+      "r": 2,
+      "N": 1,
+      "w": 1,
+      "lookup": false,
+      "valid": 4,
+      "invalid": 0
+    },
+    {
+      "r": 2,
+      "N": 1,
+      "w": 1,
+      "lookup": true,
+      "valid": 4,
+      "invalid": 0
+    },
+    {
+      "r": 2,
+      "N": 2,
+      "w": 0,
+      "lookup": false,
+      "valid": 1,
+      "invalid": 15
+    },
+    {
+      "r": 2,
+      "N": 2,
+      "w": 0,
+      "lookup": true,
+      "valid": 1,
+      "invalid": 15
+    },
+    {
+      "r": 2,
+      "N": 2,
+      "w": 1,
+      "lookup": false,
+      "valid": 7,
+      "invalid": 9
+    },
+    {
+      "r": 2,
+      "N": 2,
+      "w": 1,
+      "lookup": true,
+      "valid": 7,
+      "invalid": 9
+    },
+    {
+      "r": 2,
+      "N": 2,
+      "w": 2,
+      "lookup": false,
+      "valid": 16,
+      "invalid": 0
+    },
+    {
+      "r": 2,
+      "N": 2,
+      "w": 2,
+      "lookup": true,
+      "valid": 16,
+      "invalid": 0
+    },
+    {
+      "r": 2,
+      "N": 3,
+      "w": 0,
+      "lookup": false,
+      "valid": 1,
+      "invalid": 63
+    },
+    {
+      "r": 2,
+      "N": 3,
+      "w": 0,
+      "lookup": true,
+      "valid": 1,
+      "invalid": 63
+    },
+    {
+      "r": 2,
+      "N": 3,
+      "w": 1,
+      "lookup": false,
+      "valid": 10,
+      "invalid": 54
+    },
+    {
+      "r": 2,
+      "N": 3,
+      "w": 1,
+      "lookup": true,
+      "valid": 10,
+      "invalid": 54
+    },
+    {
+      "r": 2,
+      "N": 3,
+      "w": 2,
+      "lookup": false,
+      "valid": 37,
+      "invalid": 27
+    },
+    {
+      "r": 2,
+      "N": 3,
+      "w": 2,
+      "lookup": true,
+      "valid": 37,
+      "invalid": 27
+    },
+    {
+      "r": 2,
+      "N": 3,
+      "w": 3,
+      "lookup": false,
+      "valid": 64,
+      "invalid": 0
+    },
+    {
+      "r": 2,
+      "N": 3,
+      "w": 3,
+      "lookup": true,
+      "valid": 64,
+      "invalid": 0
+    },
+    {
+      "r": 3,
+      "N": 2,
+      "w": 0,
+      "lookup": false,
+      "valid": 1,
+      "invalid": 63
+    },
+    {
+      "r": 3,
+      "N": 2,
+      "w": 0,
+      "lookup": true,
+      "valid": 1,
+      "invalid": 63
+    },
+    {
+      "r": 3,
+      "N": 2,
+      "w": 1,
+      "lookup": false,
+      "valid": 15,
+      "invalid": 49
+    },
+    {
+      "r": 3,
+      "N": 2,
+      "w": 1,
+      "lookup": true,
+      "valid": 15,
+      "invalid": 49
+    },
+    {
+      "r": 3,
+      "N": 2,
+      "w": 2,
+      "lookup": false,
+      "valid": 64,
+      "invalid": 0
+    },
+    {
+      "r": 3,
+      "N": 2,
+      "w": 2,
+      "lookup": true,
+      "valid": 64,
+      "invalid": 0
+    }
+  ],
+  "encodingWords": 498,
+  "coherent": [
+    {
+      "r": 1,
+      "N": 1,
+      "w": 0,
+      "l": 0,
+      "lookup": false,
+      "product": {
+        "fidelity": 0.4999999999999999,
+        "expected": 0.4999999999999999,
+        "mass": 1,
+        "garbage": 0,
+        "maxBranchDeviation": 0,
+        "branches": 1,
+        "peakTerms": 4,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      },
+      "reference": {
+        "fidelity": 0.6089150429449552,
+        "expected": 0.6089150429449552,
+        "mass": 1,
+        "garbage": 0,
+        "maxBranchDeviation": 0,
+        "branches": 1,
+        "peakTerms": 7,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      }
+    },
+    {
+      "r": 1,
+      "N": 1,
+      "w": 0,
+      "l": 0,
+      "lookup": true,
+      "product": {
+        "fidelity": 0.4999999999999999,
+        "expected": 0.4999999999999999,
+        "mass": 1,
+        "garbage": 0,
+        "maxBranchDeviation": 0,
+        "branches": 1,
+        "peakTerms": 4,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      },
+      "reference": {
+        "fidelity": 0.6089150429449552,
+        "expected": 0.6089150429449552,
+        "mass": 1,
+        "garbage": 0,
+        "maxBranchDeviation": 0,
+        "branches": 1,
+        "peakTerms": 7,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      }
+    },
+    {
+      "r": 1,
+      "N": 2,
+      "w": 1,
+      "l": 2,
+      "lookup": false,
+      "product": {
+        "fidelity": 0.7500000000000003,
+        "expected": 0.7499999999999999,
+        "mass": 1.0000000000000007,
+        "garbage": 0,
+        "maxBranchDeviation": 1.6653345369377348e-16,
+        "branches": 4,
+        "peakTerms": 48,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      },
+      "reference": {
+        "fidelity": 0.8705127018922197,
+        "expected": 0.8705127018922191,
+        "mass": 1.0000000000000004,
+        "garbage": 0,
+        "maxBranchDeviation": 1.1102230246251565e-16,
+        "branches": 4,
+        "peakTerms": 56,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      }
+    },
+    {
+      "r": 1,
+      "N": 2,
+      "w": 1,
+      "l": 2,
+      "lookup": true,
+      "product": {
+        "fidelity": 0.7500000000000003,
+        "expected": 0.7499999999999999,
+        "mass": 1.0000000000000007,
+        "garbage": 0,
+        "maxBranchDeviation": 1.6653345369377348e-16,
+        "branches": 4,
+        "peakTerms": 48,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      },
+      "reference": {
+        "fidelity": 0.8705127018922197,
+        "expected": 0.8705127018922191,
+        "mass": 1.0000000000000004,
+        "garbage": 0,
+        "maxBranchDeviation": 1.1102230246251565e-16,
+        "branches": 4,
+        "peakTerms": 56,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      }
+    },
+    {
+      "r": 1,
+      "N": 3,
+      "w": 1,
+      "l": 2,
+      "lookup": false,
+      "product": {
+        "fidelity": 0.5000000000000002,
+        "expected": 0.4999999999999999,
+        "mass": 1.0000000000000002,
+        "garbage": 0,
+        "maxBranchDeviation": 5.551115123125783e-17,
+        "branches": 4,
+        "peakTerms": 128,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      },
+      "reference": {
+        "fidelity": 0.7285533905932741,
+        "expected": 0.7285533905932737,
+        "mass": 1.0000000000000004,
+        "garbage": 0,
+        "maxBranchDeviation": 1.1102230246251565e-16,
+        "branches": 4,
+        "peakTerms": 96,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      }
+    },
+    {
+      "r": 1,
+      "N": 3,
+      "w": 1,
+      "l": 2,
+      "lookup": true,
+      "product": {
+        "fidelity": 0.5000000000000002,
+        "expected": 0.4999999999999999,
+        "mass": 1.0000000000000002,
+        "garbage": 0,
+        "maxBranchDeviation": 5.551115123125783e-17,
+        "branches": 4,
+        "peakTerms": 128,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      },
+      "reference": {
+        "fidelity": 0.7285533905932741,
+        "expected": 0.7285533905932737,
+        "mass": 1.0000000000000004,
+        "garbage": 0,
+        "maxBranchDeviation": 1.1102230246251565e-16,
+        "branches": 4,
+        "peakTerms": 96,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      }
+    },
+    {
+      "r": 2,
+      "N": 1,
+      "w": 0,
+      "l": 0,
+      "lookup": false,
+      "product": {
+        "fidelity": 0.4999999999999999,
+        "expected": 0.5000000000000006,
+        "mass": 0.9999999999999997,
+        "garbage": 0,
+        "maxBranchDeviation": 3.3306690738754696e-16,
+        "branches": 1,
+        "peakTerms": 24,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      },
+      "reference": {
+        "fidelity": 0.6089150429449552,
+        "expected": 0.6089150429449552,
+        "mass": 1,
+        "garbage": 0,
+        "maxBranchDeviation": 0,
+        "branches": 1,
+        "peakTerms": 7,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      }
+    },
+    {
+      "r": 2,
+      "N": 1,
+      "w": 0,
+      "l": 0,
+      "lookup": true,
+      "product": {
+        "fidelity": 0.4999999999999999,
+        "expected": 0.5000000000000006,
+        "mass": 0.9999999999999997,
+        "garbage": 0,
+        "maxBranchDeviation": 3.3306690738754696e-16,
+        "branches": 1,
+        "peakTerms": 24,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      },
+      "reference": {
+        "fidelity": 0.6089150429449552,
+        "expected": 0.6089150429449552,
+        "mass": 1,
+        "garbage": 0,
+        "maxBranchDeviation": 0,
+        "branches": 1,
+        "peakTerms": 7,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      }
+    },
+    {
+      "r": 2,
+      "N": 2,
+      "w": 1,
+      "l": 3,
+      "lookup": false,
+      "product": {
+        "fidelity": 0.7500000000000008,
+        "expected": 0.749999999999998,
+        "mass": 1.000000000000007,
+        "garbage": 0,
+        "maxBranchDeviation": 8.881784197001252e-16,
+        "branches": 8,
+        "peakTerms": 3456,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      },
+      "reference": {
+        "fidelity": 0.8705127018922195,
+        "expected": 0.8705127018922191,
+        "mass": 1.0000000000000002,
+        "garbage": 0,
+        "maxBranchDeviation": 2.7755575615628914e-17,
+        "branches": 8,
+        "peakTerms": 112,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      }
+    },
+    {
+      "r": 2,
+      "N": 2,
+      "w": 1,
+      "l": 3,
+      "lookup": true,
+      "product": {
+        "fidelity": 0.7500000000000008,
+        "expected": 0.749999999999998,
+        "mass": 1.000000000000007,
+        "garbage": 0,
+        "maxBranchDeviation": 8.881784197001252e-16,
+        "branches": 8,
+        "peakTerms": 3456,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      },
+      "reference": {
+        "fidelity": 0.8705127018922195,
+        "expected": 0.8705127018922191,
+        "mass": 1.0000000000000002,
+        "garbage": 0,
+        "maxBranchDeviation": 2.7755575615628914e-17,
+        "branches": 8,
+        "peakTerms": 112,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      }
+    },
+    {
+      "r": 2,
+      "N": 2,
+      "w": 2,
+      "l": 4,
+      "lookup": false,
+      "product": {
+        "fidelity": 0.9999999999999948,
+        "expected": 0.9999999999999949,
+        "mass": 0.9999999999999997,
+        "garbage": 0,
+        "maxBranchDeviation": 3.469446951953614e-17,
+        "branches": 16,
+        "peakTerms": 9216,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      },
+      "reference": {
+        "fidelity": 1.0000000000000002,
+        "expected": 1,
+        "mass": 1.0000000000000002,
+        "garbage": 0,
+        "maxBranchDeviation": 2.7755575615628914e-17,
+        "branches": 16,
+        "peakTerms": 256,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      }
+    },
+    {
+      "r": 2,
+      "N": 2,
+      "w": 2,
+      "l": 4,
+      "lookup": true,
+      "product": {
+        "fidelity": 0.9999999999999948,
+        "expected": 0.9999999999999949,
+        "mass": 0.9999999999999997,
+        "garbage": 0,
+        "maxBranchDeviation": 3.469446951953614e-17,
+        "branches": 16,
+        "peakTerms": 9216,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      },
+      "reference": {
+        "fidelity": 1.0000000000000002,
+        "expected": 1,
+        "mass": 1.0000000000000002,
+        "garbage": 0,
+        "maxBranchDeviation": 2.7755575615628914e-17,
+        "branches": 16,
+        "peakTerms": 256,
+        "rotationErrorBound": 0,
+        "angleBits": null
+      }
+    }
+  ],
+  "angles": [
+    {
+      "bits": 8,
+      "fidelity": 0.8705112627198873,
+      "expected": 0.8705127018922191,
+      "mass": 1.0000000000000007,
+      "garbage": 0,
+      "maxBranchDeviation": 8.326672684688674e-17,
+      "branches": 8,
+      "peakTerms": 112,
+      "rotationErrorBound": 0.0018873935161312083,
+      "angleBits": 8
+    },
+    {
+      "bits": 12,
+      "fidelity": 0.8705126514316033,
+      "expected": 0.8705127018922191,
+      "mass": 1.0000000000000007,
+      "garbage": 0,
+      "maxBranchDeviation": 8.326672684688674e-17,
+      "branches": 8,
+      "peakTerms": 112,
+      "rotationErrorBound": 0.00035341272824562786,
+      "angleBits": 12
+    },
+    {
+      "bits": 16,
+      "fidelity": 0.8705127017634303,
+      "expected": 0.8705127018922191,
+      "mass": 1.0000000000000007,
+      "garbage": 0,
+      "maxBranchDeviation": 8.326672684688674e-17,
+      "branches": 8,
+      "peakTerms": 112,
+      "rotationErrorBound": 0.00001785443089563632,
+      "angleBits": 16
+    }
+  ],
+  "baseline": {
+    "fidelity": 1.0000000000000002,
+    "expected": 1,
+    "mass": 1.0000000000000002,
+    "garbage": 0,
+    "maxBranchDeviation": 2.7755575615628914e-17,
+    "branches": 16,
+    "peakTerms": 256,
+    "rotationErrorBound": 0,
+    "angleBits": null
+  },
+  "resources": [
+    {
+      "r": 2,
+      "N": 4,
+      "w": 3,
+      "L": "175",
+      "l": 8,
+      "target": "3/4",
+      "fidelity": 0.9375,
+      "saved": 0,
+      "compressed": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 33,
+            "depth": 698,
+            "total": 1061,
+            "gates": {
+              "X": 380,
+              "CX": 88,
+              "CCX": 570,
+              "CZ": 0,
+              "H": 0,
+              "RY": 23,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 28618
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 44,
+            "depth": 1414,
+            "total": 2035,
+            "gates": {
+              "X": 396,
+              "CX": 407,
+              "CCX": 1232,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 73528
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 49,
+            "depth": 9401,
+            "total": 14008,
+            "gates": {
+              "X": 1364,
+              "CX": 5716,
+              "CCX": 6904,
+              "CZ": 8,
+              "H": 8,
+              "RY": 0,
+              "M": 8,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 573461
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 44,
+            "depth": 2824,
+            "total": 4066,
+            "gates": {
+              "X": 792,
+              "CX": 814,
+              "CCX": 2448,
+              "CZ": 0,
+              "H": 4,
+              "RY": 0,
+              "M": 0,
+              "ZC": 8,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 146848
+          }
+        ],
+        "total": 21170,
+        "depth": 14337,
+        "peakAlice": 49,
+        "peakBob": 44,
+        "reservedSlotLayers": 822455,
+        "quantum": 8,
+        "classical": 8,
+        "gates": {
+          "X": 2932,
+          "CX": 7025,
+          "CCX": 11154,
+          "CZ": 8,
+          "H": 12,
+          "RY": 23,
+          "M": 8,
+          "ZC": 8,
+          "CZC": 0
+        }
+      },
+      "lookup": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 33,
+            "depth": 698,
+            "total": 1061,
+            "gates": {
+              "X": 380,
+              "CX": 88,
+              "CCX": 570,
+              "CZ": 0,
+              "H": 0,
+              "RY": 23,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 28618
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 52,
+            "depth": 1431,
+            "total": 2202,
+            "gates": {
+              "X": 684,
+              "CX": 286,
+              "CCX": 1232,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 85860
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 66,
+            "depth": 2875,
+            "total": 5568,
+            "gates": {
+              "X": 2308,
+              "CX": 564,
+              "CCX": 2672,
+              "CZ": 8,
+              "H": 8,
+              "RY": 0,
+              "M": 8,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 224250
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 52,
+            "depth": 2858,
+            "total": 4400,
+            "gates": {
+              "X": 1368,
+              "CX": 572,
+              "CCX": 2448,
+              "CZ": 0,
+              "H": 4,
+              "RY": 0,
+              "M": 0,
+              "ZC": 8,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 171480
+          }
+        ],
+        "total": 13231,
+        "depth": 7862,
+        "peakAlice": 66,
+        "peakBob": 52,
+        "reservedSlotLayers": 510208,
+        "quantum": 8,
+        "classical": 8,
+        "gates": {
+          "X": 4740,
+          "CX": 1510,
+          "CCX": 6922,
+          "CZ": 8,
+          "H": 12,
+          "RY": 23,
+          "M": 8,
+          "ZC": 8,
+          "CZC": 0
+        }
+      },
+      "direct": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 12,
+            "depth": 1,
+            "total": 4,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 0,
+              "H": 4,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 20
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 20,
+            "depth": 2,
+            "total": 8,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 8,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 56
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 16,
+            "depth": 3,
+            "total": 24,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 8,
+              "H": 8,
+              "RY": 0,
+              "M": 8,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 84
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 12,
+            "depth": 3,
+            "total": 12,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 0,
+              "H": 4,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 8
+            },
+            "reservedSlotLayers": 60
+          }
+        ],
+        "total": 48,
+        "depth": 9,
+        "peakAlice": 16,
+        "peakBob": 20,
+        "reservedSlotLayers": 220,
+        "quantum": 8,
+        "classical": 8,
+        "gates": {
+          "X": 0,
+          "CX": 0,
+          "CCX": 8,
+          "CZ": 8,
+          "H": 16,
+          "RY": 0,
+          "M": 8,
+          "ZC": 0,
+          "CZC": 8
+        }
+      },
+      "breakEven": null
+    },
+    {
+      "r": 4,
+      "N": 4,
+      "w": 3,
+      "L": "14911",
+      "l": 14,
+      "target": "3/4",
+      "fidelity": 0.9375,
+      "saved": 2,
+      "compressed": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 41,
+            "depth": 702,
+            "total": 1125,
+            "gates": {
+              "X": 412,
+              "CX": 88,
+              "CCX": 602,
+              "CZ": 0,
+              "H": 0,
+              "RY": 23,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 40014
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 72,
+            "depth": 5149,
+            "total": 6741,
+            "gates": {
+              "X": 876,
+              "CX": 1545,
+              "CCX": 4320,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 453112
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 83,
+            "depth": 37221,
+            "total": 51548,
+            "gates": {
+              "X": 3060,
+              "CX": 21940,
+              "CCX": 26504,
+              "CZ": 16,
+              "H": 14,
+              "RY": 0,
+              "M": 14,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 3833763
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 72,
+            "depth": 10290,
+            "total": 13468,
+            "gates": {
+              "X": 1752,
+              "CX": 3090,
+              "CCX": 8608,
+              "CZ": 0,
+              "H": 4,
+              "RY": 0,
+              "M": 0,
+              "ZC": 14,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 905520
+          }
+        ],
+        "total": 72882,
+        "depth": 53362,
+        "peakAlice": 83,
+        "peakBob": 72,
+        "reservedSlotLayers": 5232409,
+        "quantum": 14,
+        "classical": 14,
+        "gates": {
+          "X": 6100,
+          "CX": 26663,
+          "CCX": 40034,
+          "CZ": 16,
+          "H": 18,
+          "RY": 23,
+          "M": 14,
+          "ZC": 14,
+          "CZC": 0
+        }
+      },
+      "lookup": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 41,
+            "depth": 702,
+            "total": 1125,
+            "gates": {
+              "X": 412,
+              "CX": 88,
+              "CCX": 602,
+              "CZ": 0,
+              "H": 0,
+              "RY": 23,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 40014
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 86,
+            "depth": 3791,
+            "total": 5718,
+            "gates": {
+              "X": 1484,
+              "CX": 890,
+              "CCX": 3344,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 386682
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 112,
+            "depth": 8503,
+            "total": 16648,
+            "gates": {
+              "X": 6404,
+              "CX": 1784,
+              "CCX": 8416,
+              "CZ": 16,
+              "H": 14,
+              "RY": 0,
+              "M": 14,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 1122396
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 86,
+            "depth": 7574,
+            "total": 11422,
+            "gates": {
+              "X": 2968,
+              "CX": 1780,
+              "CCX": 6656,
+              "CZ": 0,
+              "H": 4,
+              "RY": 0,
+              "M": 0,
+              "ZC": 14,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 772548
+          }
+        ],
+        "total": 34913,
+        "depth": 20570,
+        "peakAlice": 112,
+        "peakBob": 86,
+        "reservedSlotLayers": 2321640,
+        "quantum": 14,
+        "classical": 14,
+        "gates": {
+          "X": 11268,
+          "CX": 4542,
+          "CCX": 19018,
+          "CZ": 16,
+          "H": 18,
+          "RY": 23,
+          "M": 14,
+          "ZC": 14,
+          "CZC": 0
+        }
+      },
+      "direct": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 20,
+            "depth": 1,
+            "total": 4,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 0,
+              "H": 4,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 36
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 36,
+            "depth": 4,
+            "total": 16,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 16,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 208
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 32,
+            "depth": 3,
+            "total": 48,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 16,
+              "H": 16,
+              "RY": 0,
+              "M": 16,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 156
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 20,
+            "depth": 5,
+            "total": 20,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 0,
+              "H": 4,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 16
+            },
+            "reservedSlotLayers": 180
+          }
+        ],
+        "total": 88,
+        "depth": 13,
+        "peakAlice": 32,
+        "peakBob": 36,
+        "reservedSlotLayers": 580,
+        "quantum": 16,
+        "classical": 16,
+        "gates": {
+          "X": 0,
+          "CX": 0,
+          "CCX": 16,
+          "CZ": 16,
+          "H": 24,
+          "RY": 0,
+          "M": 16,
+          "ZC": 0,
+          "CZC": 16
+        }
+      },
+      "breakEven": {
+        "numerator": 20557,
+        "denominator": 2
+      }
+    },
+    {
+      "r": 4,
+      "N": 8,
+      "w": 6,
+      "L": "365201671",
+      "l": 29,
+      "target": "9/10",
+      "fidelity": 0.96484375,
+      "saved": 3,
+      "compressed": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 70,
+            "depth": 4489,
+            "total": 7204,
+            "gates": {
+              "X": 2832,
+              "CX": 240,
+              "CCX": 4008,
+              "CZ": 0,
+              "H": 0,
+              "RY": 124,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 457878
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 140,
+            "depth": 38662,
+            "total": 46602,
+            "gates": {
+              "X": 3828,
+              "CX": 11838,
+              "CCX": 30936,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 6649864
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 162,
+            "depth": 290495,
+            "total": 386324,
+            "gates": {
+              "X": 14628,
+              "CX": 168214,
+              "CCX": 203392,
+              "CZ": 32,
+              "H": 29,
+              "RY": 0,
+              "M": 29,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 58679990
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 140,
+            "depth": 77316,
+            "total": 93177,
+            "gates": {
+              "X": 7656,
+              "CX": 23676,
+              "CCX": 61808,
+              "CZ": 0,
+              "H": 8,
+              "RY": 0,
+              "M": 0,
+              "ZC": 29,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 13298352
+          }
+        ],
+        "total": 533307,
+        "depth": 410962,
+        "peakAlice": 162,
+        "peakBob": 140,
+        "reservedSlotLayers": 79086084,
+        "quantum": 29,
+        "classical": 29,
+        "gates": {
+          "X": 28944,
+          "CX": 203968,
+          "CCX": 300144,
+          "CZ": 32,
+          "H": 37,
+          "RY": 124,
+          "M": 29,
+          "ZC": 29,
+          "CZC": 0
+        }
+      },
+      "lookup": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 70,
+            "depth": 4489,
+            "total": 7204,
+            "gates": {
+              "X": 2832,
+              "CX": 240,
+              "CCX": 4008,
+              "CZ": 0,
+              "H": 0,
+              "RY": 124,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 457878
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 169,
+            "depth": 18432,
+            "total": 27888,
+            "gates": {
+              "X": 7124,
+              "CX": 4796,
+              "CCX": 15968,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 3704832
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 221,
+            "depth": 41257,
+            "total": 78752,
+            "gates": {
+              "X": 28804,
+              "CX": 9570,
+              "CCX": 40288,
+              "CZ": 32,
+              "H": 29,
+              "RY": 0,
+              "M": 29,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 10768077
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 169,
+            "depth": 36856,
+            "total": 55749,
+            "gates": {
+              "X": 14248,
+              "CX": 9592,
+              "CCX": 31872,
+              "CZ": 0,
+              "H": 8,
+              "RY": 0,
+              "M": 0,
+              "ZC": 29,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 7408056
+          }
+        ],
+        "total": 169593,
+        "depth": 101034,
+        "peakAlice": 221,
+        "peakBob": 169,
+        "reservedSlotLayers": 22338843,
+        "quantum": 29,
+        "classical": 29,
+        "gates": {
+          "X": 53008,
+          "CX": 24198,
+          "CCX": 92136,
+          "CZ": 32,
+          "H": 37,
+          "RY": 124,
+          "M": 29,
+          "ZC": 29,
+          "CZC": 0
+        }
+      },
+      "direct": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 40,
+            "depth": 1,
+            "total": 8,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 0,
+              "H": 8,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 72
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 72,
+            "depth": 4,
+            "total": 32,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 32,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 416
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 64,
+            "depth": 3,
+            "total": 96,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 32,
+              "H": 32,
+              "RY": 0,
+              "M": 32,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 312
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 40,
+            "depth": 5,
+            "total": 40,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 0,
+              "H": 8,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 32
+            },
+            "reservedSlotLayers": 360
+          }
+        ],
+        "total": 176,
+        "depth": 13,
+        "peakAlice": 64,
+        "peakBob": 72,
+        "reservedSlotLayers": 1160,
+        "quantum": 32,
+        "classical": 32,
+        "gates": {
+          "X": 0,
+          "CX": 0,
+          "CCX": 32,
+          "CZ": 32,
+          "H": 48,
+          "RY": 0,
+          "M": 32,
+          "ZC": 0,
+          "CZC": 32
+        }
+      },
+      "breakEven": {
+        "numerator": 101021,
+        "denominator": 3
+      }
+    },
+    {
+      "r": 8,
+      "N": 8,
+      "w": 6,
+      "L": "7759052239785991",
+      "l": 53,
+      "target": "9/10",
+      "fidelity": 0.96484375,
+      "saved": 11,
+      "compressed": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 102,
+            "depth": 4539,
+            "total": 7460,
+            "gates": {
+              "X": 2960,
+              "CX": 240,
+              "CCX": 4136,
+              "CZ": 0,
+              "H": 0,
+              "RY": 124,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 753474
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 255,
+            "depth": 147603,
+            "total": 166949,
+            "gates": {
+              "X": 8436,
+              "CX": 46049,
+              "CCX": 112464,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 47085357
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 301,
+            "depth": 1122859,
+            "total": 1441170,
+            "gates": {
+              "X": 31652,
+              "CX": 640548,
+              "CCX": 768800,
+              "CZ": 64,
+              "H": 53,
+              "RY": 0,
+              "M": 53,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 418826407
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 255,
+            "depth": 295187,
+            "total": 333831,
+            "gates": {
+              "X": 16872,
+              "CX": 92098,
+              "CCX": 224800,
+              "CZ": 0,
+              "H": 8,
+              "RY": 0,
+              "M": 0,
+              "ZC": 53,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 94164653
+          }
+        ],
+        "total": 1949410,
+        "depth": 1570188,
+        "peakAlice": 301,
+        "peakBob": 255,
+        "reservedSlotLayers": 560829891,
+        "quantum": 53,
+        "classical": 53,
+        "gates": {
+          "X": 59920,
+          "CX": 778935,
+          "CCX": 1110200,
+          "CZ": 64,
+          "H": 61,
+          "RY": 124,
+          "M": 53,
+          "ZC": 53,
+          "CZC": 0
+        }
+      },
+      "lookup": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 102,
+            "depth": 4539,
+            "total": 7460,
+            "gates": {
+              "X": 2960,
+              "CX": 240,
+              "CCX": 4136,
+              "CZ": 0,
+              "H": 0,
+              "RY": 124,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 753474
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 308,
+            "depth": 51920,
+            "total": 75414,
+            "gates": {
+              "X": 15316,
+              "CX": 17186,
+              "CCX": 42912,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 19314240
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 408,
+            "depth": 128447,
+            "total": 245292,
+            "gates": {
+              "X": 84356,
+              "CX": 34398,
+              "CCX": 126368,
+              "CZ": 64,
+              "H": 53,
+              "RY": 0,
+              "M": 53,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 61654560
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 308,
+            "depth": 103821,
+            "total": 150761,
+            "gates": {
+              "X": 30632,
+              "CX": 34372,
+              "CCX": 85696,
+              "CZ": 0,
+              "H": 8,
+              "RY": 0,
+              "M": 0,
+              "ZC": 53,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 38621412
+          }
+        ],
+        "total": 478927,
+        "depth": 288727,
+        "peakAlice": 408,
+        "peakBob": 308,
+        "reservedSlotLayers": 120343686,
+        "quantum": 53,
+        "classical": 53,
+        "gates": {
+          "X": 133264,
+          "CX": 86196,
+          "CCX": 259112,
+          "CZ": 64,
+          "H": 61,
+          "RY": 124,
+          "M": 53,
+          "ZC": 53,
+          "CZC": 0
+        }
+      },
+      "direct": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 72,
+            "depth": 1,
+            "total": 8,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 0,
+              "H": 8,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 136
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 136,
+            "depth": 8,
+            "total": 64,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 64,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 1600
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 128,
+            "depth": 3,
+            "total": 192,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 64,
+              "H": 64,
+              "RY": 0,
+              "M": 64,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 600
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 72,
+            "depth": 9,
+            "total": 72,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 0,
+              "H": 8,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 64
+            },
+            "reservedSlotLayers": 1224
+          }
+        ],
+        "total": 336,
+        "depth": 21,
+        "peakAlice": 128,
+        "peakBob": 136,
+        "reservedSlotLayers": 3560,
+        "quantum": 64,
+        "classical": 64,
+        "gates": {
+          "X": 0,
+          "CX": 0,
+          "CCX": 64,
+          "CZ": 64,
+          "H": 80,
+          "RY": 0,
+          "M": 64,
+          "ZC": 0,
+          "CZC": 64
+        }
+      },
+      "breakEven": {
+        "numerator": 288706,
+        "denominator": 11
+      }
+    },
+    {
+      "r": 4,
+      "N": 16,
+      "w": 11,
+      "L": "42874775613848491",
+      "l": 56,
+      "target": "9/10",
+      "fidelity": 0.9615936279296875,
+      "saved": 8,
+      "compressed": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 123,
+            "depth": 33776,
+            "total": 54855,
+            "gates": {
+              "X": 22396,
+              "CX": 608,
+              "CCX": 31054,
+              "CZ": 0,
+              "H": 0,
+              "RY": 797,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 6316112
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 268,
+            "depth": 264718,
+            "total": 301360,
+            "gates": {
+              "X": 15910,
+              "CX": 81598,
+              "CCX": 203852,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 87886376
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 309,
+            "depth": 1997197,
+            "total": 2584826,
+            "gates": {
+              "X": 62662,
+              "CX": 1149356,
+              "CCX": 1372632,
+              "CZ": 64,
+              "H": 56,
+              "RY": 0,
+              "M": 56,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 776909633
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 268,
+            "depth": 529428,
+            "total": 602664,
+            "gates": {
+              "X": 31820,
+              "CX": 163196,
+              "CCX": 407576,
+              "CZ": 0,
+              "H": 16,
+              "RY": 0,
+              "M": 0,
+              "ZC": 56,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 175770096
+          }
+        ],
+        "total": 3543705,
+        "depth": 2825119,
+        "peakAlice": 309,
+        "peakBob": 268,
+        "reservedSlotLayers": 1046882217,
+        "quantum": 56,
+        "classical": 56,
+        "gates": {
+          "X": 132788,
+          "CX": 1394758,
+          "CCX": 2015114,
+          "CZ": 64,
+          "H": 72,
+          "RY": 797,
+          "M": 56,
+          "ZC": 56,
+          "CZC": 0
+        }
+      },
+      "lookup": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 123,
+            "depth": 33776,
+            "total": 54855,
+            "gates": {
+              "X": 22396,
+              "CX": 608,
+              "CCX": 31054,
+              "CZ": 0,
+              "H": 0,
+              "RY": 797,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 6316112
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 324,
+            "depth": 83002,
+            "total": 126786,
+            "gates": {
+              "X": 30758,
+              "CX": 27484,
+              "CCX": 68544,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 32204776
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 422,
+            "depth": 185355,
+            "total": 345598,
+            "gates": {
+              "X": 118278,
+              "CX": 54856,
+              "CCX": 172288,
+              "CZ": 64,
+              "H": 56,
+              "RY": 0,
+              "M": 56,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 93048210
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 324,
+            "depth": 165996,
+            "total": 253516,
+            "gates": {
+              "X": 61516,
+              "CX": 54968,
+              "CCX": 136960,
+              "CZ": 0,
+              "H": 16,
+              "RY": 0,
+              "M": 0,
+              "ZC": 56,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 64406448
+          }
+        ],
+        "total": 780755,
+        "depth": 468129,
+        "peakAlice": 422,
+        "peakBob": 324,
+        "reservedSlotLayers": 195975546,
+        "quantum": 56,
+        "classical": 56,
+        "gates": {
+          "X": 232948,
+          "CX": 137916,
+          "CCX": 408846,
+          "CZ": 64,
+          "H": 72,
+          "RY": 797,
+          "M": 56,
+          "ZC": 56,
+          "CZC": 0
+        }
+      },
+      "direct": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 80,
+            "depth": 1,
+            "total": 16,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 0,
+              "H": 16,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 144
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 144,
+            "depth": 4,
+            "total": 64,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 64,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 832
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 128,
+            "depth": 3,
+            "total": 192,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 64,
+              "H": 64,
+              "RY": 0,
+              "M": 64,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 624
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 80,
+            "depth": 5,
+            "total": 80,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 0,
+              "H": 16,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 64
+            },
+            "reservedSlotLayers": 720
+          }
+        ],
+        "total": 352,
+        "depth": 13,
+        "peakAlice": 128,
+        "peakBob": 144,
+        "reservedSlotLayers": 2320,
+        "quantum": 64,
+        "classical": 64,
+        "gates": {
+          "X": 0,
+          "CX": 0,
+          "CCX": 64,
+          "CZ": 64,
+          "H": 96,
+          "RY": 0,
+          "M": 64,
+          "ZC": 0,
+          "CZC": 64
+        }
+      },
+      "breakEven": {
+        "numerator": 468116,
+        "denominator": 8
+      }
+    },
+    {
+      "r": 8,
+      "N": 16,
+      "w": 13,
+      "L": "10933578588470302724191019414695831",
+      "l": 114,
+      "target": "99/100",
+      "fidelity": 0.9979095458984375,
+      "saved": 14,
+      "compressed": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 187,
+            "depth": 34814,
+            "total": 56958,
+            "gates": {
+              "X": 23268,
+              "CX": 608,
+              "CCX": 32260,
+              "CZ": 0,
+              "H": 0,
+              "RY": 822,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 10966410
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 514,
+            "depth": 1300815,
+            "total": 1406425,
+            "gates": {
+              "X": 38246,
+              "CX": 409999,
+              "CCX": 958180,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 835123230
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 613,
+            "depth": 10100037,
+            "total": 12703864,
+            "gates": {
+              "X": 149702,
+              "CX": 5745974,
+              "CCX": 6807832,
+              "CZ": 128,
+              "H": 114,
+              "RY": 0,
+              "M": 114,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 7645728009
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 514,
+            "depth": 2601612,
+            "total": 2812724,
+            "gates": {
+              "X": 76492,
+              "CX": 819998,
+              "CCX": 1916104,
+              "CZ": 0,
+              "H": 16,
+              "RY": 0,
+              "M": 0,
+              "ZC": 114,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 1670234904
+          }
+        ],
+        "total": 16979971,
+        "depth": 14037278,
+        "peakAlice": 613,
+        "peakBob": 514,
+        "reservedSlotLayers": 10162052553,
+        "quantum": 114,
+        "classical": 114,
+        "gates": {
+          "X": 287708,
+          "CX": 6976579,
+          "CCX": 9714376,
+          "CZ": 128,
+          "H": 130,
+          "RY": 822,
+          "M": 114,
+          "ZC": 114,
+          "CZC": 0
+        }
+      },
+      "lookup": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 187,
+            "depth": 34814,
+            "total": 56958,
+            "gates": {
+              "X": 23268,
+              "CX": 608,
+              "CCX": 32260,
+              "CZ": 0,
+              "H": 0,
+              "RY": 822,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 10966410
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 628,
+            "depth": 277881,
+            "total": 394020,
+            "gates": {
+              "X": 73382,
+              "CX": 114750,
+              "CCX": 205888,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 210078036
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 842,
+            "depth": 662927,
+            "total": 1199722,
+            "gates": {
+              "X": 379142,
+              "CX": 229504,
+              "CCX": 590720,
+              "CZ": 128,
+              "H": 114,
+              "RY": 0,
+              "M": 114,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 653646022
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 628,
+            "depth": 555744,
+            "total": 787914,
+            "gates": {
+              "X": 146764,
+              "CX": 229500,
+              "CCX": 411520,
+              "CZ": 0,
+              "H": 16,
+              "RY": 0,
+              "M": 0,
+              "ZC": 114,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 420142464
+          }
+        ],
+        "total": 2438614,
+        "depth": 1531366,
+        "peakAlice": 842,
+        "peakBob": 628,
+        "reservedSlotLayers": 1294832932,
+        "quantum": 114,
+        "classical": 114,
+        "gates": {
+          "X": 622556,
+          "CX": 574362,
+          "CCX": 1240388,
+          "CZ": 128,
+          "H": 130,
+          "RY": 822,
+          "M": 114,
+          "ZC": 114,
+          "CZC": 0
+        }
+      },
+      "direct": {
+        "stages": [
+          {
+            "name": "B_prepare",
+            "party": "B",
+            "width": 144,
+            "depth": 1,
+            "total": 16,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 0,
+              "H": 16,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 272
+          },
+          {
+            "name": "B_encode",
+            "party": "B",
+            "width": 272,
+            "depth": 8,
+            "total": 128,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 128,
+              "CZ": 0,
+              "H": 0,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 3200
+          },
+          {
+            "name": "A_phase_erase",
+            "party": "A",
+            "width": 256,
+            "depth": 3,
+            "total": 384,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 128,
+              "H": 128,
+              "RY": 0,
+              "M": 128,
+              "ZC": 0,
+              "CZC": 0
+            },
+            "reservedSlotLayers": 1200
+          },
+          {
+            "name": "B_correct",
+            "party": "B",
+            "width": 144,
+            "depth": 9,
+            "total": 144,
+            "gates": {
+              "X": 0,
+              "CX": 0,
+              "CCX": 0,
+              "CZ": 0,
+              "H": 16,
+              "RY": 0,
+              "M": 0,
+              "ZC": 0,
+              "CZC": 128
+            },
+            "reservedSlotLayers": 2448
+          }
+        ],
+        "total": 672,
+        "depth": 21,
+        "peakAlice": 256,
+        "peakBob": 272,
+        "reservedSlotLayers": 7120,
+        "quantum": 128,
+        "classical": 128,
+        "gates": {
+          "X": 0,
+          "CX": 0,
+          "CCX": 128,
+          "CZ": 128,
+          "H": 160,
+          "RY": 0,
+          "M": 128,
+          "ZC": 0,
+          "CZC": 128
+        }
+      },
+      "breakEven": {
+        "numerator": 1531345,
+        "denominator": 14
+      }
+    }
+  ]
+}

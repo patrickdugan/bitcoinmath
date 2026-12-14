@@ -1,0 +1,172 @@
+{
+  "status": "CCG18A_BOUNDED_GENERIC_JOINT_ORACLE_PASS",
+  "scope": "synthetic finite fixed-horizon task DAGs only",
+  "counts": {
+    "cases": 1024,
+    "feasible": 732,
+    "infeasible": 292,
+    "oracleSchedules": 53448,
+    "oracleLegalSchedules": 41436,
+    "oracleFactoryNodes": 118093,
+    "dpStates": 92398,
+    "dpTransitions": 483051,
+    "witnessReplays": 734,
+    "maxLayer": 252
+  },
+  "witnesses": [
+    {
+      "name": "inventory_residue",
+      "model": {
+        "T": 5,
+        "cap": 0,
+        "d": [
+          1,
+          1
+        ],
+        "release": [
+          0,
+          4
+        ],
+        "magic": [
+          1,
+          0
+        ],
+        "edges": [],
+        "intervals": [],
+        "P": 2,
+        "B": 2,
+        "H": 2,
+        "J": 1,
+        "W": 1,
+        "O": 1,
+        "S": 0,
+        "M": 1,
+        "V": 0,
+        "D": 10,
+        "lambda": 0
+      },
+      "earliest": [
+        2,
+        4
+      ],
+      "delayed": [
+        4,
+        4
+      ],
+      "earliestCost": 4,
+      "delayedCost": 2,
+      "optimalCost": 2,
+      "finish": 5,
+      "earliestArea": 0,
+      "delayedArea": 0,
+      "attainingStarts": [
+        4,
+        4
+      ],
+      "attainingActions": [
+        null,
+        null,
+        [
+          0,
+          0
+        ],
+        null,
+        [
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "name": "interval_occupancy",
+      "model": {
+        "T": 4,
+        "cap": 1,
+        "d": [
+          1,
+          1
+        ],
+        "release": [
+          0,
+          3
+        ],
+        "magic": [
+          0,
+          1
+        ],
+        "edges": [
+          [
+            0,
+            1,
+            0
+          ]
+        ],
+        "intervals": [
+          [
+            0,
+            1,
+            1
+          ]
+        ],
+        "P": 1,
+        "B": 1,
+        "H": 1,
+        "J": 1,
+        "W": 1,
+        "O": 1,
+        "S": 0,
+        "M": 0,
+        "V": 0,
+        "D": 0,
+        "lambda": 1
+      },
+      "earliest": [
+        0,
+        3
+      ],
+      "delayed": [
+        2,
+        3
+      ],
+      "earliestCost": 5,
+      "delayedCost": 3,
+      "optimalCost": 3,
+      "finish": 4,
+      "earliestArea": 4,
+      "delayedArea": 2,
+      "attainingStarts": [
+        2,
+        3
+      ],
+      "attainingActions": [
+        null,
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  ],
+  "grid": {
+    "edgeMasks": 8,
+    "demandMasks": 8,
+    "lagPatterns": 2,
+    "durationPatterns": 2,
+    "factoryProfiles": 2,
+    "capacityChoices": 2,
+    "horizon": 6
+  },
+  "limitations": [
+    "three-node exhaustive grid and two explicit two-node witnesses",
+    "fixed horizon and deterministic task lifetimes; no full inherited correction trace",
+    "no physical or coherent execution or Lean verification"
+  ]
+}
