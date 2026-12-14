@@ -75,3 +75,9 @@ The optimal scalar block fidelity can be attained by cyclic intervals in one fre
 [Rotation-free discrete circuits, shared magic supply and network feasibility](CCG10.md)
 
 `compiler10.js` emits Clifford+T circuits for heralded mask preparation with bounded retries, paired relative-phase routing and fused correction. The receipt charges logical magic supply, link and reserved memory contracts. `network10_frontier.js` certifies the integer latency/fidelity intersections under those assumed parameters. Run both scripts and compare their committed receipts. The positive and negative intervals are conditional model results, not hardware estimates.
+
+## CCG-11
+
+[Stable count-driven compaction and measurement-assisted phase cleanup](CCG11.md)
+
+`compiler11.js` replaces bitonic data routing with stable mask-count compaction, erases clean Boolean ANDs by measured phase correction, and computes Bob's correction from selected prefix indices. A streaming variant reuses its decoder workspace. The matched discrete comparison includes a strengthened four-T exact control and exact conditional link/fidelity intervals for the old bitonic and new variants. Run `node compiler11.js` and compare `compiler11_receipt.json`; `--emit 2 2 1 prefix` and `--emit 2 3 2 stream` generate the archived small circuits. These are logical circuit and assumed-network results, not hardware timing or formal kernel verification.
